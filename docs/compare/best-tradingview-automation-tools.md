@@ -119,6 +119,7 @@ Side-by-side tables, costs by account count, and when the other tool is the bett
 - [Atomik vs TradingConnector](https://atomiktrading.io/compare/atomik-vs-tradingconnector)
 - [Atomik vs WebhookTrade](https://atomiktrading.io/compare/atomik-vs-webhooktrade)
 - [PickMyTrade alternatives](https://atomiktrading.io/compare/pickmytrade-alternatives)
+- [TradersPost alternatives](https://atomiktrading.io/compare/traderspost-alternatives)
 - [All comparisons](https://atomiktrading.io/compare)
 
 Looking beyond TradingView alerts, at strategy builders and ready-made bots too? See [Best automated futures trading software and bots](/blog/best-automated-futures-trading-bots).

@@ -145,7 +145,7 @@ Two more things separate the products: **where the bot runs** (in the cloud, or 
 
 **What it can't do:** It doesn't build or backtest strategies; you bring your own.
 
-**Best for:** Traders automating more than futures, or spread across several brokers.
+**Best for:** Traders automating more than futures, or spread across several brokers. For futures-focused options, see [TradersPost alternatives](https://atomiktrading.io/compare/traderspost-alternatives).
 
 ### PickMyTrade
 
