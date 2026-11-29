@@ -96,7 +96,7 @@ Yes. Any system that can send an HTTP POST request with a JSON body can trigger 
 
 ### Can I automate NinjaTrader?
 
-Yes, your NinjaTrader account. NinjaTrader owns Tradovate, and NinjaTrader accounts use the same login, so you connect it through the Tradovate connection (see the [Broker Connection Guide](./broker-connection#connecting-tradovate-recommended)) and Atomik places your strategy's orders in it from Atomik's servers. Atomik doesn't run inside the NinjaTrader desktop program. If you already have a NinjaScript strategy, it can send its signals to Atomik by [webhook](./webhook-setup), and Atomik places the orders.
+Yes, your NinjaTrader account. NinjaTrader owns Tradovate, and NinjaTrader accounts use the same login, so you connect it through the Tradovate connection (see the [Broker Connection Guide](./broker-connection#connecting-tradovate-recommended)) and Atomik places your strategy's orders in it from Atomik's servers. Atomik doesn't run inside the NinjaTrader desktop program. If you already have a NinjaScript strategy, it can send its signals to Atomik by [webhook](./webhook-setup), and Atomik places the orders. More on [NinjaTrader automation](https://atomiktrading.io/ninjatrader-automation).
 
 ### My broker connection keeps disconnecting.
 
