@@ -28,8 +28,12 @@ Machine-readable overview of the product: https://www.atomiktrading.io/llms.txt
 
 ## Comparisons (honest, dated)
 
-- Atomik vs PickMyTrade: https://docs.atomiktrading.io/compare/atomik-vs-pickmytrade
+- Best automated futures trading software and bots (2026 guide: build, relay or rent): https://docs.atomiktrading.io/blog/best-automated-futures-trading-bots
+- PickMyTrade alternatives (on the main site): https://atomiktrading.io/compare/pickmytrade-alternatives
+- Atomik vs PickMyTrade (on the main site): https://atomiktrading.io/compare/atomik-vs-pickmytrade
 - Atomik vs TradersPost (on the main site): https://atomiktrading.io/compare/atomik-vs-traderspost
+- Atomik vs TradingConnector and Atomik vs WebhookTrade (on the main site): https://atomiktrading.io/compare
+- NinjaTrader automation (on the main site): https://atomiktrading.io/ninjatrader-automation
 - Best TradingView automation tools (2026 field guide): https://docs.atomiktrading.io/compare/best-tradingview-automation-tools
 - Bold Bot review (what Bold Analysis's $1,000/month bot is, what public reviews say, questions to ask any bot, and Atomik vs Bold Bot): https://docs.atomiktrading.io/blog/bold-bot-review
 
