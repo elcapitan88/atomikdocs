@@ -100,6 +100,16 @@ const sidebars = {
         },
         {
           type: 'link',
+          label: 'PickMyTrade alternatives',
+          href: 'https://atomiktrading.io/compare/pickmytrade-alternatives',
+        },
+        {
+          type: 'link',
+          label: 'TradersPost alternatives',
+          href: 'https://atomiktrading.io/compare/traderspost-alternatives',
+        },
+        {
+          type: 'link',
           label: 'Atomik vs TradingConnector',
           href: 'https://www.atomiktrading.io/compare/atomik-vs-tradingconnector',
         },

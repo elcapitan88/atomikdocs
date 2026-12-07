@@ -41,7 +41,7 @@ This guide is published by Atomik Trading, so yes, we have a horse in this race.
 
 **Pricing:** $50/mo, $135/quarter or $500/yr per broker login, with unlimited accounts under that login; each extra broker login is its own subscription. On sale until December 15, 2026: $120/quarter or $300/yr. 7-day free trial with no card (rechecked November 22, 2026).
 
-**Weaknesses:** Execution only: no strategy building, backtesting, or marketplace. See the [full Atomik vs PickMyTrade comparison](https://atomiktrading.io/compare/atomik-vs-pickmytrade).
+**Weaknesses:** Execution only: no strategy building, backtesting, or marketplace. See the [full Atomik vs PickMyTrade comparison](https://atomiktrading.io/compare/atomik-vs-pickmytrade), or our list of [PickMyTrade alternatives](https://atomiktrading.io/compare/pickmytrade-alternatives) if you're weighing more than two tools.
 
 **Best for:** Traders with a finished strategy who want maximum futures-broker coverage and unlimited accounts at the lowest flat price.
 
