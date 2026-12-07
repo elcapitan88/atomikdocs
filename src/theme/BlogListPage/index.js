@@ -171,28 +171,21 @@ function CustomBlogListPage(props) {
       description: 'Learn how to create, configure, and manage webhooks to automate your trading strategies.',
       icon: AutomatedTradingIcon,
       link: '/blog/tags/automated-trading',
-      count: 3,
-    },
-    {
-      title: 'Copy Trading',
-      description: 'Discover how to follow successful traders and replicate their trading strategies automatically.',
-      icon: CopyTradingIcon,
-      link: '/blog/tags/copy-trading',
-      count: 2,
+      count: 7,
     },
     {
       title: 'Trading Fundamentals',
       description: 'Master the core concepts and fundamentals of trading to build a strong foundation.',
       icon: TradingFundamentalsIcon,
       link: '/blog/tags/trading-fundamentals',
-      count: 4,
+      count: 3,
     },
     {
       title: "President's Thoughts",
       description: 'Market insights, analysis and company updates directly from the President of AtomikTrading.',
       icon: PresidentsThoughtsIcon,
       link: '/blog/tags/presidents-thoughts',
-      count: 2,
+      count: 1,
     },
   ];
   
