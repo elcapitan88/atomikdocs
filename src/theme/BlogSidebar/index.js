@@ -11,17 +11,12 @@ import styles from './styles.module.css';
 const CUSTOM_CATEGORIES = [
   {
     name: 'Automated Trading',
-    count: 3,
+    count: 7,
     href: '/blog/tags/automated-trading',
   },
   {
-    name: 'Copy Trading',
-    count: 1,
-    href: '/blog/tags/copy-trading',
-  },
-  {
     name: 'Trading Fundamentals',
-    count: 4,
+    count: 3,
     href: '/blog/tags/trading-fundamentals',
   },
   {
