@@ -31,7 +31,7 @@ Machine-readable overview of the product: https://www.atomiktrading.io/llms.txt
 - Best automated futures trading software and bots (2026 guide: build, relay or rent): https://docs.atomiktrading.io/blog/best-automated-futures-trading-bots
 - PickMyTrade alternatives (on the main site): https://atomiktrading.io/compare/pickmytrade-alternatives
 - TradersPost alternatives (on the main site): https://atomiktrading.io/compare/traderspost-alternatives
-- CME futures holiday hours, Christmas and New Year 2026 (from CME's own table): https://docs.atomiktrading.io/blog/cme-futures-holiday-hours-christmas-new-year-2026
+- CME holiday schedule 2026: every 2026 CME/NYMEX holiday, plus Christmas and New Year futures hours from CME's own table: https://docs.atomiktrading.io/blog/cme-futures-holiday-hours-christmas-new-year-2026
 - Atomik vs PickMyTrade (on the main site): https://atomiktrading.io/compare/atomik-vs-pickmytrade
 - Atomik vs TradersPost (on the main site): https://atomiktrading.io/compare/atomik-vs-traderspost
 - Atomik vs TradingConnector and Atomik vs WebhookTrade (on the main site): https://atomiktrading.io/compare

@@ -196,8 +196,19 @@ function CustomBlogListPage(props) {
     },
   ];
   
+  // Featured posts linked from the blog index. Uses the router location (set during
+  // the static build too) so the links are in the prerendered HTML crawlers read.
+  const featuredPosts = [
+    {
+      title: 'CME Holiday Schedule 2026',
+      description: 'Christmas Eve early closes, the closed days and the Sunday reopens for ES, NQ, crude, gold and Treasuries, plus every 2026 CME holiday.',
+      link: '/blog/cme-futures-holiday-hours-christmas-new-year-2026',
+    },
+  ];
+  const isBlogIndex = location.pathname === '/blog' || location.pathname === '/blog/';
+
   // Check if we're on the main blog page - safely check without using window directly
-  const isMainBlogPage = 
+  const isMainBlogPage =
     ExecutionEnvironment.canUseDOM ? 
     (location.pathname === '/blog' || location.pathname === '/blog/') : 
     false;
@@ -242,7 +253,19 @@ function CustomBlogListPage(props) {
               {pageSubtitle}
             </p>
           </header>
-          
+
+          {isBlogIndex && (
+            <section className={styles.featuredPosts} aria-label="Featured posts">
+              {featuredPosts.map((post) => (
+                <Link key={post.link} to={post.link} className={styles.featuredPost}>
+                  <span className={styles.featuredLabel}>Featured</span>
+                  <h2 className={styles.featuredTitle}>{post.title}</h2>
+                  <p className={styles.featuredDescription}>{post.description}</p>
+                </Link>
+              ))}
+            </section>
+          )}
+
           {isMainBlogPage ? (
             /* Categories grid - only on main blog page */
             <div className={styles.categoriesGrid}>

@@ -1,24 +1,45 @@
 ---
 slug: cme-futures-holiday-hours-christmas-new-year-2026
-title: "CME Futures Holiday Hours: Christmas and New Year 2026"
+title: "CME Holiday Schedule 2026: Christmas and New Year Futures Hours"
 authors: [Cruz]
 tags: [trading-fundamentals, automated-trading]
 date: 2026-11-29
-description: "CME Globex hours for Christmas 2026 and New Year 2027: Dec 24 early closes for ES, NQ, crude, gold and Treasuries, the closed days and the Sunday reopen."
-keywords: [CME holiday schedule, CME holiday hours 2026, futures market Christmas Eve 2026, is the futures market open on Christmas, CME Globex Christmas hours, futures market New Year's Day 2027, ES futures holiday hours, NQ futures holiday hours, CME early close December 24]
+description: "CME holiday schedule 2026: Christmas Eve early closes for ES, NQ, NYMEX crude, COMEX gold and Treasuries, the closed days, the Sunday reopens and every 2026 CME holiday."
+keywords: [CME holiday schedule 2026, CME holiday schedule, CME holidays, CME holidays 2026, NYMEX holidays, NYMEX holiday schedule 2026, COMEX holidays, CME holiday hours 2026, futures market Christmas Eve 2026, is the futures market open on Christmas, CME Globex Christmas hours, futures market New Year's Day 2027, ES futures holiday hours, NQ futures holiday hours, CME early close December 24]
 ---
 
-# CME Futures Holiday Hours: Christmas and New Year 2026
-
-*Times below are from CME Group's [holiday and trading hours page](https://www.cmegroup.com/trading-hours.html), checked November 29, 2026. CME says holiday hours are "usually finalized approximately two weeks prior to the holiday," so check that page again in mid-December. All times are US Central (CT), with Eastern (ET) alongside.*
+# CME Holiday Schedule 2026: Christmas and New Year Futures Hours
 
 Christmas and New Year's Day both fall on a Friday this year, so each holiday week ends early: Christmas Eve is a short day for every major CME futures market, and Christmas Day and New Year's Day are closed. New Year's Eve runs a normal day.
 
+## CME holiday schedule 2026 at a glance
+
+| Date | Holiday | CME Globex: equity index futures (ES, NQ, YM, RTY and micros) |
+|---|---|---|
+| Thu Jan 1 | New Year's Day | Closed; reopened 17:00 CT |
+| Mon Jan 19 | Martin Luther King Jr. Day | Early halt 12:00 CT, reopens 17:00 CT |
+| Mon Feb 16 | Presidents' Day | Early halt 12:00 CT, reopens 17:00 CT |
+| Fri Apr 3 | Good Friday | Short session, closed 8:15 CT (Treasuries and FX 10:15 CT); energy, metals and grains closed all day |
+| Mon May 25 | Memorial Day | Early halt 12:00 CT, reopens 17:00 CT |
+| Fri Jun 19 | Juneteenth | Early close 12:00 CT; reopened Sunday Jun 21, 17:00 CT |
+| Fri Jul 3 | Independence Day (observed) | Early close 12:00 CT; reopened Sunday Jul 5, 17:00 CT |
+| Mon Sep 7 | Labor Day | Early halt 12:00 CT, reopens 17:00 CT |
+| Thu Nov 26 | Thanksgiving | Early halt 12:00 CT, reopens 17:00 CT |
+| Fri Nov 27 | Day after Thanksgiving | Early close 12:15 CT |
+| **Thu Dec 24** | **Christmas Eve** | **Early close 12:15 CT** (1:15 PM ET); NYMEX energy, COMEX metals and FX 12:45 CT |
+| **Fri Dec 25** | **Christmas Day** | **Closed**; reopens Sunday Dec 27, 17:00 CT |
+| **Thu Dec 31** | **New Year's Eve** | **Normal close** 16:00 CT |
+| **Fri Jan 1, 2027** | **New Year's Day** | **Closed**; reopens Sunday Jan 3, 17:00 CT |
+
+NYMEX (crude oil, natural gas) and COMEX (gold, silver, copper) are CME Group exchanges that trade on CME Globex, so NYMEX and COMEX holidays are the same days as CME holidays; only the times differ by market. The rows before December summarize equity index hours; other markets kept their own times on those days, which CME's [holiday calendar](https://www.cmegroup.com/trading-hours.html) lists product by product.
+
+*All times on this page are from CME Group's [holiday and trading hours page](https://www.cmegroup.com/trading-hours.html), checked December 7, 2026. CME says holiday hours are "usually finalized approximately two weeks prior to the holiday," so check that page again in mid-December. All times are US Central (CT), with Eastern (ET) alongside.*
+
 <!--truncate-->
 
-## The short answer
+## Christmas and New Year hours by market
 
-| Day | Equity index (ES, NQ, YM, RTY and micros) and interest rates | Energy, metals and FX | Grains and livestock |
+| Day | Equity index (ES, NQ, YM, RTY and micros) and interest rates | Energy (NYMEX), metals (COMEX) and FX | Grains and livestock |
 |---|---|---|---|
 | **Thu Dec 24** (Christmas Eve) | Early close **12:15 CT** (1:15 PM ET) | Early close **12:45 CT** (1:45 PM ET) | Day session 8:30 to **12:05 CT** |
 | **Fri Dec 25** (Christmas Day) | Closed | Closed | Closed |
@@ -71,9 +92,17 @@ If you'd rather sit the short day out entirely, the simplest approach is to swit
 
 ## FAQ
 
+### What are the CME holidays in 2026?
+
+New Year's Day (Jan 1), Martin Luther King Jr. Day (Jan 19), Presidents' Day (Feb 16), Good Friday (Apr 3), Memorial Day (May 25), Juneteenth (Jun 19), Independence Day observed (Jul 3), Labor Day (Sep 7), Thanksgiving (Nov 26) and Christmas Day (Dec 25), with early closes on the day after Thanksgiving (Nov 27) and Christmas Eve (Dec 24). The table at the top of this page shows the equity index hours for each.
+
+### Are NYMEX holidays the same as CME holidays?
+
+Yes, the days are the same: NYMEX and COMEX are part of CME Group and trade on CME Globex. The times can differ: on Christmas Eve 2026, NYMEX energy and COMEX metals close at 12:45 CT, half an hour after equity index futures.
+
 ### Is the futures market open on Christmas Eve 2026?
 
-Yes, with early closes. CME equity index and interest rate futures close at 12:15 CT (1:15 PM ET), and energy, metals and FX at 12:45 CT (1:45 PM ET), per CME's holiday table as of November 29, 2026.
+Yes, with early closes. CME equity index and interest rate futures close at 12:15 CT (1:15 PM ET), and energy, metals and FX at 12:45 CT (1:45 PM ET), per CME's holiday table as of December 7, 2026.
 
 ### Is the futures market open on Christmas Day?
 
@@ -89,7 +118,7 @@ No. CME Globex is closed on Friday, January 1, 2027, and reopens on the normal S
 
 ### Where do these times come from?
 
-From CME Group's own [holiday and trading hours page](https://www.cmegroup.com/trading-hours.html), checked November 29, 2026. CME notes that the schedule is subject to change and is usually finalized about two weeks before each holiday. Your broker may also stop accepting orders a little before the exchange closes, so check its notices too.
+From CME Group's own [holiday and trading hours page](https://www.cmegroup.com/trading-hours.html), checked December 7, 2026. CME notes that the schedule is subject to change and is usually finalized about two weeks before each holiday. Your broker may also stop accepting orders a little before the exchange closes, so check its notices too.
 
 ---
 
