@@ -46,13 +46,6 @@ const config = {
         content: 'AtomikTrading',
       },
     },
-    {
-      tagName: 'meta',
-      attributes: {
-        name: 'robots',
-        content: 'index, follow',
-      },
-    },
     // Favicon links
     {
       tagName: 'link',
@@ -279,6 +272,8 @@ const config = {
         // decide what to recrawl, and scripts/indexnow.py uses it to ping Bing about changed pages only.
         sitemap: {
           lastmod: 'date',
+          // Thin pages, noindexed by src/theme/Root.js (keep the two in sync). `/x/**` also matches `/x`.
+          ignorePatterns: ['/blog/tags/**', '/blog/authors/**', '/blog/page/**', '/search'],
         },
       },
     ],
