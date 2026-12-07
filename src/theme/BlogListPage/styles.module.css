@@ -24,6 +24,52 @@
     margin: 0 auto;
   }
   
+  /* Featured posts on the blog index */
+  .featuredPosts {
+    display: grid;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .featuredPost {
+    display: block;
+    padding: 1.5rem 1.75rem;
+    background: rgba(0, 198, 224, 0.06);
+    border-radius: 1rem;
+    border: 1px solid rgba(0, 198, 224, 0.25);
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: white;
+  }
+
+  .featuredPost:hover {
+    border-color: rgba(0, 198, 224, 0.5);
+    background: rgba(0, 198, 224, 0.1);
+    text-decoration: none;
+    color: white;
+  }
+
+  .featuredLabel {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: rgba(0, 198, 224, 1);
+  }
+
+  .featuredTitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0.5rem 0;
+  }
+
+  .featuredDescription {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0;
+  }
+
   /* Categories grid for main blog page */
   .categoriesGrid {
     display: grid;
