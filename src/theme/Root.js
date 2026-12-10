@@ -8,7 +8,9 @@ import { useLocation } from '@docusaurus/router';
 // marks /search with property="robots", which Google ignores, so it gets a real name="robots" here too.
 // Docusaurus drops noindex pages from sitemap.xml; docusaurus.config.js lists the same routes in
 // sitemap.ignorePatterns. Keep the two in sync.
-const NOINDEX_PATH = /^\/(blog\/(tags|authors|page)(\/.*)?|search)\/?$/;
+// Spanish (added 2026-12-10): blog posts aren't translated, so /es/blog/** is a copy of the English blog;
+// the whole of it is noindexed (and /es/search), and it's left out of the Spanish sitemap too.
+const NOINDEX_PATH = /^\/((es\/)?(blog\/(tags|authors|page)(\/.*)?|search)|es\/blog(\/.*)?)\/?$/;
 
 export default function Root({ children }) {
   const { pathname } = useLocation();

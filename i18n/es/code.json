@@ -1,0 +1,569 @@
+{
+  "homepage.quickLink.firstTrade": {
+    "message": "Primera operación"
+  },
+  "homepage.quickLink.webhookSetup": {
+    "message": "Configurar webhooks"
+  },
+  "homepage.quickLink.strategyBuilder": {
+    "message": "Strategy Builder"
+  },
+  "homepage.quickLink.copyTrading": {
+    "message": "Copy trading"
+  },
+  "homepage.quickLink.faq": {
+    "message": "Preguntas frecuentes"
+  },
+  "homepage.quickLink.blog": {
+    "message": "Blog (en inglés)"
+  },
+  "homepage.tagline": {
+    "message": "Guías y referencia de Atomik, la plataforma de trading automatizado de futuros"
+  },
+  "homepage.intro": {
+    "message": "Atomik es una plataforma de trading automatizado de futuros. Crea una estrategia en lenguaje natural, hazle un backtest y ejecútala automáticamente en tu propia cuenta de bróker, o elige una de un marketplace donde cada estrategia tiene un historial en vivo."
+  },
+  "homepage.cta.browseDocs": {
+    "message": "Ver la documentación"
+  },
+  "homepage.cta.firstTrade": {
+    "message": "Tu primera operación en 10 minutos"
+  },
+  "homepage.start.new.title": {
+    "message": "¿Eres nuevo en Atomik?"
+  },
+  "homepage.start.new.text": {
+    "message": "Tu primera operación automatizada, en una cuenta paper, en diez minutos."
+  },
+  "homepage.start.new.cta": {
+    "message": "Empieza aquí"
+  },
+  "homepage.start.broker.title": {
+    "message": "Conecta un bróker"
+  },
+  "homepage.start.broker.text": {
+    "message": "Tradovate, TopstepX, Interactive Brokers, o la cuenta paper integrada."
+  },
+  "homepage.start.broker.cta": {
+    "message": "Conectar"
+  },
+  "homepage.start.tradingview.title": {
+    "message": "Conecta TradingView"
+  },
+  "homepage.start.tradingview.text": {
+    "message": "URLs de webhook, payloads, salidas y salidas parciales."
+  },
+  "homepage.start.tradingview.cta": {
+    "message": "Guía de configuración"
+  },
+  "homepage.start.ai.title": {
+    "message": "Crea con IA"
+  },
+  "homepage.start.ai.text": {
+    "message": "Describe una estrategia; recibe Python validado y con backtest."
+  },
+  "homepage.start.ai.cta": {
+    "message": "Guía del Builder"
+  },
+  "homepage.category.gettingStarted.title": {
+    "message": "Primeros pasos"
+  },
+  "homepage.category.gettingStarted.description": {
+    "message": "Cuentas, brókers y tu primera operación automatizada"
+  },
+  "homepage.link.firstTrade": {
+    "message": "Tu primera operación automatizada"
+  },
+  "homepage.link.brokerConnection": {
+    "message": "Conexión de brókers"
+  },
+  "homepage.link.paperTrading": {
+    "message": "Paper trading"
+  },
+  "homepage.link.propFirms": {
+    "message": "Cuentas de prop firms"
+  },
+  "homepage.category.automation.title": {
+    "message": "Automatización"
+  },
+  "homepage.category.automation.description": {
+    "message": "Entran señales, salen ejecuciones"
+  },
+  "homepage.link.webhookSetup": {
+    "message": "Configuración de webhooks"
+  },
+  "homepage.link.tradingStrategies": {
+    "message": "Estrategias de trading"
+  },
+  "homepage.link.copyTrading": {
+    "message": "Copy trading"
+  },
+  "homepage.category.buildTest.title": {
+    "message": "Crear y probar"
+  },
+  "homepage.category.buildTest.description": {
+    "message": "De la idea a una estrategia validada y con backtest"
+  },
+  "homepage.link.strategyBuilder": {
+    "message": "AI Strategy Builder"
+  },
+  "homepage.link.backtesting": {
+    "message": "Cómo funciona el backtesting"
+  },
+  "homepage.link.mcpConnector": {
+    "message": "Conector MCP (Claude)"
+  },
+  "homepage.category.marketplaceAccount.title": {
+    "message": "Marketplace y cuenta"
+  },
+  "homepage.category.marketplaceAccount.description": {
+    "message": "Estrategias, planes y cómo mantener todo seguro"
+  },
+  "homepage.link.marketplace": {
+    "message": "Marketplace de estrategias"
+  },
+  "homepage.link.subscriptionPricing": {
+    "message": "Suscripción y precios"
+  },
+  "homepage.link.security": {
+    "message": "Seguridad"
+  },
+  "homepage.link.faq": {
+    "message": "Preguntas frecuentes"
+  },
+  "homepage.section.browseDocs": {
+    "message": "Explora la documentación"
+  },
+  "homepage.update.marketplaceRecord": {
+    "message": "Nuevo: cómo se lleva el historial de cada estrategia del marketplace"
+  },
+  "homepage.update.date.oct2026": {
+    "message": "Octubre de 2026"
+  },
+  "homepage.update.newGuides": {
+    "message": "Nuevo: guías de Strategy Builder, backtesting, paper trading, prop firms y conector MCP"
+  },
+  "homepage.update.date.aug2026": {
+    "message": "Agosto de 2026"
+  },
+  "homepage.update.comparisons": {
+    "message": "Nuevo: Atomik vs PickMyTrade, vs TradersPost y el resto, comparaciones honestas"
+  },
+  "homepage.update.firstTradeRewrite": {
+    "message": "Reescrita: tu primera operación automatizada, con la interfaz y capturas reales, empezando en paper"
+  },
+  "homepage.section.recentUpdates": {
+    "message": "Actualizaciones recientes de la documentación"
+  },
+  "homepage.meta.titleSuffix": {
+    "message": "Documentación de trading automatizado"
+  },
+  "homepage.meta.description": {
+    "message": "Documentación de la plataforma Atomik Trading: ejecución por webhooks, conexión de brókers, creación de estrategias con IA, backtesting, paper trading, copy trading y el marketplace de estrategias."
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Navegación de publicaciones recientes",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.blog.sidebar.title": {
+    "message": "Categorías",
+    "description": "The label for the blog sidebar"
+  },
+  "footer.link.atomikApp": {
+    "message": "App de Atomik"
+  },
+  "footer.link.pricing": {
+    "message": "Precios"
+  },
+  "footer.link.marketplace": {
+    "message": "Marketplace"
+  },
+  "footer.link.contact": {
+    "message": "Contacto"
+  },
+  "footer.link.privacyPolicy": {
+    "message": "Política de privacidad"
+  },
+  "footer.link.termsOfService": {
+    "message": "Términos de servicio"
+  },
+  "footer.link.cookiePolicy": {
+    "message": "Política de cookies"
+  },
+  "footer.link.riskDisclosure": {
+    "message": "Divulgación de riesgos"
+  },
+  "footer.companyDescription": {
+    "message": "La estrategia que eliges trabaja el mercado. Tú sigues con tu día."
+  },
+  "footer.column.product": {
+    "message": "Producto"
+  },
+  "footer.column.company": {
+    "message": "Empresa"
+  },
+  "footer.column.legal": {
+    "message": "Legal"
+  },
+  "footer.copyright.rightsReserved": {
+    "message": "Todos los derechos reservados."
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Esta página falló.",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Volver al principio",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.archive.title": {
+    "message": "Archivo",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "Archivo",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "Navegación de la lista de publicaciones del blog",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "Entradas más recientes",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "Entradas más antiguas",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Barra de paginación de publicaciones del blog",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Publicación más reciente",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Publicación más antigua",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Ver todas las etiquetas",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "modo del sistema",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "modo claro",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "modo oscuro",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Cambiar entre modo oscuro y claro (actualmente {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Rastro de navegación",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 artículo|{count} artículos",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Página del documento",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Anterior",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Siguiente",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "Un documento etiquetado|{count} documentos etiquetados",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} con \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Versión: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Esta es la documentación sin publicar para {siteTitle}, versión {versionLabel}.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Esta es la documentación para {siteTitle} {versionLabel}, que ya no se mantiene activamente.",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Para ver la documentación actualizada, consulta {latestVersionLink} ({versionLabel}).",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "última versión",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.common.editThisPage": {
+    "message": "Editar esta página",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Enlace directo a {heading}",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " en {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " por {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Última actualización{atDate}{byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Versiones",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.NotFound.title": {
+    "message": "Página no encontrada",
+    "description": "The title of the 404 page"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Etiquetas:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.admonition.caution": {
+    "message": "precaución",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "peligro",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "info",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "nota",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "consejo",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "advertencia",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Cerrar",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Expandir la categoría '{label}' de la barra lateral",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Contraer la categoría '{label}' de la barra lateral",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(se abre en una pestaña nueva)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Principal",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Idiomas",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.NotFound.p1": {
+    "message": "No encontramos lo que buscabas.",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "Avísale a quien te pasó el enlace original que está roto.",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "En esta página",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Leer más",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "Leer más acerca de {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "Lectura de un minuto|{readingTime} min de lectura",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Copiar",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Copiado",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Copiar código",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Alternar ajuste de palabras",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Página de inicio",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Contraer barra lateral",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Contraer barra lateral",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Barra lateral de la documentación",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Cerrar la barra lateral",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Alternar barra lateral",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Volver al menú principal",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Expandir el menú",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Contraer el menú",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Expandir barra lateral",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Expandir barra lateral",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Sin resultados"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Ver todos los resultados fuera de \"{context}\""
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Ver todos los resultados dentro de \"{context}\""
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Ver todos los resultados"
+  },
+  "theme.SearchBar.label": {
+    "message": "Buscar",
+    "description": "The ARIA label and placeholder for search button"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Resultados de búsqueda para \"{query}\"",
+    "description": "The search page title for non-empty query"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Busca en la documentación",
+    "description": "The search page title for empty query"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "En todas partes"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 documento encontrado|{count} documentos encontrados",
+    "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "No se encontraron documentos",
+    "description": "The paragraph for empty search result"
+  },
+  "theme.blog.post.plurals": {
+    "message": "Una publicación|{count} publicaciones",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} etiquetados con \"{tagName}\"",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Autores",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "Ver todos los autores",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "Este autor todavía no ha publicado nada.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Página no listada",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "Esta página no está listada. Los buscadores no la indexarán y solo podrán verla quienes tengan el enlace directo.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Página en borrador",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "Esta página es un borrador. Solo se ve en desarrollo y no se incluye en la versión publicada.",
+    "description": "The draft content banner message"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Intentar de nuevo",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Saltar al contenido principal",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Etiquetas",
+    "description": "The title of the tag list page"
+  }
+}

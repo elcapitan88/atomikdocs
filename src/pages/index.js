@@ -1,6 +1,7 @@
 // src/pages/index.js
 import React from 'react';
 import Link from '@docusaurus/Link';
+import Translate, {translate} from '@docusaurus/Translate';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
@@ -70,12 +71,12 @@ function HomepageHeader() {
   const {siteConfig} = useDocusaurusContext();
 
   const links = [
-    { title: 'First Trade', link: '/guides/first-trade' },
-    { title: 'Webhook Setup', link: '/guides/webhook-setup' },
-    { title: 'Strategy Builder', link: '/guides/strategy-builder' },
-    { title: 'Copy Trading', link: '/guides/copy-trading' },
-    { title: 'FAQ', link: '/guides/faq' },
-    { title: 'Blog', link: '/blog' },
+    { title: translate({id: 'homepage.quickLink.firstTrade', message: "First Trade"}), link: '/guides/first-trade' },
+    { title: translate({id: 'homepage.quickLink.webhookSetup', message: "Webhook Setup"}), link: '/guides/webhook-setup' },
+    { title: translate({id: 'homepage.quickLink.strategyBuilder', message: "Strategy Builder"}), link: '/guides/strategy-builder' },
+    { title: translate({id: 'homepage.quickLink.copyTrading', message: "Copy Trading"}), link: '/guides/copy-trading' },
+    { title: translate({id: 'homepage.quickLink.faq', message: "FAQ"}), link: '/guides/faq' },
+    { title: translate({id: 'homepage.quickLink.blog', message: "Blog"}), link: '/blog' },
   ];
 
   return (
@@ -86,18 +87,18 @@ function HomepageHeader() {
             <span className="gradient-text">{siteConfig.title}</span>
           </Heading>
           <p className={styles.heroTagline}>
-            {siteConfig.tagline}
+            {translate({id: 'homepage.tagline', message: "Guides and reference for Atomik, the automated futures trading platform"})}
           </p>
           <p className={styles.heroIntro}>
-            Atomik is an automated futures trading platform. Build a strategy in plain English, backtest it, and run it automatically in your own broker account, or pick one from a marketplace where every strategy has a live record.
+            <Translate id="homepage.intro">Atomik is an automated futures trading platform. Build a strategy in plain English, backtest it, and run it automatically in your own broker account, or pick one from a marketplace where every strategy has a live record.</Translate>
           </p>
 
           <div className={styles.heroCtas}>
             <Link to="/intro" className={styles.heroPrimaryBtn}>
-              Browse the Docs &rarr;
+              <Translate id="homepage.cta.browseDocs">Browse the Docs</Translate> &rarr;
             </Link>
             <Link to="/guides/first-trade" className={styles.heroSecondaryBtn}>
-              First trade in 10 minutes
+              <Translate id="homepage.cta.firstTrade">First trade in 10 minutes</Translate>
             </Link>
           </div>
 
@@ -121,27 +122,27 @@ function HomepageHeader() {
 function StartHereSection() {
   const cards = [
     {
-      title: 'New to Atomik?',
-      text: 'Your first automated trade, on a paper account, in ten minutes.',
-      cta: 'Start Here',
+      title: translate({id: 'homepage.start.new.title', message: "New to Atomik?"}),
+      text: translate({id: 'homepage.start.new.text', message: "Your first automated trade, on a paper account, in ten minutes."}),
+      cta: translate({id: 'homepage.start.new.cta', message: "Start Here"}),
       link: '/guides/first-trade',
     },
     {
-      title: 'Connect a Broker',
-      text: 'Tradovate, TopstepX, Interactive Brokers — or the built-in paper account.',
-      cta: 'Connect',
+      title: translate({id: 'homepage.start.broker.title', message: "Connect a Broker"}),
+      text: translate({id: 'homepage.start.broker.text', message: "Tradovate, TopstepX, Interactive Brokers — or the built-in paper account."}),
+      cta: translate({id: 'homepage.start.broker.cta', message: "Connect"}),
       link: '/guides/broker-connection',
     },
     {
-      title: 'Wire Up TradingView',
-      text: 'Webhook URLs, payloads, exits, and partial exits.',
-      cta: 'Setup Guide',
+      title: translate({id: 'homepage.start.tradingview.title', message: "Wire Up TradingView"}),
+      text: translate({id: 'homepage.start.tradingview.text', message: "Webhook URLs, payloads, exits, and partial exits."}),
+      cta: translate({id: 'homepage.start.tradingview.cta', message: "Setup Guide"}),
       link: '/guides/webhook-setup',
     },
     {
-      title: 'Build with AI',
-      text: 'Describe a strategy; get validated, backtested Python.',
-      cta: 'Builder Guide',
+      title: translate({id: 'homepage.start.ai.title', message: "Build with AI"}),
+      text: translate({id: 'homepage.start.ai.text', message: "Describe a strategy; get validated, backtested Python."}),
+      cta: translate({id: 'homepage.start.ai.cta', message: "Builder Guide"}),
       link: '/guides/strategy-builder',
     },
   ];
@@ -189,45 +190,45 @@ function DocCategory({ title, description, icon: Icon, links }) {
 function DocsStructureSection() {
   const categories = [
     {
-      title: 'Getting Started',
-      description: 'Accounts, brokers, and your first automated trade',
+      title: translate({id: 'homepage.category.gettingStarted.title', message: "Getting Started"}),
+      description: translate({id: 'homepage.category.gettingStarted.description', message: "Accounts, brokers, and your first automated trade"}),
       icon: DocumentIcon,
       links: [
-        { title: 'Your First Automated Trade', url: '/guides/first-trade' },
-        { title: 'Broker Connection', url: '/guides/broker-connection' },
-        { title: 'Paper Trading', url: '/guides/paper-trading' },
-        { title: 'Prop-Firm Accounts', url: '/guides/prop-firms' },
+        { title: translate({id: 'homepage.link.firstTrade', message: "Your First Automated Trade"}), url: '/guides/first-trade' },
+        { title: translate({id: 'homepage.link.brokerConnection', message: "Broker Connection"}), url: '/guides/broker-connection' },
+        { title: translate({id: 'homepage.link.paperTrading', message: "Paper Trading"}), url: '/guides/paper-trading' },
+        { title: translate({id: 'homepage.link.propFirms', message: "Prop-Firm Accounts"}), url: '/guides/prop-firms' },
       ],
     },
     {
-      title: 'Automation',
-      description: 'Signals in, executions out',
+      title: translate({id: 'homepage.category.automation.title', message: "Automation"}),
+      description: translate({id: 'homepage.category.automation.description', message: "Signals in, executions out"}),
       icon: WebhookIcon,
       links: [
-        { title: 'Webhook Setup', url: '/guides/webhook-setup' },
-        { title: 'Trading Strategies', url: '/guides/trading-strategies' },
-        { title: 'Copy Trading', url: '/guides/copy-trading' },
+        { title: translate({id: 'homepage.link.webhookSetup', message: "Webhook Setup"}), url: '/guides/webhook-setup' },
+        { title: translate({id: 'homepage.link.tradingStrategies', message: "Trading Strategies"}), url: '/guides/trading-strategies' },
+        { title: translate({id: 'homepage.link.copyTrading', message: "Copy Trading"}), url: '/guides/copy-trading' },
       ],
     },
     {
-      title: 'Build & Test',
-      description: 'From idea to validated, backtested strategy',
+      title: translate({id: 'homepage.category.buildTest.title', message: "Build & Test"}),
+      description: translate({id: 'homepage.category.buildTest.description', message: "From idea to validated, backtested strategy"}),
       icon: BuildIcon,
       links: [
-        { title: 'AI Strategy Builder', url: '/guides/strategy-builder' },
-        { title: 'How Backtesting Works', url: '/guides/backtesting' },
-        { title: 'MCP Connector (Claude)', url: '/guides/mcp-connector' },
+        { title: translate({id: 'homepage.link.strategyBuilder', message: "AI Strategy Builder"}), url: '/guides/strategy-builder' },
+        { title: translate({id: 'homepage.link.backtesting', message: "How Backtesting Works"}), url: '/guides/backtesting' },
+        { title: translate({id: 'homepage.link.mcpConnector', message: "MCP Connector (Claude)"}), url: '/guides/mcp-connector' },
       ],
     },
     {
-      title: 'Marketplace & Account',
-      description: 'Strategies, plans, and keeping things secure',
+      title: translate({id: 'homepage.category.marketplaceAccount.title', message: "Marketplace & Account"}),
+      description: translate({id: 'homepage.category.marketplaceAccount.description', message: "Strategies, plans, and keeping things secure"}),
       icon: AccountIcon,
       links: [
-        { title: 'Strategy Marketplace', url: '/guides/marketplace' },
-        { title: 'Subscription & Pricing', url: '/guides/subscription-pricing' },
-        { title: 'Security', url: '/guides/security' },
-        { title: 'FAQ', url: '/guides/faq' },
+        { title: translate({id: 'homepage.link.marketplace', message: "Strategy Marketplace"}), url: '/guides/marketplace' },
+        { title: translate({id: 'homepage.link.subscriptionPricing', message: "Subscription & Pricing"}), url: '/guides/subscription-pricing' },
+        { title: translate({id: 'homepage.link.security', message: "Security"}), url: '/guides/security' },
+        { title: translate({id: 'homepage.link.faq', message: "FAQ"}), url: '/guides/faq' },
       ],
     },
   ];
@@ -235,7 +236,7 @@ function DocsStructureSection() {
   return (
     <section className={styles.docsStructureSection}>
       <div className="container">
-        <h2 className={styles.sectionTitle}>Browse the Docs</h2>
+        <h2 className={styles.sectionTitle}><Translate id="homepage.section.browseDocs">Browse the Docs</Translate></h2>
         <div className={styles.docCategoriesGrid}>
           {categories.map((category, index) => (
             <DocCategory key={index} {...category} />
@@ -249,23 +250,23 @@ function DocsStructureSection() {
 function RecentUpdatesSection() {
   const updates = [
     {
-      title: "New: How each marketplace strategy's record is kept",
-      date: 'October 2026',
+      title: translate({id: 'homepage.update.marketplaceRecord', message: "New: How each marketplace strategy's record is kept"}),
+      date: translate({id: 'homepage.update.date.oct2026', message: "October 2026"}),
       url: '/guides/marketplace#how-the-record-is-kept',
     },
     {
-      title: 'New: Strategy Builder, Backtesting, Paper Trading, Prop-Firm, and MCP Connector guides',
-      date: 'August 2026',
+      title: translate({id: 'homepage.update.newGuides', message: "New: Strategy Builder, Backtesting, Paper Trading, Prop-Firm, and MCP Connector guides"}),
+      date: translate({id: 'homepage.update.date.aug2026', message: "August 2026"}),
       url: '/guides/strategy-builder',
     },
     {
-      title: 'New: Atomik vs PickMyTrade, vs TradersPost, and the field — honest comparisons',
-      date: 'August 2026',
+      title: translate({id: 'homepage.update.comparisons', message: "New: Atomik vs PickMyTrade, vs TradersPost, and the field — honest comparisons"}),
+      date: translate({id: 'homepage.update.date.aug2026', message: "August 2026"}),
       url: 'https://www.atomiktrading.io/compare/atomik-vs-pickmytrade',
     },
     {
-      title: 'Rewritten: First Automated Trade — real UI, real screenshots, paper-first',
-      date: 'August 2026',
+      title: translate({id: 'homepage.update.firstTradeRewrite', message: "Rewritten: First Automated Trade — real UI, real screenshots, paper-first"}),
+      date: translate({id: 'homepage.update.date.aug2026', message: "August 2026"}),
       url: '/guides/first-trade',
     },
   ];
@@ -273,7 +274,7 @@ function RecentUpdatesSection() {
   return (
     <section className={styles.recentUpdatesSection}>
       <div className="container">
-        <h2 className={styles.sectionTitle}>Recent Documentation Updates</h2>
+        <h2 className={styles.sectionTitle}><Translate id="homepage.section.recentUpdates">Recent Documentation Updates</Translate></h2>
         <div className={styles.updatesContainer}>
           {updates.map((update, index) => (
             <div key={index} className={styles.updateItem}>
@@ -300,8 +301,8 @@ export default function Home() {
 
   return (
     <Layout
-      title={`${siteConfig.title} — Trading Automation Documentation`}
-      description="Documentation for the Atomik Trading platform: webhook execution, broker connections, AI strategy building, backtesting, paper trading, copy trading, and the strategy marketplace.">
+      title={`${siteConfig.title} — ${translate({id: 'homepage.meta.titleSuffix', message: 'Trading Automation Documentation'})}`}
+      description={translate({id: 'homepage.meta.description', message: "Documentation for the Atomik Trading platform: webhook execution, broker connections, AI strategy building, backtesting, paper trading, copy trading, and the strategy marketplace."})}>
       {/* Only render if it's a valid component */}
       {hasStructuredData && <HomepageStructuredData />}
       <div className={styles.homeContainer}>

@@ -24,9 +24,21 @@ const config = {
     },
   },
   
+  // Spanish lives at /es/... (docs translated in i18n/es/; the blog stays English in both locales).
+  // `docusaurus build` builds every locale listed here, so pages.yml needs no change.
   i18n: {
     defaultLocale: 'en',
-    locales: ['en'],
+    locales: ['en', 'es'],
+    localeConfigs: {
+      en: {
+        label: 'English',
+        htmlLang: 'en',
+      },
+      es: {
+        label: 'Español',
+        htmlLang: 'es',
+      },
+    },
   },
   
   // Update URLs in metadata
@@ -163,6 +175,10 @@ const config = {
           className: 'navbar-app-link',
         },
         {
+          type: 'localeDropdown',
+          position: 'right',
+        },
+        {
           href: 'https://atomiktrading.io',
           label: 'Launch App',
           position: 'right',
@@ -232,7 +248,7 @@ const config = {
       require.resolve('@easyops-cn/docusaurus-search-local'),
       {
         hashed: true,
-        language: ['en'],
+        language: ['en', 'es'],
         indexBlog: true,
         indexDocs: true,
         docsRouteBasePath: '/',
@@ -273,7 +289,12 @@ const config = {
         sitemap: {
           lastmod: 'date',
           // Thin pages, noindexed by src/theme/Root.js (keep the two in sync). `/x/**` also matches `/x`.
-          ignorePatterns: ['/blog/tags/**', '/blog/authors/**', '/blog/page/**', '/search'],
+          // /es/blog/** is the English blog again under the Spanish locale (posts aren't translated), so
+          // it stays out of the Spanish sitemap and out of Google too.
+          ignorePatterns: [
+            '/blog/tags/**', '/blog/authors/**', '/blog/page/**', '/search',
+            '/es/blog/**', '/es/search',
+          ],
         },
       },
     ],

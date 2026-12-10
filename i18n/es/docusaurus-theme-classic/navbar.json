@@ -1,0 +1,26 @@
+{
+  "logo.alt": {
+    "message": "Logo de AtomikTrading",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Documentation": {
+    "message": "Documentación",
+    "description": "Navbar item with label Documentation"
+  },
+  "item.label.Blog": {
+    "message": "Blog",
+    "description": "Navbar item with label Blog"
+  },
+  "item.label.Marketplace": {
+    "message": "Marketplace",
+    "description": "Navbar item with label Marketplace"
+  },
+  "item.label.Pricing": {
+    "message": "Precios",
+    "description": "Navbar item with label Pricing"
+  },
+  "item.label.Launch App": {
+    "message": "Abrir la app",
+    "description": "Navbar item with label Launch App"
+  }
+}

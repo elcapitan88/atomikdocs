@@ -1,6 +1,7 @@
 // src/theme/Footer/index.js
 import React from 'react';
 import Link from '@docusaurus/Link';
+import {translate} from '@docusaurus/Translate';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import styles from './styles.module.css';
 
@@ -43,20 +44,20 @@ function MailIcon() {
 
 function Footer() {
   const productLinks = [
-    { label: 'Atomik App', href: 'https://atomiktrading.io' },
-    { label: 'Pricing', href: 'https://atomiktrading.io/pricing' },
-    { label: 'Marketplace', href: 'https://atomiktrading.io/marketplace' },
+    { label: translate({id: 'footer.link.atomikApp', message: 'Atomik App'}), href: 'https://atomiktrading.io' },
+    { label: translate({id: 'footer.link.pricing', message: 'Pricing'}), href: 'https://atomiktrading.io/pricing' },
+    { label: translate({id: 'footer.link.marketplace', message: 'Marketplace'}), href: 'https://atomiktrading.io/marketplace' },
   ];
 
   const companyLinks = [
-    { label: 'Contact', href: `mailto:${encodeURIComponent('support@atomiktrading.io')}?subject=${encodeURIComponent('[AtomikTrading Support]')}` },
+    { label: translate({id: 'footer.link.contact', message: 'Contact'}), href: `mailto:${encodeURIComponent('support@atomiktrading.io')}?subject=${encodeURIComponent('[AtomikTrading Support]')}` },
   ];
 
   const legalLinks = [
-    { label: 'Privacy Policy', href: '/legal/privacy-policy' },
-    { label: 'Terms of Service', href: '/legal/terms-of-service' },
-    { label: 'Cookie Policy', href: '/legal/cookie-policy' },
-    { label: 'Risk Disclosure', href: '/legal/risk-disclosure' },
+    { label: translate({id: 'footer.link.privacyPolicy', message: 'Privacy Policy'}), href: '/legal/privacy-policy' },
+    { label: translate({id: 'footer.link.termsOfService', message: 'Terms of Service'}), href: '/legal/terms-of-service' },
+    { label: translate({id: 'footer.link.cookiePolicy', message: 'Cookie Policy'}), href: '/legal/cookie-policy' },
+    { label: translate({id: 'footer.link.riskDisclosure', message: 'Risk Disclosure'}), href: '/legal/risk-disclosure' },
   ];
 
   const socialLinks = [
@@ -83,13 +84,13 @@ function Footer() {
               AtomikTrading
             </Link>
             <p className={styles.companyDescription}>
-              The strategy you choose works the market. You go about your day.
+              {translate({id: 'footer.companyDescription', message: 'The strategy you choose works the market. You go about your day.'})}
             </p>
           </div>
 
           {/* Product Links */}
           <div className={styles.linksColumn}>
-            <h3 className={styles.columnTitle}>Product</h3>
+            <h3 className={styles.columnTitle}>{translate({id: 'footer.column.product', message: 'Product'})}</h3>
             <ul className={styles.linksList}>
               {productLinks.map((link) => (
                 <li key={link.label}>
@@ -106,7 +107,7 @@ function Footer() {
 
           {/* Company Links */}
           <div className={styles.linksColumn}>
-            <h3 className={styles.columnTitle}>Company</h3>
+            <h3 className={styles.columnTitle}>{translate({id: 'footer.column.company', message: 'Company'})}</h3>
             <ul className={styles.linksList}>
               {companyLinks.map((link) => (
                 <li key={link.label}>
@@ -123,7 +124,7 @@ function Footer() {
 
           {/* Legal Links */}
           <div className={styles.linksColumn}>
-            <h3 className={styles.columnTitle}>Legal</h3>
+            <h3 className={styles.columnTitle}>{translate({id: 'footer.column.legal', message: 'Legal'})}</h3>
             <ul className={styles.linksList}>
               {legalLinks.map((link) => (
                 <li key={link.label}>
@@ -141,7 +142,7 @@ function Footer() {
 
         <div className={styles.footerBottom}>
           <p className={styles.copyright}>
-            © {new Date().getFullYear()} AtomikTrading. All rights reserved.
+            © {new Date().getFullYear()} AtomikTrading. {translate({id: 'footer.copyright.rightsReserved', message: 'All rights reserved.'})}
           </p>
           
           <div className={styles.socialLinks}>

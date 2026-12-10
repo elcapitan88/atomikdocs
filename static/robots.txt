@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://docs.atomiktrading.io/sitemap.xml
+Sitemap: https://docs.atomiktrading.io/es/sitemap.xml
