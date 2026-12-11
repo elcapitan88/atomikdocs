@@ -1,0 +1,141 @@
+---
+sidebar_position: 6
+title: "Marketplace de estrategias"
+description: "Explora, suscríbete y vende estrategias de trading en el marketplace de Atomik Trading, y conoce cómo se lleva el historial de cada estrategia."
+keywords: ["strategy marketplace", "buy trading strategy", "sell trading strategy", "creator monetization", "strategy track record", "marketplace de estrategias", "comprar estrategia de trading", "vender estrategia de trading"]
+---
+
+# Marketplace de estrategias
+
+El Marketplace de Atomik es donde eliges una estrategia para operar en una cuenta de futuros a tu nombre, y donde los creadores publican estrategias para que otros las operen. Los miembros Pro y Elite activan una estrategia publicada en su propia cuenta; los creadores pueden cobrar un precio mensual por las suyas.
+
+Cada estrategia tiene un solo historial, con todas sus operaciones. El historial sale de las propias señales en vivo de la estrategia, no de un backtest ni de nada que suba un creador. [Cómo se lleva el historial](#how-the-record-is-kept) explica exactamente qué cuenta.
+
+![El marketplace de Atomik: estrategias y sus historiales](/img/screenshots/marketplace.png)
+
+## Para suscriptores {#for-subscribers}
+
+### Explorar estrategias {#browsing-strategies}
+
+1. Ve al [Marketplace](https://atomiktrading.io/marketplace). No necesitas una cuenta para mirar.
+2. Explora las filas de arriba (**Las más estables ahora**, una fila por mercado, **Construyendo historial**), o usa **Todas las estrategias** para filtrar por mercado, frecuencia de operación y precio, ordenadas por las más estables primero, menor drawdown, historial más largo o más recientes
+3. Abre una estrategia para ver su historial completo: semanas en ganancia, resultado neto, peor racha, operaciones, tasa de acierto, duración típica de la posición y precio
+
+### Quién puede operar estrategias del marketplace {#who-can-run-marketplace-strategies}
+
+Las estrategias del marketplace, gratuitas o de pago, vienen con los planes **Pro** y **Elite**. Builder es para automatizar tus propias señales, así que no las incluye. Cualquiera puede explorar el marketplace y leer todos los historiales antes de elegir un plan.
+
+### Probar primero una estrategia en paper {#running-a-strategy-on-paper-first}
+
+Todos los planes incluyen una cuenta paper, con dinero simulado y precios reales del mercado. En Pro o Elite, puedes vincular primero una estrategia del marketplace a tu cuenta paper y ver cómo opera antes de llevarla a una cuenta real. Las estrategias de pago muestran **Ver el historial** antes de que te suscribas, para que puedas leer todas las operaciones antes de decidir.
+
+### Suscribirte a una estrategia {#subscribing-to-a-strategy}
+
+1. Abre el historial de la estrategia y haz clic en **Suscribirse** (en Pro o Elite)
+2. **Estrategias de pago**: completa el pago y la estrategia se agrega a tu cuenta. Las gratuitas se agregan de inmediato
+3. En el panel **Estrategias** del panel principal, vincula la estrategia a la cuenta en la que debe operar y define la cantidad
+
+Una vez vinculada y activada, la estrategia que elegiste opera esa cuenta por sí sola. No necesitas vigilarla.
+
+### Gestionar tus suscripciones {#managing-subscriptions}
+
+Consulta y gestiona tus suscripciones del marketplace en **Estrategias**:
+
+- **Activar/Desactivar**: enciende o apaga la ejecución sin cancelar la suscripción
+- **Cambiar cuenta de bróker**: cambia qué cuenta ejecuta la estrategia
+- **Cancelar suscripción**: deja de recibir señales por completo
+
+### Requisitos por plan {#tier-requirements}
+
+| Acción | Plan requerido |
+|--------|--------------|
+| Explorar el marketplace | Cualquiera, sin necesidad de cuenta |
+| Operar estrategias del marketplace (gratuitas o de pago, en paper o en real) | Pro o Elite |
+| Vender estrategias | Pro o Elite |
+
+## Para creadores {#for-creators}
+
+### Publicar una estrategia {#publishing-a-strategy}
+
+Para vender estrategias en el marketplace, necesitas:
+
+1. Un plan Pro o Elite (Builder no puede vender)
+2. Un perfil de creador con los pagos configurados (**Configuración > Creador** te guía en el proceso)
+
+**Publicar:**
+
+1. Crea tu estrategia en el panel **Estrategias** del panel principal (**+ Crear**) y elige la intención **Monetizar estrategia**, o compártela gratis con la intención **Compartir gratis** para construir primero un historial
+2. Configura tu publicación:
+   - **Nombre y descripción**: qué hace la estrategia, qué opera y su perfil de riesgo
+   - **Precio**: gratis, o un precio de suscripción mensual que tú defines
+3. Publica: tu estrategia aparece en el [marketplace](https://atomiktrading.io/marketplace) y su historial se construye a partir de sus señales en vivo
+
+**Tu historial sale de las señales en vivo de tu estrategia.** Cada operación se registra cuando se dispara la señal, al precio de la señal. No puedes subir resultados, y las operaciones perdedoras se quedan en el historial. Una estrategia gratuita con un historial estable es la mejor página de ventas que puede tener una de pago. Las reglas están en [Cómo se lleva el historial](#how-the-record-is-kept).
+
+### Ponerle precio a tu estrategia {#pricing-your-strategy}
+
+Tú defines el precio; Atomik cobra una comisión de plataforma según tu nivel de creador:
+
+| Nivel de creador | Rango de suscriptores | Comisión de plataforma | Lo que te quedas |
+|-------------|-----------------|-------------|----------|
+| **Bronze** | 0–99 suscriptores | 20% | 80% |
+| **Silver** | 100–199 suscriptores | 15% | 85% |
+| **Gold** | 200+ suscriptores | 10% | 90% |
+
+Tu nivel de creador sube automáticamente a medida que crece tu número de suscriptores.
+
+**Ejemplo:** si cobras $29/mes y tienes 50 suscriptores (nivel Bronze):
+- Bruto: $1,450/mes
+- Comisión de plataforma (20%): $290
+- Tu pago: $1,160/mes
+
+### Gestionar tus estrategias {#managing-your-strategies}
+
+En **Configuración > Creador**, puedes:
+
+- Ver el número de suscriptores y tus ganancias
+- Actualizar precios y descripciones
+- Activar/desactivar publicaciones
+- Seguir tu historial de pagos
+
+## Cómo se lleva el historial {#how-the-record-is-kept}
+
+Cada estrategia del marketplace tiene un solo historial, llevado de la misma forma para todas:
+
+- **A partir de las propias señales en vivo de la estrategia.** Cada operación se registra cuando la estrategia da la señal, al precio de la señal. No es un backtest, y no se construye a partir de las ejecuciones en los brókers de los suscriptores.
+- **Un mercado por estrategia.** El historial sigue un mercado fijo: el que la estrategia más ha operado. Se elige una sola vez y nunca se cambia al mercado que se vea mejor. Un creador puede declarar un mercado en su lugar; cuenta desde la declaración en adelante, y no se agrega nada de antes.
+- **A 1 contrato, antes de comisiones y slippage.** Las ejecuciones reales pueden ser distintas del historial.
+- **Se excluyen las filas que no pueden ser operaciones reales:** una fila marcada como relleno histórico (backfill), un stop loss fijo que cerró en ganancia, o una duración de posición que no pudo haber ocurrido.
+- **Las operaciones y semanas perdedoras se quedan.** Primero van las semanas en ganancia, debajo está el resultado neto en dólares, y la peor racha siempre se muestra.
+- **El ranking toma tiempo.** Una estrategia entra al ranking (**Las más estables**) solo cuando tiene 8 semanas y 20 operaciones en su historial y va en ganancia en total. Las estrategias más nuevas igual muestran sus números, con la etiqueta **Construyendo historial**.
+
+Los resultados pasados no garantizan resultados futuros. Cualquier estrategia puede perder dinero, a veces durante semanas.
+
+## Cómo funciona (por dentro) {#how-it-works-under-the-hood}
+
+Cuando un suscriptor activa una estrategia del marketplace:
+
+1. Se crea una **estrategia activada** que vincula el webhook del creador con la cuenta de bróker del suscriptor
+2. Cuando se dispara el webhook del creador, las señales van a **todos los suscriptores** que tienen la estrategia activa
+3. La operación de cada suscriptor se ejecuta de forma independiente, con su propio tamaño de posición
+4. El creador nunca tiene acceso a las cuentas ni a las posiciones de los suscriptores
+
+## Buenas prácticas {#best-practices}
+
+### Para suscriptores {#for-subscribers-1}
+- **Lee todo el historial** antes de suscribirte a una estrategia de pago, incluida la peor racha
+- **Pruébala primero en tu cuenta paper** para ver cómo funciona la ejecución del marketplace
+- **Empieza con 1 contrato** hasta que te sientas cómodo con el comportamiento de la estrategia que elegiste
+- **Revisa de vez en cuando**: el panel muestra todas las operaciones, así que puedes confirmar que coinciden con lo que esperas
+
+### Para creadores {#for-creators-1}
+- **Escribe descripciones claras**: explica qué hace la estrategia, qué instrumentos opera y el riesgo esperado
+- **Ponle un precio competitivo**: revisa cuánto cobran estrategias similares
+- **Mantén tu estrategia**: los suscriptores esperan una calidad de señales constante
+- **Construye primero un historial**: una publicación gratuita con algunas semanas estables en su historial es el mejor marketing que puede tener una publicación de pago
+
+## Próximos pasos {#next-steps}
+
+- [Estrategias de trading](./trading-strategies): cómo funcionan las estrategias activadas
+- [Copy trading](./copy-trading): opera una estrategia en varias de tus cuentas
+- [Suscripción y precios](./subscription-pricing): requisitos de plan para acceder al marketplace

@@ -3,12 +3,14 @@
 IndexNow (https://www.indexnow.org) lets a site ping search engines the moment a page is published instead of
 waiting for the next crawl. Bing feeds ChatGPT search and Copilot, so a new post can be cited days sooner.
 
-    python scripts/indexnow.py diff build/sitemap.xml     # before deploy: prints the changed URLs as JSON
+    python scripts/indexnow.py diff build/sitemap.xml build/es/sitemap.xml   # before deploy: changed URLs as JSON
     python scripts/indexnow.py submit '<json list>'       # after deploy: sends them
 
 `diff` compares the freshly built sitemap with the one live right now: a URL is sent when it's new, or its
 <lastmod> (the page's last git commit, sitemap lastmod: 'date') is newer than the live one. `--all` sends every
 URL (a one-off, e.g. the first run). Unchanged pages are never resent: IndexNow asks for changed URLs only.
+Each locale has its own sitemap (build/sitemap.xml, build/es/sitemap.xml); each is compared with the live one at
+the same path (a locale not live yet counts as all new).
 
 The key is public by design: it's the file static/<KEY>.txt, served at the site root, which proves we own the
 host. Standard library only (runs on the GitHub runner without pip).
@@ -37,10 +39,10 @@ def parse(xml_text):
     return out
 
 
-def live_sitemap():
+def live_sitemap(url=LIVE_SITEMAP):
     try:
         # urllib's default "Python-urllib" user agent gets a 403 from the docs host.
-        req = urllib.request.Request(LIVE_SITEMAP, headers={"User-Agent": "atomik-docs-indexnow/1.0"})
+        req = urllib.request.Request(url, headers={"User-Agent": "atomik-docs-indexnow/1.0"})
         with urllib.request.urlopen(req, timeout=20) as r:
             return parse(r.read().decode("utf-8"))
     except Exception as e:  # first deploy, outage: treat as empty -> everything counts as new
@@ -78,10 +80,14 @@ def submit(urls):
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "diff":
-        with open(sys.argv[2], encoding="utf-8") as f:
-            new = parse(f.read())
-        urls = sorted(new) if "--all" in sys.argv else changed(new, live_sitemap())
-        print(json.dumps(urls, separators=(",", ":")))
+        urls = []
+        for path in (a for a in sys.argv[2:] if a != "--all"):
+            with open(path, encoding="utf-8") as f:
+                new = parse(f.read())
+            # build/sitemap.xml -> /sitemap.xml, build/es/sitemap.xml -> /es/sitemap.xml
+            rel = path.replace("\\", "/").split("build/", 1)[-1]
+            urls += sorted(new) if "--all" in sys.argv else changed(new, live_sitemap(f"https://{HOST}/{rel}"))
+        print(json.dumps(sorted(set(urls)), separators=(",", ":")))
     elif cmd == "submit":
         sys.exit(submit(json.loads(sys.argv[2] or "[]")))
     else:

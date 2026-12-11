@@ -1,0 +1,46 @@
+{
+  "link.title.Documentation": {
+    "message": "Documentación",
+    "description": "The title of the footer links column with title=Documentation in the footer"
+  },
+  "link.title.Community": {
+    "message": "Comunidad",
+    "description": "The title of the footer links column with title=Community in the footer"
+  },
+  "link.item.label.Introduction": {
+    "message": "Introducción",
+    "description": "The label of footer link with label=Introduction linking to /intro"
+  },
+  "link.item.label.First Trade Guide": {
+    "message": "Guía de tu primera operación",
+    "description": "The label of footer link with label=First Trade Guide linking to /guides/first-trade"
+  },
+  "link.item.label.Broker Setup": {
+    "message": "Configurar bróker",
+    "description": "The label of footer link with label=Broker Setup linking to /guides/broker-connection"
+  },
+  "link.item.label.Webhook Setup": {
+    "message": "Configurar webhooks",
+    "description": "The label of footer link with label=Webhook Setup linking to /guides/webhook-setup"
+  },
+  "link.item.label.Marketplace": {
+    "message": "Marketplace",
+    "description": "The label of footer link with label=Marketplace linking to /guides/marketplace"
+  },
+  "link.item.label.FAQ": {
+    "message": "Preguntas frecuentes",
+    "description": "The label of footer link with label=FAQ linking to /guides/faq"
+  },
+  "link.item.label.X (Twitter)": {
+    "message": "X (Twitter)",
+    "description": "The label of footer link with label=X (Twitter) linking to https://x.com/atomiktrades"
+  },
+  "link.item.label.YouTube": {
+    "message": "YouTube",
+    "description": "The label of footer link with label=YouTube linking to https://www.youtube.com/@AtomikTrading"
+  },
+  "link.item.label.TikTok": {
+    "message": "TikTok",
+    "description": "The label of footer link with label=TikTok linking to https://www.tiktok.com/@atomiktrading"
+  }
+}

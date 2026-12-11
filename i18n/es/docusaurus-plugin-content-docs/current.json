@@ -1,0 +1,102 @@
+{
+  "version.label": {
+    "message": "Siguiente",
+    "description": "The label for version current"
+  },
+  "sidebar.tutorialSidebar.category.Getting Started": {
+    "message": "Primeros pasos",
+    "description": "The label for category 'Getting Started' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Getting Started.link.generated-index.title": {
+    "message": "Primeros pasos",
+    "description": "The generated-index page title for category 'Getting Started' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Getting Started.link.generated-index.description": {
+    "message": "Cuentas, brókers y tu primera operación automatizada: empieza en paper y pasa a real cuando funcione.",
+    "description": "The generated-index page description for category 'Getting Started' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Automation": {
+    "message": "Automatización",
+    "description": "The label for category 'Automation' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Automation.link.generated-index.title": {
+    "message": "Automatización",
+    "description": "The generated-index page title for category 'Automation' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Automation.link.generated-index.description": {
+    "message": "Entran señales, salen ejecuciones: webhooks, activación de estrategias y copy trading en varias cuentas.",
+    "description": "The generated-index page description for category 'Automation' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Build & Test": {
+    "message": "Crear y probar",
+    "description": "The label for category 'Build & Test' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Build & Test.link.generated-index.title": {
+    "message": "Crear y probar",
+    "description": "The generated-index page title for category 'Build & Test' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Build & Test.link.generated-index.description": {
+    "message": "De la idea a una estrategia validada y con backtest: con IA, con tu propio Python o con Claude vía MCP.",
+    "description": "The generated-index page description for category 'Build & Test' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Marketplace": {
+    "message": "Marketplace",
+    "description": "The label for category 'Marketplace' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Account": {
+    "message": "Cuenta",
+    "description": "The label for category 'Account' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Account.link.generated-index.title": {
+    "message": "Cuenta",
+    "description": "The generated-index page title for category 'Account' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Account.link.generated-index.description": {
+    "message": "Planes y facturación, seguridad y respuestas a las preguntas más comunes.",
+    "description": "The generated-index page description for category 'Account' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Compare": {
+    "message": "Comparativas",
+    "description": "The label for category 'Compare' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Compare.link.generated-index.title": {
+    "message": "Comparativas",
+    "description": "The generated-index page title for category 'Compare' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Compare.link.generated-index.description": {
+    "message": "Comparaciones honestas y con fecha frente a otras herramientas de automatización para TradingView.",
+    "description": "The generated-index page description for category 'Compare' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Legal": {
+    "message": "Legal",
+    "description": "The label for category 'Legal' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.link.Atomik vs PickMyTrade": {
+    "message": "Atomik vs PickMyTrade (en inglés)",
+    "description": "The label for link 'Atomik vs PickMyTrade' in sidebar 'tutorialSidebar', linking to 'https://www.atomiktrading.io/compare/atomik-vs-pickmytrade'"
+  },
+  "sidebar.tutorialSidebar.link.PickMyTrade alternatives": {
+    "message": "Alternativas a PickMyTrade (en inglés)",
+    "description": "The label for link 'PickMyTrade alternatives' in sidebar 'tutorialSidebar', linking to 'https://atomiktrading.io/compare/pickmytrade-alternatives'"
+  },
+  "sidebar.tutorialSidebar.link.TradersPost alternatives": {
+    "message": "Alternativas a TradersPost (en inglés)",
+    "description": "The label for link 'TradersPost alternatives' in sidebar 'tutorialSidebar', linking to 'https://atomiktrading.io/compare/traderspost-alternatives'"
+  },
+  "sidebar.tutorialSidebar.link.Atomik vs TradingConnector": {
+    "message": "Atomik vs TradingConnector (en inglés)",
+    "description": "The label for link 'Atomik vs TradingConnector' in sidebar 'tutorialSidebar', linking to 'https://www.atomiktrading.io/compare/atomik-vs-tradingconnector'"
+  },
+  "sidebar.tutorialSidebar.link.Atomik vs WebhookTrade": {
+    "message": "Atomik vs WebhookTrade (en inglés)",
+    "description": "The label for link 'Atomik vs WebhookTrade' in sidebar 'tutorialSidebar', linking to 'https://www.atomiktrading.io/compare/atomik-vs-webhooktrade'"
+  },
+  "sidebar.tutorialSidebar.link.Atomik vs TradersPost": {
+    "message": "Atomik vs TradersPost (en inglés)",
+    "description": "The label for link 'Atomik vs TradersPost' in sidebar 'tutorialSidebar', linking to 'https://atomiktrading.io/compare/atomik-vs-traderspost'"
+  },
+  "sidebar.tutorialSidebar.doc.Introduction": {
+    "message": "Introducción",
+    "description": "The label for the doc item 'Introduction' in sidebar 'tutorialSidebar', linking to the doc intro"
+  }
+}

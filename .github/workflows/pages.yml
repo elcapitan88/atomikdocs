@@ -40,10 +40,12 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # `docusaurus build` builds every locale in docusaurus.config.js (English at /, Spanish at /es/).
       - run: npm run build
       # Before deploying, while the old site is still live: which pages are new or changed (scripts/indexnow.py).
+      # One sitemap per locale.
       - id: indexnow
-        run: echo "urls=$(python3 scripts/indexnow.py diff build/sitemap.xml $ALL)" >> "$GITHUB_OUTPUT"
+        run: echo "urls=$(python3 scripts/indexnow.py diff build/sitemap.xml build/es/sitemap.xml $ALL)" >> "$GITHUB_OUTPUT"
         env:
           ALL: ${{ inputs.indexnow_all && '--all' || '' }}
       - uses: actions/upload-pages-artifact@v3
