@@ -10,7 +10,7 @@ keywords: ["AI strategy builder", "AI trading strategy", "no-code trading strate
 
 The Strategy Builder turns a plain-English description of a trading idea into working Python strategy code — validated, backtested against real historical data, and ready to activate on a paper or live account. No programming required, though you can read and edit every line it writes.
 
-It lives on your **dashboard**: open **ARIA** in the right panel (or **Builder** in the sidebar, which opens the same place). The chart, your backtest's trades and your live trading all stay on the same screen. The old `/strategy-builder` page now opens the dashboard, and every old link still lands in the right place.
+It lives on your **dashboard**: open **ARIA** in the right panel (or **Build with ARIA** in the sidebar, which opens the same place). The chart, your backtest's trades and your live trading all stay on the same screen. The old `/strategy-builder` page now opens the dashboard, and every old link still lands in the right place.
 
 ## How it works
 
@@ -18,11 +18,11 @@ It lives on your **dashboard**: open **ARIA** in the right panel (or **Builder**
 Describe the idea → ARIA writes Python → validated in the engine's sandbox → backtest on your chart → refine → activate
 ```
 
-1. **Describe** — tell ARIA what you want: "Go long on a 5-minute opening-range breakout on MNQ, 20-tick stop, 40-tick target, flat by 4 PM." ARIA lays out the rules it understood, marks anything it **assumed**, and asks when something is missing. The more specific you are about entries, exits and sessions, the better the first draft.
+1. **Describe** — tell ARIA what you want: "Go long on a 5-minute opening-range breakout on MNQ, 20-tick stop, 40-tick target, flat by 4 PM." ARIA lays out the rules it understood, marks anything it **assumed**, and asks when something is missing. The more specific you are about entries, exits and sessions, the better the first draft. Want to check the rules before anything is written? Say "show me the rules first" (or start with "stop"): ARIA lays them out and asks her questions, and writes no code and runs no backtest until you say go.
 2. **Generate** — ARIA writes a complete strategy against Atomik's strategy contract: the same `BaseStrategy` interface the live engine runs, and checks it. The code card shows whether it passed, with line numbers for anything that didn't.
-3. **Backtest** — ask ARIA ("backtest it on MNQ 5m for the last 3 months"), or open **Backtest results** under the chart and use **New backtest** to pick the symbol, timeframe and dates yourself. Every trade appears on the chart with its stop and target; step through them with ◀ ▶ (or `[` `]`). You get win rate, profit factor, drawdown, the equity curve and the full trade log.
+3. **Backtest** — ask ARIA ("backtest it on MNQ 5m for the last 3 months"), or open **Backtest results** under the chart and use **New backtest** to pick the symbol, timeframe and dates yourself. Every trade appears on the chart with its stop and target; step through them with ◀ ▶ (or `[` `]`). You get win rate, profit factor, drawdown, the equity curve and the full trade log. If a backtest takes no trades at all, ARIA checks her own code and tells you why in plain words, at no cost.
 4. **Refine** — ask for changes ("add a volume filter", "move the stop to 30 ticks") and re-test. Asking *questions* about your strategy costs no credits.
-5. **Activate** — when you're happy, click **Activate**, pick the accounts (paper is ticked first), and confirm. It runs on Atomik's engine against live market data — start on [paper](./paper-trading). Paper and real fills then show on the chart next to what the backtest expected.
+5. **Activate** — when you're happy, click **Activate**, pick the accounts (paper is ticked first), optionally set dollar **risk limits** (per trade, daily loss, daily profit, max total loss), and confirm. No account connected yet? The card links you to connect one. It runs on Atomik's engine against live market data — start on [paper](./paper-trading). Paper and real fills then show on the chart next to what the backtest expected.
 
 ## See the rules as a diagram
 
@@ -30,13 +30,23 @@ Open the **Rules** tab under the chart (or **Open diagram** on ARIA's rules card
 
 Click any card to change it yourself: a stop, a target, a session, an entry condition. Your edits show as "rules changed by hand"; press **Rebuild** and ARIA rewrites the code to match, then you backtest again. **Undo my changes** puts the rules back.
 
+With a backtest open, switch **Click a rule to** from **Edit it** to **See its trades**: clicking a card then narrows the chart and the trade log to the trades that rule opened or closed (**Show all trades** clears it), and picking a trade lights up the rules that opened and closed it.
+
+Prefer to lay the rules out yourself? With no strategy open, **Start from an empty board** gives you a blank board to fill in; **Rebuild** then has ARIA write the code.
+
 ## Your strategies
 
-**My strategies** (the library button at the top of ARIA) lists everything you've built: open one to put it on the chart, backtest it again, duplicate it, read its rules, publish it to the [marketplace](./marketplace), or delete it (a strategy that's trading can't be deleted). Every backtest is kept: **Backtest results → Backtests** lists a strategy's runs and compares any two, and **Forward test** shows how it has really done on your accounts, trade by trade, next to the backtest.
+**My strategies** (the library button at the top of ARIA) lists everything you've built: open one to put it on the chart, backtest it again, duplicate it, read its rules, publish it to the [marketplace](./marketplace) (Pro and Elite), or delete it (a strategy that's trading can't be deleted). **Select** deletes several at once, and **Explore variations** in a strategy's menu starts an ARIA Research plan from it. Every backtest is kept: **Backtest results → Backtests** lists a strategy's runs and compares any two, and **Forward test** shows how it has really done on your accounts, trade by trade, next to the backtest.
 
 ## Paste a TradingView Pine strategy
 
-Paste a Pine Script strategy into ARIA and send it. ARIA imports it as written, tells you what it supports and what it doesn't, and previews its trades on your chart for free. You can then backtest it and activate it like any other strategy. Imported Pine strategies run on paper accounts.
+Paste a Pine Script strategy into ARIA and send it. ARIA imports it as written, tells you what it supports and what it doesn't, and previews its trades on your chart for free. You can then backtest it and activate it like any other strategy.
+
+Is it a Pine *indicator* (it only sends alerts)? ARIA's import card offers **Trade its alerts**, which makes a strategy copy that trades them; see [Trade a Pine indicator as a strategy](./pine-indicator-as-strategy).
+
+## Paste your own Python
+
+Already have a strategy written for Atomik's engine? Paste the Python into ARIA and send it. ARIA spots it, checks it with the same validator the engine uses and saves it **as written**: no AI rewrite, no credits. Then backtest and activate it like any other strategy.
 
 ## ARIA Research
 
@@ -66,7 +76,7 @@ AI work is billed in credits, priced by what each action actually costs:
 | Pro | 300 | 200 |
 | Elite | 600 | 500 |
 
-Credits reset at the start of each billing month, with a daily ceiling so one busy day can't consume the whole month. Builder uses the Standard AI model; on Pro and Elite you can switch on the **Premium** model (under ARIA's message box) for longer, more intricate strategies, at 2 extra credits per build. Your remaining credits are always shown there too.
+Credits reset at the start of each billing month, with a daily ceiling so one busy day can't consume the whole month. Builder uses the Standard AI model; on Pro and Elite you can switch on the **Premium** model (under ARIA's message box) for longer, more intricate strategies, at 2 extra credits per build or change. Your remaining credits are always shown there too.
 
 ## Symbols and data
 
