@@ -51,7 +51,7 @@ Your firm's rules on automated trading are between you and the firm, so check th
 |---|---|---|---|
 | **Price** | $49/mo | $129/mo | $349/mo |
 | **Live Accounts** | 3 | 10 | 25 |
-| **Paper Accounts** | 3 | 3 | 3 |
+| **Paper Accounts** | 5 | 15 | 30 |
 | **Webhook Strategies** | 3 | 10 | 30 |
 | **Your Own Strategies on Atomik's Engine** | 3 | 15 | 30 |
 | **Copy Trading** | 1 leader, 2 followers | 3 groups | Unlimited |
