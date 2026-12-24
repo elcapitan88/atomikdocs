@@ -92,7 +92,7 @@ This lets you scale one strategy across multiple accounts without increasing per
 |------|------------------|
 | Builder ($49/mo) | 3 (your own) |
 | Pro ($129/mo) | 15 |
-| Elite ($349/mo) | Unlimited |
+| Elite ($349/mo) | 30 |
 
 ## Best Practices
 

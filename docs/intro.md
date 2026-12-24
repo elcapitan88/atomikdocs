@@ -52,8 +52,8 @@ Your firm's rules on automated trading are between you and the firm, so check th
 | **Price** | $49/mo | $129/mo | $349/mo |
 | **Live Accounts** | 3 | 10 | 25 |
 | **Paper Accounts** | 3 | 3 | 3 |
-| **Webhook Strategies** | 3 | 10 | Unlimited |
-| **Your Own Strategies on Atomik's Engine** | 3 | 15 | Unlimited |
+| **Webhook Strategies** | 3 | 10 | 30 |
+| **Your Own Strategies on Atomik's Engine** | 3 | 15 | 30 |
 | **Copy Trading** | 1 leader, 2 followers | 3 groups | Unlimited |
 | **Marketplace** | No | Subscribe + Sell | Subscribe + Sell |
 | **ARIA Research & Interactive Brokers** | No | Yes | Yes |

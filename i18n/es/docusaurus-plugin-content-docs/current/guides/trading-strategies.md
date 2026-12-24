@@ -92,7 +92,7 @@ Esto te permite escalar una estrategia en varias cuentas sin aumentar el riesgo 
 |------|------------------|
 | Builder ($49/mes) | 3 (propias) |
 | Pro ($129/mes) | 15 |
-| Elite ($349/mes) | Ilimitadas |
+| Elite ($349/mes) | 30 |
 
 ## Buenas prácticas {#best-practices}
 

@@ -52,8 +52,8 @@ Las reglas de tu firma sobre el trading automatizado son un asunto entre tú y l
 | **Precio** | $49/mes | $129/mes | $349/mes |
 | **Cuentas reales** | 3 | 10 | 25 |
 | **Cuentas paper** | 3 | 3 | 3 |
-| **Estrategias por webhook** | 3 | 10 | Ilimitadas |
-| **Tus propias estrategias en el motor de Atomik** | 3 | 15 | Ilimitadas |
+| **Estrategias por webhook** | 3 | 10 | 30 |
+| **Tus propias estrategias en el motor de Atomik** | 3 | 15 | 30 |
 | **Copy trading** | 1 líder, 2 seguidores | 3 grupos | Ilimitado |
 | **Marketplace** | No | Suscribirse + vender | Suscribirse + vender |
 | **ARIA Research e Interactive Brokers** | No | Sí | Sí |
