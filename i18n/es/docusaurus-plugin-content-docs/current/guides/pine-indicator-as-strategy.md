@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: "Opera las alertas de un indicador de Pine"
-description: "Convierte un indicador de Pine Script en una estrategia que opera sus propias alertas: elige qué alerta compra y cuál vende, define un stop y Atomik guarda una copia como estrategia que puedes probar y activar."
+description: "Convierte un indicador de Pine Script en una estrategia que opera sus propias alertas, desde tu panel: elige qué alerta compra y cuál vende, define un stop y Atomik guarda una copia como estrategia que puedes probar y activar."
 keywords: ["indicador Pine Script a estrategia", "operar alertas de TradingView", "estrategia alertcondition", "automatizar indicador Pine", "automatización Pine Script"]
 ---
 
@@ -9,23 +9,21 @@ keywords: ["indicador Pine Script a estrategia", "operar alertas de TradingView"
 
 Un **indicador** de Pine Script dibuja señales y envía alertas, pero no tiene órdenes de compra ni de venta propias, así que por sí solo no puede operar. La mayoría de los indicadores sí dicen exactamente cuándo comprar y vender con sus alertas (`alertcondition(...)`). **Usar como estrategia** aprovecha esas alertas: eliges qué alerta compra y cuál vende, y Atomik escribe una **copia como estrategia** del script que las opera.
 
-Tu indicador queda exactamente igual. La copia se guarda en tu Builder como **"Nombre (strategy)"**, y la pruebas y activas como cualquier otra estrategia de Pine. Crear la copia es gratis: no usa créditos de IA.
+Tu indicador queda exactamente igual. La copia se guarda con tus estrategias como **"Nombre (strategy)"**, y la pruebas y activas como cualquier otra estrategia de Pine. Crear la copia es gratis: no usa créditos de IA.
 
 ## Lo que necesitas
 
 | Requisito | Por qué |
 |---|---|
-| Un indicador de Pine en el motor Pine de Atomik | Impórtalo en el Builder o pégalo en ARIA |
+| Un indicador de Pine en el motor Pine de Atomik | Pégalo en ARIA desde tu panel |
 | Al menos un `alertcondition(...)` en el script | Son las alertas que puedes operar. Si no tiene, mira [¿Sin alertas?](#no-alerts) |
 | Una cuenta de papel para empezar | Empieza siempre en [papel](./paper-trading). Las cuentas de bróker necesitan un backtest primero |
 
-## Tres formas de hacerlo
+## Dos formas de hacerlo, ambas desde tu panel
 
-**Desde tu panel.** Abre **Activar una estrategia** y selecciona tu indicador. Aparece marcado como *indicador, solo gráfico*. Debajo se abre un formulario corto: elige las alertas y actívala en tu cuenta de papel.
+**Con ARIA.** Pega el indicador en ARIA. Cuando se importe, la tarjeta muestra **Operar sus alertas**: haz clic (o pídele *"haz que mi SuperTrend opere sus alertas de compra y venta"*). ARIA muestra las alertas del script, te pregunta cuáles usar, crea la copia y te ofrece verla en el gráfico y hacer un backtest.
 
-**Desde el Builder.** Abre el indicador. En el panel **Vista previa en vivo**, haz clic en **Convertir en estrategia**, elige las alertas y guarda. La nueva estrategia se abre para que hagas el backtest.
-
-**Con ARIA.** Pídele algo como *"haz que mi SuperTrend opere sus alertas de compra y venta"*. ARIA muestra las alertas del script, te pregunta cuáles usar, crea la copia y te ofrece verla en el gráfico y hacer un backtest.
+**Al activarlo.** Si el indicador ya está en tu gráfico, abre **Activar una estrategia** y selecciónalo. Aparece marcado como *indicador, solo gráfico*. Debajo se abre un formulario corto: elige las alertas y actívala en tu cuenta de papel.
 
 ## Las opciones
 
@@ -58,7 +56,7 @@ La estrategia opera **las mismas señales** que las alertas del indicador, pero 
 ## Antes de operar en real
 
 1. **Actívala primero en papel** y observa algunas operaciones.
-2. **Haz el backtest de la copia** en el Builder. Las cuentas de bróker (cualquier cuenta que no sea de papel) necesitan un backtest antes de activar la estrategia en ellas.
+2. **Haz el backtest de la copia**: pídeselo a ARIA. Las cuentas de bróker (cualquier cuenta que no sea de papel) necesitan un backtest antes de activar la estrategia en ellas.
 3. Después actívala en tu cuenta de bróker.
 
 ## ¿Sin alertas? {#no-alerts}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: "Trade a Pine Indicator's Alerts"
-description: "Turn a Pine Script indicator into a strategy that trades its own alerts: pick which alert buys and which sells, set a stop, and Atomik saves a strategy copy you can backtest and activate."
+description: "Turn a Pine Script indicator into a strategy that trades its own alerts, right from your dashboard: pick which alert buys and which sells, set a stop, and Atomik saves a strategy copy you can backtest and activate."
 keywords: ["Pine Script indicator to strategy", "trade TradingView indicator alerts", "alertcondition strategy", "automate Pine indicator", "Pine Script automation"]
 ---
 
@@ -9,23 +9,21 @@ keywords: ["Pine Script indicator to strategy", "trade TradingView indicator ale
 
 A Pine Script **indicator** draws signals and sends alerts, but it has no buy or sell orders of its own, so on its own it can't trade. Most indicators still say exactly when to buy and sell through their alerts (`alertcondition(...)`). **Run as strategy** uses those alerts: you pick which alert buys and which sells, and Atomik writes a **strategy copy** of the script that trades them.
 
-Your indicator stays exactly as it is. The copy is saved in your Builder as **"Name (strategy)"**, and you backtest and activate it like any other Pine strategy. Making the copy is free: no AI credits are used.
+Your indicator stays exactly as it is. The copy is saved with your strategies as **"Name (strategy)"**, and you backtest and activate it like any other Pine strategy. Making the copy is free: no AI credits are used.
 
 ## What you need
 
 | Requirement | Why |
 |---|---|
-| A Pine indicator on Atomik's Pine engine | Import it in the Builder or paste it into ARIA |
+| A Pine indicator on Atomik's Pine engine | Paste it into ARIA on your dashboard |
 | At least one `alertcondition(...)` in the script | These are the alerts you can trade. If it has none, see [No alerts?](#no-alerts) |
 | A paper account to start on | Always start on [paper](./paper-trading). Broker accounts need a backtest first |
 
-## Three ways to do it
+## Two ways to do it, both on your dashboard
 
-**From your dashboard.** Open **Activate a strategy** and pick your indicator. It's labelled *indicator, chart only*. A short form opens under it: pick the alerts, then activate on your paper account.
+**With ARIA.** Paste the indicator into ARIA. When it's imported, the card shows **Trade its alerts**: click it (or just ask *"make my SuperTrend trade its buy and sell alerts"*). ARIA lists the script's alerts, asks which ones to use, makes the copy, and offers a chart preview and a backtest.
 
-**From the Builder.** Open the indicator. In the **Live preview** panel, click **Make it a strategy**, pick the alerts and save. The new strategy opens so you can backtest it.
-
-**With ARIA.** Ask something like *"make my SuperTrend trade its buy and sell alerts"*. ARIA lists the script's alerts, asks which ones to use, makes the copy, and offers a chart preview and a backtest.
+**When you activate it.** If the indicator is already on your chart, open **Activate a strategy** and pick it. It's labelled *indicator, chart only*. A short form opens under it: pick the alerts, then activate on your paper account.
 
 ## The choices
 
@@ -58,7 +56,7 @@ The strategy trades the **same signals** as the indicator's alerts, but not alwa
 ## Before you go live
 
 1. **Activate it on paper first** and watch a few trades.
-2. **Backtest the copy** in the Builder. Broker accounts (anything that isn't paper) need a backtest before the strategy can go on them.
+2. **Backtest the copy**: ask ARIA to backtest it. Broker accounts (anything that isn't paper) need a backtest before the strategy can go on them.
 3. Then activate it on your broker account.
 
 ## No alerts? {#no-alerts}
