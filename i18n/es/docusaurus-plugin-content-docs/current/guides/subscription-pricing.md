@@ -29,7 +29,7 @@ Atomik Trading tiene tres planes: **Builder**, **Pro** y **Elite**. Todos los pl
 | **Indicadores de Pine Script** | 3 (1 con alertas) | 10 (6 con alertas) | 25 (15 con alertas) |
 | **Copy trading** | 1 líder a 2 seguidores | 3 grupos, 10 seguidores | Grupos ilimitados |
 | **Estrategias del marketplace** | No | Sí | Sí |
-| **Vender en el marketplace** | No | Sí | Sí |
+| **Vender en el marketplace** | [Si te aprobamos](https://atomiktrading.io/es/sell) | Sí | Sí |
 | **ARIA Research** | No | Sí | Sí |
 | **Interactive Brokers** | No | Sí | Sí |
 | **Lo hacemos por ti** (llamada de configuración, seguimiento de órdenes, reporte semanal, línea directa con el fundador) | No | No | Sí |
@@ -51,7 +51,7 @@ diario para que un solo día con mucha actividad no consuma todo el mes.
 
 **Builder: automatiza tus propias señales.** Crea estrategias con el AI Strategy Builder, hazles backtest y pruébalas en paper. Después opera en real hasta 3 de tus propias estrategias en el motor de Atomik, o envía tus propias señales desde alertas de TradingView (o desde cualquier otro lugar) a hasta 3 estrategias de webhook, en hasta 3 cuentas de bróker reales. El copy trading está incluido en el plan: una cuenta líder que se copia a dos seguidoras. El trading manual desde el gráfico funciona en todas las cuentas.
 
-Builder no incluye estrategias del marketplace (suscribirte a la estrategia de otra persona o comprarla), vender en el marketplace, ARIA Research ni Interactive Brokers.
+Builder no incluye estrategias del marketplace (suscribirte a la estrategia de otra persona o comprarla), ARIA Research ni Interactive Brokers. Puedes vender tus propias estrategias si envías tu [solicitud](https://atomiktrading.io/es/sell) y te aprobamos.
 
 **Pro: agrega estrategias con un historial en vivo que puedes revisar.** Todo lo de Builder, más las estrategias del marketplace: cada una tiene un historial de todas sus operaciones a partir de sus propias señales en vivo, y el motor de Atomik la opera en tu cuenta. Pro también agrega hasta 10 cuentas reales, 10 estrategias de webhook, 15 estrategias funcionando a la vez, copy trading con 3 grupos y 10 seguidores, ARIA Research, Interactive Brokers, vender en el marketplace y el modelo de IA premium para estrategias más largas y complejas.
 

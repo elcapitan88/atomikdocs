@@ -151,22 +151,16 @@ From each strategy's own live signals, recorded when the signal fires, at the si
 
 ### How do I sell my strategy?
 
-Pro and Elite can sell on the marketplace. You need a creator profile with payouts set up:
-1. Go to **Settings > Creator** and complete creator onboarding
-2. Set up payouts
-3. Publish your strategy with pricing
+Pro and Elite members can sell on the marketplace. On Builder, or without a plan, [apply to sell](https://atomiktrading.io/sell): an approved creator account is free. Then:
+1. Go to **Settings > Creator > Strategies** and add your strategy
+2. Run it on paper to build its record
+3. List it for free, or set up payouts and charge a price
 
 See the [Marketplace Guide](./marketplace) for full details.
 
-### What are the creator commission tiers?
+### What fee does Atomik take from creators?
 
-| Tier | Subscribers | Platform Fee |
-|------|-----------|-------------|
-| Bronze | 0–99 | 20% |
-| Silver | 100–199 | 15% |
-| Gold | 200+ | 10% |
-
-Your tier upgrades automatically as subscriber count grows.
+20% of each sale, the same for every creator. You keep 80%. Whop, our payment provider, can charge its own fees.
 
 ## Billing & Subscriptions
 

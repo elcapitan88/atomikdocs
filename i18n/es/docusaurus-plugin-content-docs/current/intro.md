@@ -20,7 +20,7 @@ Eliges una estrategia del marketplace por su historial, creas la tuya con IA o e
 - **Backtesting**: prueba estrategias con hasta dos años de datos reales de futuros antes de arriesgar dinero
 - **Paper trading**: una cuenta simulada ($100k virtuales) en todos los planes, con el mismo proceso de ejecución que la cuenta real
 - **Copy trading**: ejecuta una estrategia en varias de tus cuentas a la vez
-- **Marketplace de estrategias**: explora estrategias, suscríbete o vende las tuyas (Pro y Elite). Cada una tiene un solo historial, con todas las operaciones de sus señales en vivo
+- **Marketplace de estrategias**: explora estrategias, suscríbete a una (Pro y Elite) o [vende las tuyas](https://atomiktrading.io/es/sell). Cada una tiene un solo historial, con todas las operaciones de sus señales en vivo
 - **Asistente de IA y MCP**: ARIA en el panel, además de un [conector MCP](./guides/mcp-connector) para que Claude cree estrategias y les haga backtest en tu cuenta
 - **Panel en tiempo real**: gráfico, posiciones, P&L y estado de ejecución en vivo
 
@@ -55,7 +55,7 @@ Las reglas de tu firma sobre el trading automatizado son un asunto entre tú y l
 | **Estrategias por webhook** | 3 | 10 | 30 |
 | **Tus propias estrategias en el motor de Atomik** | 3 | 15 | 30 |
 | **Copy trading** | 1 líder, 2 seguidores | 3 grupos | Ilimitado |
-| **Marketplace** | No | Suscribirse + vender | Suscribirse + vender |
+| **Marketplace** | [Vender, si te aprobamos](https://atomiktrading.io/es/sell) | Suscribirse + vender | Suscribirse + vender |
 | **ARIA Research e Interactive Brokers** | No | Sí | Sí |
 | **Done for You (lo hacemos por ti)** | No | No | Sí |
 | **Garantía de devolución** | 7 días | 7 días | 7 días |
