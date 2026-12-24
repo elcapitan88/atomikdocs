@@ -82,9 +82,9 @@ Every connected account shows in the Accounts panel with its balance, status, an
 
 | Plan | Live accounts | Paper accounts |
 |------|---------------|----------------|
-| Builder ($49/mo) | 3 | 3 |
-| Pro ($129/mo) | 10 | 3 |
-| Elite ($349/mo) | 25 | 3 |
+| Builder ($49/mo) | 3 | 5 |
+| Pro ($129/mo) | 10 | 15 |
+| Elite ($349/mo) | 25 | 30 |
 
 ## Disconnecting an account
 

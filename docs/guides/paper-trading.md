@@ -26,7 +26,7 @@ Use it to:
 1. **Dashboard → Accounts panel → + Connect Account**
 2. Choose **Atomik Paper**
 
-The account appears instantly as `ATMK-…` with a `PAPER` badge and a $100,000 balance. Paper accounts have their own allowance, separate from live accounts: 3 on every plan. More than one is handy for running two strategies side by side.
+The account appears instantly as `ATMK-…` with a `PAPER` badge and a $100,000 balance. Paper accounts have their own allowance, separate from live accounts: 5 on Builder, 15 on Pro and 30 on Elite. More than one is handy for running strategies side by side, each with its own P&L.
 
 ## Using it
 

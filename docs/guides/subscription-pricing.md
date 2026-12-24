@@ -18,7 +18,7 @@ Atomik Trading has three plans: **Builder**, **Pro** and **Elite**. Every plan i
 | **Monthly price** | $49 | $129 | $349 |
 | **Yearly price** | $490 ($41/mo) | $1,290 ($107/mo) | $3,490 ($291/mo), arranged by email |
 | **Live broker accounts** | 3 | 10 | 25 |
-| **Paper accounts** | 3 | 3 | 3 |
+| **Paper accounts** | 5 | 15 | 30 |
 | **Webhook strategies** | 3 | 10 | 30 |
 | **Strategies running at once** | 3 (your own) | 15 | 30 |
 | **Manual trading** | Yes | Yes | Yes |
