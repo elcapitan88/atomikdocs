@@ -464,3 +464,12 @@ article .card:hover {
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 1rem;
 }
+
+/* Wide tables scroll sideways on phones instead of stretching the page. */
+@media (max-width: 996px) {
+  .markdown table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
