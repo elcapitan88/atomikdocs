@@ -151,22 +151,16 @@ De las propias señales en vivo de cada estrategia, registradas cuando se dispar
 
 ### ¿Cómo vendo mi estrategia? {#how-do-i-sell-my-strategy}
 
-Pro y Elite pueden vender en el marketplace. Necesitas un perfil de creador con los pagos configurados:
-1. Ve a **Configuración > Creador** y completa el registro de creador
-2. Configura tus pagos
-3. Publica tu estrategia con su precio
+Con Pro y Elite puedes vender en el marketplace. Con Builder, o sin plan, [solicita vender](https://atomiktrading.io/es/sell): la cuenta de creador aprobada no tiene costo. Después:
+1. Ve a **Configuración > Creador > Estrategias** y agrega tu estrategia
+2. Córrela en paper para construir su historial
+3. Publícala gratis, o configura tus pagos y cobra un precio
 
 Consulta la [Guía del marketplace](./marketplace) para ver todos los detalles.
 
-### ¿Cuáles son los niveles de comisión para creadores? {#what-are-the-creator-commission-tiers}
+### ¿Qué comisión cobra Atomik a los creadores? {#what-fee-does-atomik-take-from-creators}
 
-| Nivel | Suscriptores | Comisión de la plataforma |
-|------|-----------|-------------|
-| Bronze | 0–99 | 20% |
-| Silver | 100–199 | 15% |
-| Gold | 200+ | 10% |
-
-Tu nivel sube automáticamente a medida que crece tu número de suscriptores.
+El 20% de cada venta, igual para todos los creadores. Te quedas con el 80%. Whop, nuestro proveedor de pagos, puede cobrar sus propias comisiones.
 
 ## Facturación y suscripciones {#billing--subscriptions}
 

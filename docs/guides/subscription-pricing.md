@@ -29,7 +29,7 @@ Atomik Trading has three plans: **Builder**, **Pro** and **Elite**. Every plan i
 | **Pine Script indicators** | 3 (1 with alerts) | 10 (6 with alerts) | 25 (15 with alerts) |
 | **Copy trading** | 1 leader to 2 followers | 3 groups, 10 followers | Unlimited groups |
 | **Marketplace strategies** | No | Yes | Yes |
-| **Sell on the marketplace** | No | Yes | Yes |
+| **Sell on the marketplace** | [If approved](https://atomiktrading.io/sell) | Yes | Yes |
 | **ARIA Research** | No | Yes | Yes |
 | **Interactive Brokers** | No | Yes | Yes |
 | **Done for you** (setup call, order follow-up, weekly report, direct line to the founder) | No | No | Yes |
@@ -51,7 +51,7 @@ ceiling so a single busy day can't consume the whole month.
 
 **Builder: automate your own signals.** Build strategies with the AI Strategy Builder, backtest them, and run them on paper. Then run up to 3 of your own strategies live on Atomik's engine, or send your own signals from TradingView alerts (or anywhere else) to up to 3 webhook strategies, across up to 3 live broker accounts. Copy trading is included inside the plan: one leader account copying to two followers. Manual trading from the chart works on every account.
 
-Builder doesn't include marketplace strategies (subscribing to or buying anyone else's strategy), selling on the marketplace, ARIA Research, or Interactive Brokers.
+Builder doesn't include marketplace strategies (subscribing to or buying anyone else's strategy), ARIA Research, or Interactive Brokers. You can sell your own strategies if you [apply](https://atomiktrading.io/sell) and we approve you.
 
 **Pro: add strategies with a live record you can check.** Everything in Builder, plus marketplace strategies: each one has a record of every trade from its own live signals, and Atomik's engine runs it in your account. Pro also adds up to 10 live accounts, 10 webhook strategies, 15 strategies running at once, copy trading with 3 groups and 10 followers, ARIA Research, Interactive Brokers, selling on the marketplace, and the premium AI model for longer, more intricate strategies.
 

@@ -51,7 +51,7 @@ View and manage your marketplace subscriptions in **Strategies**:
 |--------|--------------|
 | Browse marketplace | Anyone — no account needed |
 | Run marketplace strategies (free or paid, paper or live) | Pro or Elite |
-| Sell strategies | Pro or Elite |
+| Sell strategies | Pro or Elite, or an approved creator account (free) |
 
 ## For Creators
 
@@ -59,35 +59,29 @@ View and manage your marketplace subscriptions in **Strategies**:
 
 To sell strategies on the marketplace, you need:
 
-1. A Pro or Elite plan (Builder can't sell)
-2. A creator profile with payouts set up (**Settings > Creator** walks you through onboarding)
+1. **A Pro or Elite plan, or creator approval.** No plan, or on Builder? [Apply to sell](https://atomiktrading.io/sell). Once we approve you, a creator account is free.
+2. **Payouts, if you charge.** You connect your own Whop payout account in **Settings > Creator > Earnings & payouts**. Whop checks your identity, which can take from minutes to a few days. Free listings don't need it.
+
+A free creator account covers your own strategies on paper accounts, with up to 3 TradingView webhooks and 3 strategies running at once. Trading a real account, ARIA and backtests need a plan.
 
 **Publishing:**
 
-1. Create your strategy in the dashboard's **Strategies** panel (**+ Create**) and choose the **Monetize Strategy** intent — or share it free with the **Share for Free** intent to build a record first
-2. Configure your listing:
-   - **Name and description** — what the strategy does, what it trades, and the risk profile
-   - **Pricing** — free, or a monthly subscription price you set
-3. Publish — your strategy appears in the [marketplace](https://atomiktrading.io/marketplace), and its record builds from its live signals
+1. Open **Settings > Creator > Strategies** and choose **Add a strategy**: TradingView alerts, Python, or Pine Script
+2. Choose **Run on paper** to start building its record
+3. Open the strategy's menu and list it on the marketplace:
+   - **Name and description** — what the strategy does, what it trades, and the risk
+   - **Price** — free, monthly, yearly, or one-time (from $9.99)
+4. Choose **List it** — your strategy appears in the [marketplace](https://atomiktrading.io/marketplace), and its record builds from its live signals
 
 **Your record comes from your strategy's live signals.** Each trade is recorded when the signal fires, at the signal price. You can't upload results, and losing trades stay on the record. A free strategy with a steady record is the best sales page a paid one can have. The rules are in [How the record is kept](#how-the-record-is-kept).
 
 ### Pricing Your Strategy
 
-You set the price — Atomik takes a platform fee based on your creator tier:
+You set the price. **You keep 80% of each sale; Atomik's fee is 20%**, the same for every creator. Whop, our payment provider, can charge its own fees.
 
-| Creator Tier | Subscriber Range | Platform Fee | You Keep |
-|-------------|-----------------|-------------|----------|
-| **Bronze** | 0–99 subscribers | 20% | 80% |
-| **Silver** | 100–199 subscribers | 15% | 85% |
-| **Gold** | 200+ subscribers | 10% | 90% |
+**Example:** on a $29/month sale, Atomik's fee is $5.80 and $23.20 is yours, before any Whop fees.
 
-Your creator tier upgrades automatically as your subscriber count grows.
-
-**Example:** If you charge $29/month and have 50 subscribers (Bronze tier):
-- Gross: $1,450/month
-- Platform fee (20%): $290
-- Your payout: $1,160/month
+A new price applies to new buyers. People who already bought keep theirs.
 
 ### Managing Your Strategies
 

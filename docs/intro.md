@@ -20,7 +20,7 @@ You pick a strategy from the marketplace by its record, build your own with AI, 
 - **Backtesting** — Test strategies against up to two years of real futures data before risking money
 - **Paper Trading** — A simulated account ($100k virtual) on every plan, running the same execution pipeline as live
 - **Copy Trading** — Run one strategy across several of your accounts at once
-- **Strategy Marketplace** — Browse, subscribe to, or sell strategies (Pro and Elite). Each has one record, with every trade from its live signals
+- **Strategy Marketplace** — Browse strategies, subscribe to one (Pro and Elite), or [sell your own](https://atomiktrading.io/sell). Each has one record, with every trade from its live signals
 - **AI Assistant & MCP** — ARIA in the dashboard, plus an [MCP connector](./guides/mcp-connector) so Claude can build and backtest strategies on your account
 - **Real-Time Dashboard** — Chart, positions, P&L, and execution status live
 
@@ -55,7 +55,7 @@ Your firm's rules on automated trading are between you and the firm, so check th
 | **Webhook Strategies** | 3 | 10 | 30 |
 | **Your Own Strategies on Atomik's Engine** | 3 | 15 | 30 |
 | **Copy Trading** | 1 leader, 2 followers | 3 groups | Unlimited |
-| **Marketplace** | No | Subscribe + Sell | Subscribe + Sell |
+| **Marketplace** | [Sell, if approved](https://atomiktrading.io/sell) | Subscribe + Sell | Subscribe + Sell |
 | **ARIA Research & Interactive Brokers** | No | Yes | Yes |
 | **Done for You** | No | No | Yes |
 | **Money-Back Guarantee** | 7 days | 7 days | 7 days |

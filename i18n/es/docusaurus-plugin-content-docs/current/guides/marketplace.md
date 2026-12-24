@@ -51,7 +51,7 @@ Consulta y gestiona tus suscripciones del marketplace en **Estrategias**:
 |--------|--------------|
 | Explorar el marketplace | Cualquiera, sin necesidad de cuenta |
 | Operar estrategias del marketplace (gratuitas o de pago, en paper o en real) | Pro o Elite |
-| Vender estrategias | Pro o Elite |
+| Vender estrategias | Pro o Elite, o una cuenta de creador aprobada (sin costo) |
 
 ## Para creadores {#for-creators}
 
@@ -59,35 +59,29 @@ Consulta y gestiona tus suscripciones del marketplace en **Estrategias**:
 
 Para vender estrategias en el marketplace, necesitas:
 
-1. Un plan Pro o Elite (Builder no puede vender)
-2. Un perfil de creador con los pagos configurados (**Configuración > Creador** te guía en el proceso)
+1. **Un plan Pro o Elite, o que te aprobemos como creador.** ¿No tienes plan, o tienes Builder? [Solicita vender](https://atomiktrading.io/es/sell). Cuando te aprobamos, la cuenta de creador no tiene costo.
+2. **Pagos configurados, si vas a cobrar.** Conectas tu propia cuenta de pagos de Whop en **Configuración > Creador > Ganancias y pagos**. Whop revisa tu identidad, lo que puede tardar de minutos a unos días. Para publicar gratis no hace falta.
+
+La cuenta de creador sin costo cubre tus propias estrategias en cuentas paper, con hasta 3 webhooks de TradingView y 3 estrategias corriendo a la vez. Para operar una cuenta real, usar ARIA o hacer backtests necesitas un plan.
 
 **Publicar:**
 
-1. Crea tu estrategia en el panel **Estrategias** del panel principal (**+ Crear**) y elige la intención **Monetizar estrategia**, o compártela gratis con la intención **Compartir gratis** para construir primero un historial
-2. Configura tu publicación:
-   - **Nombre y descripción**: qué hace la estrategia, qué opera y su perfil de riesgo
-   - **Precio**: gratis, o un precio de suscripción mensual que tú defines
-3. Publica: tu estrategia aparece en el [marketplace](https://atomiktrading.io/marketplace) y su historial se construye a partir de sus señales en vivo
+1. Abre **Configuración > Creador > Estrategias** y elige **Agregar una estrategia**: alertas de TradingView, Python o Pine Script
+2. Elige **Correr en paper** para empezar a construir su historial
+3. Abre el menú de la estrategia y publícala en el marketplace:
+   - **Nombre y descripción**: qué hace la estrategia, qué opera y su riesgo
+   - **Precio**: gratis, mensual, anual o un solo pago (desde $9.99)
+4. Elige **Publicar**: tu estrategia aparece en el [marketplace](https://atomiktrading.io/marketplace) y su historial se construye a partir de sus señales en vivo
 
 **Tu historial sale de las señales en vivo de tu estrategia.** Cada operación se registra cuando se dispara la señal, al precio de la señal. No puedes subir resultados, y las operaciones perdedoras se quedan en el historial. Una estrategia gratuita con un historial estable es la mejor página de ventas que puede tener una de pago. Las reglas están en [Cómo se lleva el historial](#how-the-record-is-kept).
 
 ### Ponerle precio a tu estrategia {#pricing-your-strategy}
 
-Tú defines el precio; Atomik cobra una comisión de plataforma según tu nivel de creador:
+Tú defines el precio. **Te quedas con el 80% de cada venta; la comisión de Atomik es del 20%**, igual para todos los creadores. Whop, nuestro proveedor de pagos, puede cobrar sus propias comisiones.
 
-| Nivel de creador | Rango de suscriptores | Comisión de plataforma | Lo que te quedas |
-|-------------|-----------------|-------------|----------|
-| **Bronze** | 0–99 suscriptores | 20% | 80% |
-| **Silver** | 100–199 suscriptores | 15% | 85% |
-| **Gold** | 200+ suscriptores | 10% | 90% |
+**Ejemplo:** en una venta de $29/mes, la comisión de Atomik es $5.80 y $23.20 son tuyos, antes de las comisiones de Whop.
 
-Tu nivel de creador sube automáticamente a medida que crece tu número de suscriptores.
-
-**Ejemplo:** si cobras $29/mes y tienes 50 suscriptores (nivel Bronze):
-- Bruto: $1,450/mes
-- Comisión de plataforma (20%): $290
-- Tu pago: $1,160/mes
+Un precio nuevo aplica a compradores nuevos. Quienes ya compraron conservan el suyo.
 
 ### Gestionar tus estrategias {#managing-your-strategies}
 
