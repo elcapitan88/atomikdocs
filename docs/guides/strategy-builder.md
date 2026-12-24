@@ -10,7 +10,7 @@ keywords: ["AI strategy builder", "AI trading strategy", "no-code trading strate
 
 The Strategy Builder turns a plain-English description of a trading idea into working Python strategy code — validated, backtested against real historical data, and ready to activate on a paper or live account. No programming required, though you can read and edit every line it writes.
 
-It lives on your **dashboard**: open **ARIA** in the right panel (or **Build with ARIA** in the sidebar, which opens the same place). The chart, your backtest's trades and your live trading all stay on the same screen. The old `/strategy-builder` page now opens the dashboard, and every old link still lands in the right place.
+It lives on your **dashboard**: open **ARIA** from its button in the right-hand rail (or press Ctrl+K; on a phone, tap the **ARIA** tab). The chart, your backtest's trades and your live trading all stay on the same screen. The old `/strategy-builder` page now opens the dashboard, and every old link still lands in the right place.
 
 ## How it works
 
