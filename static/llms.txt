@@ -21,7 +21,7 @@ Machine-readable overview of the product: https://www.atomiktrading.io/llms.txt
 - How backtesting works (fill model, pessimistic ambiguity rule): https://docs.atomiktrading.io/guides/backtesting
 - MCP connector (use Claude to build/backtest strategies): https://docs.atomiktrading.io/guides/mcp-connector
 - Copy trading (multi-account execution): https://docs.atomiktrading.io/guides/copy-trading
-- Strategy marketplace (subscribe or sell on Pro and Elite; how each record is kept): https://docs.atomiktrading.io/guides/marketplace
+- Strategy marketplace (run strategies on Pro and Elite; sell on Pro, Elite or a free approved creator account; how each record is kept): https://docs.atomiktrading.io/guides/marketplace
 - Subscription & pricing: https://docs.atomiktrading.io/guides/subscription-pricing
 - FAQ: https://docs.atomiktrading.io/guides/faq
 - Security: https://docs.atomiktrading.io/guides/security
@@ -29,6 +29,7 @@ Machine-readable overview of the product: https://www.atomiktrading.io/llms.txt
 ## Comparisons (honest, dated)
 
 - Best automated futures trading software and bots (2026 guide: build, relay or rent): https://docs.atomiktrading.io/blog/best-automated-futures-trading-bots
+- How to sell a trading bot or TradingView strategy (step by step on Atomik, and how it compares with TradingView, Whop and MQL5): https://docs.atomiktrading.io/blog/how-to-sell-a-trading-bot-or-tradingview-strategy
 - PickMyTrade alternatives (on the main site): https://atomiktrading.io/compare/pickmytrade-alternatives
 - TradersPost alternatives (on the main site): https://atomiktrading.io/compare/traderspost-alternatives
 - CME holiday schedule 2026: every 2026 CME/NYMEX holiday, plus Christmas and New Year futures hours from CME's own table: https://docs.atomiktrading.io/blog/cme-futures-holiday-hours-christmas-new-year-2026
