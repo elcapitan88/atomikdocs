@@ -38,6 +38,7 @@ const sidebars = {
       items: [
         'guides/webhook-setup',
         'guides/connect-any-indicator',
+        'guides/pine-indicator-as-strategy',
         'guides/trading-strategies',
         'guides/copy-trading',
       ],
