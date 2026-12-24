@@ -209,7 +209,7 @@ Additionally, a **1-second idempotency window** (Redis-backed) prevents duplicat
 |------|----------------|
 | Builder ($49/mo) | 3 |
 | Pro ($129/mo) | 10 |
-| Elite ($349/mo) | Unlimited |
+| Elite ($349/mo) | 30 |
 
 See [Subscription & Pricing](./subscription-pricing) for full tier details.
 

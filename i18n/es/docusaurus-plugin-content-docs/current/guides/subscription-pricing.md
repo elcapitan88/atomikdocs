@@ -19,8 +19,8 @@ Atomik Trading tiene tres planes: **Builder**, **Pro** y **Elite**. Todos los pl
 | **Precio anual** | $490 ($41/mes) | $1,290 ($107/mes) | $3,490 ($291/mes), se acuerda por correo |
 | **Cuentas de bróker reales** | 3 | 10 | 25 |
 | **Cuentas paper** | 3 | 3 | 3 |
-| **Estrategias de webhook** | 3 | 10 | Ilimitadas |
-| **Estrategias funcionando a la vez** | 3 (las tuyas) | 15 | Ilimitadas |
+| **Estrategias de webhook** | 3 | 10 | 30 |
+| **Estrategias funcionando a la vez** | 3 (las tuyas) | 15 | 30 |
 | **Trading manual** | Sí | Sí | Sí |
 | **AI Strategy Builder** | Sí | Sí | Sí |
 | **Créditos de IA / mes** | 75 (25 creaciones) | 300 | 600 |
@@ -55,7 +55,7 @@ Builder no incluye estrategias del marketplace (suscribirte a la estrategia de o
 
 **Pro: agrega estrategias con un historial en vivo que puedes revisar.** Todo lo de Builder, más las estrategias del marketplace: cada una tiene un historial de todas sus operaciones a partir de sus propias señales en vivo, y el motor de Atomik la opera en tu cuenta. Pro también agrega hasta 10 cuentas reales, 10 estrategias de webhook, 15 estrategias funcionando a la vez, copy trading con 3 grupos y 10 seguidores, ARIA Research, Interactive Brokers, vender en el marketplace y el modelo de IA premium para estrategias más largas y complejas.
 
-**Elite: lo hacemos por ti.** Para cuando prefieres no encargarte tú de la configuración ni de la vigilancia. Lo configuramos contigo en una llamada, damos seguimiento a los problemas con órdenes en tu cuenta, te enviamos un reporte semanal de tus estrategias y tienes una línea directa con el fundador. Además, 25 cuentas, estrategias de webhook y estrategias ilimitadas, y grupos de copy trading ilimitados. El servicio "lo hacemos por ti" viene con un plan Elite de pago mensual o anual; las membresías de por vida incluyen los límites de Elite sin ese servicio.
+**Elite: lo hacemos por ti.** Para cuando prefieres no encargarte tú de la configuración ni de la vigilancia. Lo configuramos contigo en una llamada, damos seguimiento a los problemas con órdenes en tu cuenta, te enviamos un reporte semanal de tus estrategias y tienes una línea directa con el fundador. Además, 25 cuentas, 30 webhooks y estrategias activados, y grupos de copy trading ilimitados. El servicio "lo hacemos por ti" viene con un plan Elite de pago mensual o anual; las membresías de por vida incluyen los límites de Elite sin ese servicio.
 
 ## Garantía de devolución de 7 días {#7-day-money-back-guarantee}
 

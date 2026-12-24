@@ -25,7 +25,7 @@ El plot de tu indicador → Plantilla de Atomik (sesión / riesgo / brackets)
 | Requisito | Por qué |
 |---|---|
 | Un **plan de pago** de TradingView (Essential o superior) | Las notificaciones por webhook en las alertas son una función de pago de TradingView |
-| Un plan de Atomik (Builder, Pro o Elite) | Todos los planes incluyen estrategias por webhook: 3 en Builder, 10 en Pro, ilimitadas en Elite. Consulta los [precios](./subscription-pricing) |
+| Un plan de Atomik (Builder, Pro o Elite) | Todos los planes incluyen estrategias por webhook: 3 en Builder, 10 en Pro, 30 en Elite. Consulta los [precios](./subscription-pricing) |
 | Un bróker conectado o una cuenta paper | Empieza con la [cuenta paper integrada](./paper-trading), siempre |
 | Un indicador que **grafique** su señal con un plot | Consulta las reglas de compatibilidad abajo: esta es la única restricción real |
 

@@ -209,7 +209,7 @@ Además, una **ventana de idempotencia de 1 segundo** (respaldada en Redis) evit
 |------|----------------|
 | Builder ($49/mes) | 3 |
 | Pro ($129/mes) | 10 |
-| Elite ($349/mes) | Ilimitados |
+| Elite ($349/mes) | 30 |
 
 Consulta [Suscripción y precios](./subscription-pricing) para ver todos los detalles de los planes.
 
