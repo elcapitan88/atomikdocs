@@ -51,7 +51,7 @@ Puedes ver y revocar los asistentes de IA conectados en cualquier momento en **C
 ## Cuotas y requisitos {#quotas-and-requirements}
 
 - Requiere una **suscripción activa de Atomik** (cualquier plan)
-- Los backtests desde el chat consumen la **misma cuota mensual** que el Builder web (Builder 30 / Pro 200 / Elite 500), con los mismos límites de símbolos y de rango de fechas por plan; consulta [Strategy Builder](./strategy-builder#symbols-and-data)
+- Los backtests desde el chat consumen la **misma cuota mensual** que los backtests en tu panel (Builder 30 / Pro 200 / Elite 500), con los mismos límites de símbolos y de rango de fechas por plan; consulta [Strategy Builder](./strategy-builder#symbols-and-data)
 - La validación es gratis y no se mide: Claude tiene instrucciones de validar antes de gastar un backtest
 
 ## Por qué esto es mejor que copiar y pegar código {#why-this-beats-copy-pasting-code}
