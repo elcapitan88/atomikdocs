@@ -86,12 +86,14 @@ Elite yearly ($3,490) has no online checkout: email [support@atomiktrading.io](m
 You can change your plan at any time:
 
 1. Go to **Settings > Billing** in your dashboard
-2. Click **Manage Subscription**
+2. Click **Change plan**
 3. Select your new plan
 
-Your new plan starts as soon as you pay for it, whether you move up or down. You pay its full price, a new billing period starts that day, and your old plan stops renewing. Time left on your old plan isn't refunded or credited.
+**Moving up** starts as soon as you pay. You pay the new plan's full price, a new billing period starts that day, and your old plan stops renewing. Time left on your old plan isn't refunded or credited.
 
-Moving to a smaller plan? To use the time you've already paid for, [cancel](#cancel) your current plan instead, and choose the smaller one when it ends.
+**Moving down** starts when the time you've already paid for ends. You keep your current plan until then, nothing is charged today, and the smaller plan's price is charged on the day it starts. Until that day you can undo the change in **Settings > Billing**.
+
+A smaller plan keeps the billing period you have now, monthly or yearly. To go from a yearly plan to a smaller monthly one, [cancel](#cancel) your plan, keep it until the year ends, then start the new one.
 
 ### Cancel
 
@@ -144,7 +146,7 @@ Not if it has a monthly or yearly price of at least $29 a month or $290 a year. 
 Builder automates your own signals: strategies you build in the Strategy Builder and signals you send from TradingView or anywhere else. Pro adds marketplace strategies with a live record you can check, plus more accounts, ARIA Research and Interactive Brokers.
 
 **Can I switch plans mid-cycle?**
-Yes. The new plan starts as soon as you pay for it, at its full price. Time left on your old plan isn't refunded or credited: see [Upgrade or downgrade](#upgrade-or-downgrade).
+Yes. A bigger plan starts as soon as you pay for it, at its full price, and time left on your old plan isn't refunded or credited. A smaller plan starts when the time you've already paid for ends: see [Upgrade or downgrade](#upgrade-or-downgrade).
 
 **What happens to my strategies if I downgrade?**
 If your new plan has lower limits, excess strategies and webhooks will be deactivated. You choose which ones to keep. Moving from Pro to Builder also stops the marketplace strategies you run, except the ones you pay a monthly or yearly price for.

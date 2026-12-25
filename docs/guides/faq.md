@@ -182,7 +182,7 @@ See the [Marketplace Guide](./marketplace) for full details.
 
 ### How do I upgrade or downgrade my plan?
 
-Go to **Settings > Billing > Manage Subscription**. Your new plan starts as soon as you pay for it, at its full price. Time left on your old plan isn't refunded or credited. See [Upgrade or downgrade](./subscription-pricing#upgrade-or-downgrade).
+Go to **Settings > Billing > Change plan**. A bigger plan starts as soon as you pay for it, at its full price, and time left on your old plan isn't refunded or credited. A smaller plan starts when the time you've already paid for ends. See [Upgrade or downgrade](./subscription-pricing#upgrade-or-downgrade).
 
 ### What happens if my payment fails?
 

@@ -182,7 +182,7 @@ El 20% de cada venta, igual para todos los creadores. Te quedas con el 80%. Whop
 
 ### ¿Cómo subo o bajo de plan? {#how-do-i-upgrade-or-downgrade-my-plan}
 
-Ve a **Configuración > Facturación > Administrar suscripción**. Tu nuevo plan empieza en cuanto lo pagas, a su precio completo. El tiempo que te quede en el plan anterior no se reembolsa ni se acredita. Consulta [Mejorar o bajar de plan](./subscription-pricing#upgrade-or-downgrade).
+Ve a **Configuración > Facturación > Cambiar plan**. Un plan mayor empieza en cuanto lo pagas, a su precio completo, y el tiempo que te quede en el plan anterior no se reembolsa ni se acredita. Un plan menor empieza cuando termina el tiempo que ya pagaste. Consulta [Mejorar o bajar de plan](./subscription-pricing#upgrade-or-downgrade).
 
 ### ¿Qué pasa si falla mi pago? {#what-happens-if-my-payment-fails}
 

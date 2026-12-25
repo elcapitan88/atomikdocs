@@ -86,12 +86,14 @@ Elite anual ($3,490) no tiene pago en línea: escribe a [support@atomiktrading.i
 Puedes cambiar de plan en cualquier momento:
 
 1. Ve a **Configuración > Facturación** en tu panel
-2. Haz clic en **Administrar suscripción**
+2. Haz clic en **Cambiar plan**
 3. Selecciona tu nuevo plan
 
-Tu nuevo plan empieza en cuanto lo pagas, ya sea que subas o bajes de plan. Pagas su precio completo, ese día empieza un nuevo periodo de facturación y tu plan anterior deja de renovarse. El tiempo que te quede en el plan anterior no se reembolsa ni se acredita.
+**Subir de plan** surte efecto en cuanto pagas. Pagas el precio completo del nuevo plan, ese día empieza un nuevo periodo de facturación y tu plan anterior deja de renovarse. El tiempo que te quede en el plan anterior no se reembolsa ni se acredita.
 
-¿Vas a pasar a un plan menor? Para usar el tiempo que ya pagaste, mejor [cancela](#cancel) tu plan actual y elige el menor cuando termine.
+**Bajar de plan** surte efecto cuando termina el tiempo que ya pagaste. Conservas tu plan actual hasta entonces, hoy no se te cobra nada y el precio del plan menor se cobra el día en que empieza. Hasta ese día puedes deshacer el cambio en **Configuración > Facturación**.
+
+Un plan menor mantiene el periodo de facturación que tienes ahora, mensual o anual. Para pasar de un plan anual a uno menor mensual, [cancela](#cancel) tu plan, consérvalo hasta que termine el año y luego empieza el nuevo.
 
 ### Cancelar {#cancel}
 
@@ -144,7 +146,7 @@ No, si tiene un precio mensual o anual de al menos $29 al mes o $290 al año. Pa
 Builder automatiza tus propias señales: las estrategias que creas en el Strategy Builder y las señales que envías desde TradingView o desde cualquier otro lugar. Pro agrega estrategias del marketplace con un historial en vivo que puedes revisar, además de más cuentas, ARIA Research e Interactive Brokers.
 
 **¿Puedo cambiar de plan a mitad del ciclo?**
-Sí. El nuevo plan empieza en cuanto lo pagas, a su precio completo. El tiempo que te quede en el plan anterior no se reembolsa ni se acredita: consulta [Mejorar o bajar de plan](#upgrade-or-downgrade).
+Sí. Un plan mayor empieza en cuanto lo pagas, a su precio completo, y el tiempo que te quede en el plan anterior no se reembolsa ni se acredita. Un plan menor empieza cuando termina el tiempo que ya pagaste: consulta [Mejorar o bajar de plan](#upgrade-or-downgrade).
 
 **¿Qué pasa con mis estrategias si bajo de plan?**
 Si tu nuevo plan tiene límites menores, las estrategias y webhooks que excedan el límite se desactivarán. Tú eliges cuáles conservar. Pasar de Pro a Builder también detiene las estrategias del marketplace que estés operando, excepto las que pagas con un precio mensual o anual.
