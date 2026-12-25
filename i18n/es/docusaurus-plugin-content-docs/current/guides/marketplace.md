@@ -7,7 +7,7 @@ keywords: ["strategy marketplace", "buy trading strategy", "sell trading strateg
 
 # Marketplace de estrategias
 
-El Marketplace de Atomik es donde eliges una estrategia para operar en una cuenta de futuros a tu nombre, y donde los creadores publican estrategias para que otros las operen. Los miembros Pro y Elite activan una estrategia publicada en su propia cuenta; los creadores pueden cobrar un precio mensual por las suyas.
+El Marketplace de Atomik es donde eliges una estrategia para operar en una cuenta de futuros a tu nombre, y donde los creadores publican estrategias para que otros las operen. Con un plan Pro o Elite puedes operar cualquiera. Una estrategia con precio mensual o anual también se puede comprar sola, [sin un plan de Atomik](#without-a-plan).
 
 Cada estrategia tiene un solo historial, con todas sus operaciones. El historial sale de las propias señales en vivo de la estrategia, no de un backtest ni de nada que suba un creador. [Cómo se lleva el historial](#how-the-record-is-kept) explica exactamente qué cuenta.
 
@@ -23,15 +23,45 @@ Cada estrategia tiene un solo historial, con todas sus operaciones. El historial
 
 ### Quién puede operar estrategias del marketplace {#who-can-run-marketplace-strategies}
 
-Las estrategias del marketplace, gratuitas o de pago, vienen con los planes **Pro** y **Elite**. Builder es para automatizar tus propias señales, así que no las incluye. Cualquiera puede explorar el marketplace y leer todos los historiales antes de elegir un plan.
+Cualquiera puede explorar el marketplace y leer todos los historiales. Quién puede operar una estrategia depende de su precio:
+
+| Precio de la estrategia | Sin plan | Builder | Pro o Elite |
+|---|---|---|---|
+| Mensual o anual, desde $29 al mes o $290 al año | Sí | Sí | Sí |
+| Mensual o anual, por debajo de eso | No | Sí | Sí |
+| Un solo pago | No | No | Sí |
+| Gratis | No | No | Sí |
+
+En todos los planes, incluidos Pro y Elite, pagas el precio del creador por una estrategia de pago.
+
+Si ves **Úsala en Pro** en lugar de **Suscribirme**, esa estrategia necesita un plan Pro o Elite, o su creador todavía no termina de configurar sus pagos.
+
+### Operar una estrategia sin un plan {#without-a-plan}
+
+Pagas el precio del creador y nada adicional a Atomik. Mientras pagues una estrategia, puedes:
+
+- Operar las estrategias que compraste, y elegir la cuenta y el tamaño de cada una
+- Conectar hasta **2 cuentas reales** (Tradovate o NinjaTrader), más **1 cuenta paper**. Ese es el total, sin importar cuántas estrategias compres
+- Tener hasta 10 estrategias funcionando a la vez
+- Ver tus posiciones y tu historial de operaciones, poner límites de riesgo, cerrar una posición y cancelar una orden
+
+ARIA, crear y probar tus propias estrategias, los webhooks, el copy trading, las órdenes manuales, TopstepX e Interactive Brokers necesitan un [plan](./subscription-pricing). Los verás en tu panel con un enlace **Ver planes**.
+
+Para empezar:
+
+1. Abre el historial de la estrategia y haz clic en **Suscribirme**
+2. Crea tu cuenta con tu correo o con Google
+3. Paga en Whop, nuestro proveedor de pagos
+4. En tu panel, conecta tu cuenta de Tradovate o NinjaTrader, o empieza en tu cuenta paper
+5. Elige la estrategia, la cuenta y el tamaño, y actívala
 
 ### Probar primero una estrategia en paper {#running-a-strategy-on-paper-first}
 
-Todos los planes incluyen una cuenta paper, con dinero simulado y precios reales del mercado. En Pro o Elite, puedes vincular primero una estrategia del marketplace a tu cuenta paper y ver cómo opera antes de llevarla a una cuenta real. Las estrategias de pago muestran **Ver el historial** antes de que te suscribas, para que puedas leer todas las operaciones antes de decidir.
+Todos los planes incluyen una cuenta paper, con dinero simulado y precios reales del mercado, y también la tienes si compras una estrategia sin un plan. Vincula primero la estrategia a tu cuenta paper y mira cómo opera antes de llevarla a una cuenta real. Puedes leer todas las operaciones del historial de una estrategia antes de pagarla.
 
 ### Suscribirte a una estrategia {#subscribing-to-a-strategy}
 
-1. Abre el historial de la estrategia y haz clic en **Suscribirse** (en Pro o Elite)
+1. Abre el historial de la estrategia y haz clic en **Suscribirme**
 2. **Estrategias de pago**: completa el pago y la estrategia se agrega a tu cuenta. Las gratuitas se agregan de inmediato
 3. En el panel **Estrategias** del panel principal, vincula la estrategia a la cuenta en la que debe operar y define la cantidad
 
@@ -45,12 +75,25 @@ Consulta y gestiona tus suscripciones del marketplace en **Estrategias**:
 - **Cambiar cuenta de bróker**: cambia qué cuenta ejecuta la estrategia
 - **Cancelar suscripción**: deja de recibir señales por completo
 
+Si pagas por la estrategia, cancélala en **Configuración > Facturación**.
+
+### Cancelaciones y reembolsos {#cancelling-and-refunds}
+
+**Cancelar.** Los precios mensuales y anuales se renuevan hasta que canceles. Cancela cuando quieras en **Configuración > Facturación**: conservas la estrategia hasta el final del periodo que ya pagaste, y después se apaga.
+
+**Reembolsos.** Una estrategia de pago se la compras a su creador, que decide y paga los reembolsos. La garantía de devolución de 7 días de Atomik cubre los planes de Atomik, no las estrategias. Pídele el reembolso al creador. Si no logras contactarlo, escribe a [support@atomiktrading.io](mailto:support@atomiktrading.io) y le haremos llegar tu solicitud. Un reembolso completo termina tu acceso a la estrategia de inmediato.
+
+**Pagos fallidos.** Si falla una renovación, Whop lo intenta de nuevo. Si aun así no se paga, la estrategia se apaga.
+
+**Operaciones abiertas.** Cuando una estrategia se apaga, no cerramos por ti una operación que ya está abierta. Inicia sesión para cerrarla, o ciérrala en tu bróker.
+
 ### Requisitos por plan {#tier-requirements}
 
 | Acción | Plan requerido |
 |--------|--------------|
 | Explorar el marketplace | Cualquiera, sin necesidad de cuenta |
-| Operar estrategias del marketplace (gratuitas o de pago, en paper o en real) | Pro o Elite |
+| Operar una estrategia con precio mensual o anual | Ninguno desde $29 al mes o $290 al año; cualquier plan por debajo de eso |
+| Operar una estrategia gratuita o de un solo pago | Pro o Elite |
 | Vender estrategias | Pro o Elite, o una cuenta de creador aprobada (sin costo) |
 
 ## Para creadores {#for-creators}
@@ -60,7 +103,7 @@ Consulta y gestiona tus suscripciones del marketplace en **Estrategias**:
 Para vender estrategias en el marketplace, necesitas:
 
 1. **Un plan Pro o Elite, o que te aprobemos como creador.** ¿No tienes plan, o tienes Builder? [Solicita vender](https://atomiktrading.io/es/sell). Cuando te aprobamos, la cuenta de creador no tiene costo.
-2. **Pagos configurados, si vas a cobrar.** Conectas tu propia cuenta de pagos de Whop en **Configuración > Creador > Ganancias y pagos**. Whop revisa tu identidad, lo que puede tardar de minutos a unos días. Para publicar gratis no hace falta.
+2. **Pagos configurados, si vas a cobrar.** Conectas tu propia cuenta de pagos de Whop en **Configuración > Creador > Ganancias y pagos**. Whop revisa tu identidad, lo que puede tardar de minutos a unos días. Nadie puede comprar tu estrategia hasta que eso termine. Para publicar gratis no hace falta.
 
 La cuenta de creador sin costo cubre tus propias estrategias en cuentas paper, con hasta 3 webhooks de TradingView y 3 estrategias corriendo a la vez. Para operar una cuenta real, usar ARIA o hacer backtests necesitas un plan.
 
@@ -81,7 +124,13 @@ Tú defines el precio. **Te quedas con el 80% de cada venta; la comisión de Ato
 
 **Ejemplo:** en una venta de $29/mes, la comisión de Atomik es $5.80 y $23.20 son tuyos, antes de las comisiones de Whop.
 
+**Quién puede comprar a tu precio:** desde $29 al mes (o $290 al año), cualquiera puede comprar, con o sin un plan de Atomik. Por debajo de eso, solo los miembros con un plan. Las estrategias gratuitas y de un solo pago son para miembros Pro y Elite.
+
 Un precio nuevo aplica a compradores nuevos. Quienes ya compraron conservan el suyo.
+
+### Reembolsar a un comprador {#refunding-a-buyer}
+
+Los reembolsos son decisión tuya, y los compradores lo saben antes de pagar. Abre **Configuración > Creador > Ganancias y pagos**, busca al comprador y elige **Reembolsar**. Su último pago se devuelve completo desde tu saldo de Whop, y pierde la estrategia de inmediato.
 
 ### Gestionar tus estrategias {#managing-your-strategies}
 
@@ -132,4 +181,4 @@ Cuando un suscriptor activa una estrategia del marketplace:
 
 - [Estrategias de trading](./trading-strategies): cómo funcionan las estrategias activadas
 - [Copy trading](./copy-trading): opera una estrategia en varias de tus cuentas
-- [Suscripción y precios](./subscription-pricing): requisitos de plan para acceder al marketplace
+- [Suscripción y precios](./subscription-pricing): qué incluye cada plan

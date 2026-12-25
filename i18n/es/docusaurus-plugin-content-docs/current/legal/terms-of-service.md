@@ -8,7 +8,9 @@ sidebar_position: 2
 Esta traducción al español se ofrece solo por conveniencia. Si hay alguna diferencia entre esta traducción y la [versión en inglés](https://docs.atomiktrading.io/legal/terms-of-service), prevalece la versión en inglés.
 :::
 
-*Última actualización: 13 de noviembre de 2026*
+*Última actualización: 24 de diciembre de 2026*
+
+*Qué cambió: se actualizaron las Secciones 5.1, 5.2, 5.7, 6.2 y 6.3, y las Secciones 6.5 y 6.6 son nuevas. Tratan sobre la compra de la estrategia de un Creador, con o sin un plan de Atomik. Para las cuentas creadas el 24 de diciembre de 2026 o después, estos cambios se aplican desde ahora. Para las cuentas creadas antes de esa fecha, entran en vigor el 23 de enero de 2027.*
 
 ## 1. Aceptación de los términos {#1-agreement-to-terms}
 
@@ -82,11 +84,11 @@ Actualmente ofrecemos integración con determinados brókers, exchanges y prop f
 
 ### 5.1 Planes de suscripción {#51-subscription-plans}
 
-El Servicio se ofrece mediante planes de suscripción de pago. Todos los planes incluyen una cuenta de paper trading (simulada). El plan gratuito, que estaba limitado al paper trading, cerró el 31 de octubre de 2026 a las 11:59 PM ET. Los detalles, las funciones y los precios actuales de los planes están disponibles en nuestra [página de precios](https://atomiktrading.io/pricing). Los precios se indican en dólares estadounidenses y pueden cambiar con previo aviso.
+El Servicio se ofrece mediante planes de suscripción de pago. Algunas estrategias del Strategy Marketplace también se pueden comprar y usar sin un plan, como se describe en la Sección 6.6. Todos los planes incluyen una cuenta de paper trading (simulada). El plan gratuito, que estaba limitado al paper trading, cerró el 31 de octubre de 2026 a las 11:59 PM ET. Los detalles, las funciones y los precios actuales de los planes están disponibles en nuestra [página de precios](https://atomiktrading.io/pricing). Los precios se indican en dólares estadounidenses y pueden cambiar con previo aviso.
 
 ### 5.2 Prueba gratuita {#52-free-trial}
 
-Atomik Trading **actualmente no ofrece una prueba gratuita** de sus planes de pago ni un plan gratuito. El plan gratuito de paper trading cerró el 31 de octubre de 2026 a las 11:59 PM ET; en su lugar, todos los planes de pago incluyen una cuenta de paper trading (simulada). Las suscripciones de pago se facturan desde el primer día y están cubiertas por la garantía de devolución de 7 días de la Sección 5.7. Si en el futuro ofrecemos una prueba gratuita promocional, se aplicarán los siguientes términos. La prueba gratuita se otorga **una sola vez por cuenta de usuario**, se aplica solo a tu suscripción inicial y no se vuelve a otorgar cuando mejoras de plan, bajas de plan o cambias de nivel de suscripción de cualquier otra forma. Cambiar de plan después de que comience la prueba no reinicia ni extiende el período de prueba. Al finalizar la prueba, tu cuenta pasará a una suscripción de pago a menos que canceles antes de que venza la prueba. Los términos y la duración de la prueba se especifican al momento del registro.
+Atomik Trading **actualmente no ofrece una prueba gratuita** de sus planes de pago ni un plan gratuito. El plan gratuito de paper trading cerró el 31 de octubre de 2026 a las 11:59 PM ET; en su lugar, todos los planes de pago incluyen una cuenta de paper trading (simulada). Los planes de pago se facturan desde el primer día y están cubiertos por la garantía de devolución de 7 días de la Sección 5.7. Si en el futuro ofrecemos una prueba gratuita promocional, se aplicarán los siguientes términos. La prueba gratuita se otorga **una sola vez por cuenta de usuario**, se aplica solo a tu suscripción inicial y no se vuelve a otorgar cuando mejoras de plan, bajas de plan o cambias de nivel de suscripción de cualquier otra forma. Cambiar de plan después de que comience la prueba no reinicia ni extiende el período de prueba. Al finalizar la prueba, tu cuenta pasará a una suscripción de pago a menos que canceles antes de que venza la prueba. Los términos y la duración de la prueba se especifican al momento del registro.
 
 ### 5.3 Facturación y renovación {#53-billing-and-renewal}
 
@@ -123,7 +125,9 @@ Puedes cancelar tu suscripción en cualquier momento desde la configuración de 
 
 ### 5.7 Reembolsos {#57-refunds}
 
-**Garantía de devolución de 7 días.** Si no estás satisfecho con tu primera suscripción de pago, puedes cancelarla y recibir el reembolso completo de tu primer pago dentro de los 7 días posteriores a ese pago. Puedes hacerlo tú mismo en la configuración de tu cuenta (Configuración → Facturación) o escribiendo a support@atomiktrading.io. La garantía se aplica una sola vez por cuenta, a su primera suscripción de pago.
+**Garantía de devolución de 7 días.** Si no estás satisfecho con tu primer plan de pago de Atomik, puedes cancelarlo y recibir el reembolso completo de tu primer pago dentro de los 7 días posteriores a ese pago. Puedes hacerlo tú mismo en la configuración de tu cuenta (Configuración → Facturación) o escribiendo a support@atomiktrading.io. La garantía se aplica una sola vez por cuenta, a su primer plan de pago de Atomik.
+
+**Las estrategias no están cubiertas.** La garantía de devolución de 7 días no se aplica a las estrategias compradas a un Creador en el Strategy Marketplace. Los reembolsos de esas compras se tratan en la Sección 6.5.
 
 Fuera de la garantía, las solicitudes de reembolso se evalúan caso por caso. Para solicitar un reembolso, contáctanos en support@atomiktrading.io. Nos reservamos el derecho de aprobar o rechazar las solicitudes de reembolso a nuestra entera discreción. Los reembolsos, si se aprueban, se procesarán a través del método de pago original.
 
@@ -143,7 +147,9 @@ El Strategy Marketplace permite que los creadores de estrategias ("Creadores") c
 
 Si participas como Creador en el Marketplace:
 - **Propiedad intelectual:** conservas la titularidad de las estrategias de trading y el contenido que creas. Al publicar una estrategia en el Marketplace, otorgas a Atomik Trading una licencia no exclusiva, mundial y libre de regalías para mostrar, distribuir, promocionar y operar tu estrategia dentro de la plataforma mientras siga publicada, y durante un período razonable posterior para cumplir los compromisos existentes con los suscriptores.
-- **Reparto de ingresos:** los Creadores reciben el 80% de los ingresos netos por suscripciones generados por sus estrategias. Atomik Trading retiene el 20%. Los pagos se procesan según el calendario y el método especificados en el panel de Creador.
+- **Reparto de ingresos:** la comisión de Atomik Trading es del 20% del precio de cada venta. El 80% restante es del Creador, menos las comisiones de pago que cobra Whop, nuestro procesador de pagos. Los pagos se procesan según el calendario y el método especificados en el panel de Creador.
+- **Cuenta de pagos:** para cobrar por una estrategia, debes conectar tu propia cuenta de Whop. A esa cuenta se le aplican los términos de Whop.
+- **Reembolsos:** tú decides si reembolsas a un comprador, salvo cuando la ley exija un reembolso. Los reembolsos se pagan desde tu saldo de Whop.
 - **Exactitud:** no debes hacer afirmaciones falsas o engañosas sobre el rendimiento, los rendimientos esperados o el perfil de riesgo de tu estrategia. Todos los datos de rendimiento que compartas deben ser exactos y verificables.
 - **Sin garantías:** no puedes garantizar ni dar a entender que garantizas ganancias o resultados de trading a los suscriptores.
 - **Cumplimiento:** eres responsable de que las descripciones de tu estrategia y tus comunicaciones cumplan con las leyes y regulaciones aplicables.
@@ -154,11 +160,27 @@ Si te suscribes a la estrategia de un Creador:
 - **Tu responsabilidad:** suscribirte a una estrategia y ejecutarla es una decisión exclusivamente tuya. Eres el único responsable de evaluar si una estrategia es adecuada para tu situación financiera, tu tolerancia al riesgo y tus objetivos de trading.
 - **Sin respaldo:** Atomik Trading no revisa, respalda, verifica ni garantiza ninguna estrategia publicada en el Marketplace. La presencia de una estrategia en el Marketplace no constituye una recomendación.
 - **Información compartida:** cuando te suscribes a una estrategia, el Creador puede ver tu nombre y tu dirección de correo.
-- **Tarifas del Marketplace:** las tarifas de suscripción del Marketplace son independientes de la suscripción a la plataforma y se facturan según los términos mostrados al momento de la suscripción.
+- **Tarifas del Marketplace:** el precio de una estrategia de pago es independiente de cualquier plan de Atomik y se factura según los términos mostrados al momento de la compra. La Sección 6.5 trata sobre renovaciones, cancelación y reembolsos.
 
 ### 6.4 Retiro de estrategias {#64-removal-of-strategies}
 
 Atomik Trading se reserva el derecho de retirar cualquier estrategia del Marketplace en cualquier momento, sin previo aviso y por cualquier motivo, incluidos, entre otros, el incumplimiento de estos Términos, las afirmaciones engañosas o las quejas de los usuarios.
+
+### 6.5 Compra de una estrategia de pago {#65-buying-a-paid-strategy}
+
+- **A quién le compras:** una estrategia de pago la vende su Creador. Whop procesa el pago en la cuenta de Whop del Creador. Atomik Trading proporciona la plataforma en la que funciona la estrategia y recibe una comisión por la venta.
+- **Renovación:** los precios mensuales y anuales se renuevan automáticamente al final de cada período de facturación hasta que canceles.
+- **Cancelación:** puedes cancelar en cualquier momento en la configuración de tu cuenta (Configuración → Facturación). Conservas el acceso a la estrategia hasta el final del período que ya pagaste.
+- **Reembolsos:** el Creador decide si otorga un reembolso y es quien lo paga. La garantía de devolución de 7 días de la Sección 5.7 no se aplica. Nada en esta Sección limita el derecho a un reembolso que te otorgue la ley aplicable.
+- **Cuándo termina el acceso:** tu acceso a una estrategia de pago termina, y la estrategia se apaga, cuando un período que pagaste termina sin renovarse, cuando un pago fallido no se regulariza, o cuando tu pago se reembolsa por completo o se revierte.
+- **Operaciones abiertas:** apagar una estrategia no cierra las operaciones que ya están abiertas. Eres responsable de cerrarlas, a través del Servicio o con tu bróker.
+
+### 6.6 Uso de una estrategia sin un plan de Atomik {#66-using-a-strategy-without-an-atomik-plan}
+
+- **Qué cubre:** si compras una estrategia elegible sin un plan de Atomik, puedes usar las partes del Servicio necesarias para ejecutar las estrategias que compraste. No es un plan de Atomik y no incluye las demás funciones de nuestros planes.
+- **Límites:** los precios mínimos, los límites de cuentas y los brókers compatibles se indican en nuestra [guía del Strategy Marketplace](/guides/marketplace#without-a-plan). Podemos cambiarlos como se describe en la Sección 14.2.
+- **Cuánto dura:** este acceso dura mientras estés pagando al menos una estrategia elegible.
+- **Se aplican estos Términos:** todas las demás Secciones de estos Términos se te aplican, incluidas la Sección 9 (Riesgos de trading y descargos de responsabilidad) y la Sección 11 (Limitación de responsabilidad).
 
 ## 7. Uso aceptable {#7-acceptable-use}
 

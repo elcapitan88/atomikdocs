@@ -25,6 +25,8 @@ Yes. Every plan includes a paper account with simulated money and real market pr
 
 Choose a plan on the [pricing page](https://atomiktrading.io/pricing) and complete checkout; your account is activated right away. Every plan includes a paper account.
 
+Buying a creator's strategy without a plan? You make your login on the way to paying: see [Do I need a plan to run a marketplace strategy?](#do-i-need-a-plan-to-run-a-marketplace-strategy)
+
 ### Can I try Atomik before I pay?
 
 There's no free plan and no trial. Instead, every plan (Builder, Pro, Elite) is **full access from day one with a 7-day money-back guarantee**: within 7 days of your first payment, refund it from **Settings → Billing**, or email [support@atomiktrading.io](mailto:support@atomiktrading.io). Every plan includes a paper account, with simulated money and real market prices, so you can test before you trade a live account.
@@ -118,6 +120,8 @@ Either disconnect an unused account or upgrade your plan:
 - Pro: 10 accounts
 - Elite: 25 accounts
 
+Without a plan, the strategies you buy run on up to 2 live accounts and 1 paper account in total.
+
 ## Strategies & Trading
 
 ### What's an "activated strategy"?
@@ -143,7 +147,19 @@ Yes — this is [copy trading](./copy-trading). Activate the same webhook on mul
 
 Open the strategy's record on the [Marketplace](https://atomiktrading.io/marketplace) and click **Subscribe**; a paid strategy goes through checkout first. Then link the strategy to the account it should trade in **Strategies**, your paper account or a live one.
 
-Marketplace strategies, free or paid, come with the Pro and Elite plans. Builder doesn't include them.
+### Do I need a plan to run a marketplace strategy?
+
+It depends on the strategy's price:
+
+- **Monthly or yearly, from $29 a month or $290 a year:** no plan needed. You pay the creator's price and can run it on up to 2 live Tradovate or NinjaTrader accounts, plus a paper account
+- **Monthly or yearly, below that:** any plan
+- **Free or one-time:** Pro or Elite
+
+See [Running a strategy without a plan](./marketplace#without-a-plan).
+
+### Can I get a refund on a marketplace strategy?
+
+That's up to the strategy's creator, who sells it and pays any refund. Atomik's 7-day money-back guarantee covers Atomik plans, not strategies. See [Cancelling and refunds](./marketplace#cancelling-and-refunds).
 
 ### Where do the marketplace numbers come from?
 
@@ -166,7 +182,7 @@ See the [Marketplace Guide](./marketplace) for full details.
 
 ### How do I upgrade or downgrade my plan?
 
-Go to **Settings > Billing > Manage Subscription**. Upgrades take effect immediately (prorated). Downgrades apply at the next billing date.
+Go to **Settings > Billing > Manage Subscription**. Your new plan starts as soon as you pay for it, at its full price. Time left on your old plan isn't refunded or credited. See [Upgrade or downgrade](./subscription-pricing#upgrade-or-downgrade).
 
 ### What happens if my payment fails?
 
@@ -179,6 +195,8 @@ Yes. Every plan has a **7-day money-back guarantee** on your first payment, once
 ### Can I get a refund?
 
 Every plan has a **7-day money-back guarantee** on your first payment: within 7 days of it, refund it from **Settings → Billing**, or email [support@atomiktrading.io](mailto:support@atomiktrading.io). For billing problems outside that window (duplicate charges, errors), contact support and we'll make it right.
+
+Strategies you buy on the marketplace aren't covered: see [Can I get a refund on a marketplace strategy?](#can-i-get-a-refund-on-a-marketplace-strategy)
 
 ### Do yearly plans auto-renew?
 

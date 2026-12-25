@@ -23,7 +23,7 @@ All connections start in the same place: **Dashboard → Accounts panel → + Co
 | **TopstepX** | Funded futures accounts | API key | Available |
 | **Interactive Brokers** | Futures | IB username and password | Available |
 
-There are no per-account fees — your plan's account limit is the only constraint. Interactive Brokers comes with the Pro and Elite plans; Tradovate, TopstepX and the paper account work on every plan.
+There are no per-account fees — your plan's account limit is the only constraint. Interactive Brokers comes with the Pro and Elite plans; Tradovate, TopstepX and the paper account work on every plan. If you bought a creator's strategy without a plan, you can connect Tradovate or NinjaTrader (up to 2 live accounts) and 1 paper account.
 
 ## Connecting Tradovate (recommended)
 

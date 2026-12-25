@@ -20,7 +20,7 @@ Eliges una estrategia del marketplace por su historial, creas la tuya con IA o e
 - **Backtesting**: prueba estrategias con hasta dos años de datos reales de futuros antes de arriesgar dinero
 - **Paper trading**: una cuenta simulada ($100k virtuales) en todos los planes, con el mismo proceso de ejecución que la cuenta real
 - **Copy trading**: ejecuta una estrategia en varias de tus cuentas a la vez
-- **Marketplace de estrategias**: explora estrategias, suscríbete a una (Pro y Elite) o [vende las tuyas](https://atomiktrading.io/es/sell). Cada una tiene un solo historial, con todas las operaciones de sus señales en vivo
+- **Marketplace de estrategias**: explora estrategias, suscríbete a una o [vende las tuyas](https://atomiktrading.io/es/sell). Cada una tiene un solo historial, con todas las operaciones de sus señales en vivo
 - **Asistente de IA y MCP**: ARIA en el panel, además de un [conector MCP](./guides/mcp-connector) para que Claude cree estrategias y les haga backtest en tu cuenta
 - **Panel en tiempo real**: gráfico, posiciones, P&L y estado de ejecución en vivo
 
@@ -51,7 +51,7 @@ Las reglas de tu firma sobre el trading automatizado son un asunto entre tú y l
 |---|---|---|---|
 | **Precio** | $49/mes | $129/mes | $349/mes |
 | **Cuentas reales** | 3 | 10 | 25 |
-| **Cuentas paper** | 3 | 3 | 3 |
+| **Cuentas paper** | 5 | 15 | 30 |
 | **Estrategias por webhook** | 3 | 10 | 30 |
 | **Tus propias estrategias en el motor de Atomik** | 3 | 15 | 30 |
 | **Copy trading** | 1 líder, 2 seguidores | 3 grupos | Ilimitado |
@@ -90,7 +90,7 @@ Builder automatiza tus propias señales. Pro suma estrategias con un historial e
 **Ejecuta una estrategia del marketplace:**
 
 1. Abre el [marketplace](https://atomiktrading.io/marketplace) y lee el historial de una estrategia
-2. Elige un plan Pro o Elite (garantía de devolución de 7 días); las estrategias del marketplace vienen con Pro y Elite
+2. Haz clic en **Suscribirme** si tiene un precio mensual o anual: desde $29 al mes, [no necesitas un plan](./guides/marketplace#without-a-plan). Las estrategias gratuitas y de un solo pago necesitan un plan Pro o Elite (garantía de devolución de 7 días)
 3. Ejecuta primero la estrategia en tu cuenta paper y, cuando estés listo, [conecta tu bróker](./guides/broker-connection)
 
 **Envía tus propias señales de TradingView:**

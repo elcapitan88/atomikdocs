@@ -25,6 +25,8 @@ Sí. Todos los planes incluyen una cuenta paper con dinero simulado y precios re
 
 Elige un plan en la [página de precios](https://atomiktrading.io/pricing) y completa el pago; tu cuenta se activa de inmediato. Todos los planes incluyen una cuenta paper.
 
+¿Vas a comprar la estrategia de un creador sin un plan? Creas tu cuenta en el camino al pago: consulta [¿Necesito un plan para operar una estrategia del marketplace?](#do-i-need-a-plan-to-run-a-marketplace-strategy)
+
 ### ¿Puedo probar Atomik antes de pagar? {#can-i-try-atomik-before-i-pay}
 
 No hay plan gratuito ni periodo de prueba. En su lugar, todos los planes (Builder, Pro, Elite) tienen **acceso completo desde el primer día con una garantía de devolución de 7 días**: dentro de los 7 días posteriores a tu primer pago, solicita el reembolso desde **Configuración → Facturación**, o escribe a [support@atomiktrading.io](mailto:support@atomiktrading.io). Todos los planes incluyen una cuenta paper, con dinero simulado y precios reales del mercado, para que puedas probar antes de operar una cuenta real.
@@ -118,6 +120,8 @@ Desconecta una cuenta que no uses o mejora tu plan:
 - Pro: 10 cuentas
 - Elite: 25 cuentas
 
+Sin un plan, las estrategias que compras operan en hasta 2 cuentas reales y 1 cuenta paper en total.
+
 ## Estrategias y trading {#strategies--trading}
 
 ### ¿Qué es una "estrategia activada"? {#whats-an-activated-strategy}
@@ -141,9 +145,21 @@ Sí, eso es [copy trading](./copy-trading). Activa el mismo webhook en varias cu
 
 ### ¿Cómo me suscribo a una estrategia del marketplace? {#how-do-i-subscribe-to-a-marketplace-strategy}
 
-Abre el historial de la estrategia en el [Marketplace](https://atomiktrading.io/marketplace) y haz clic en **Suscribirse**; una estrategia de pago pasa primero por el pago. Luego, en **Estrategias**, vincula la estrategia a la cuenta en la que debe operar: tu cuenta paper o una real.
+Abre el historial de la estrategia en el [Marketplace](https://atomiktrading.io/marketplace) y haz clic en **Suscribirme**; una estrategia de pago pasa primero por el pago. Luego, en **Estrategias**, vincula la estrategia a la cuenta en la que debe operar: tu cuenta paper o una real.
 
-Las estrategias del marketplace, gratuitas o de pago, vienen con los planes Pro y Elite. Builder no las incluye.
+### ¿Necesito un plan para operar una estrategia del marketplace? {#do-i-need-a-plan-to-run-a-marketplace-strategy}
+
+Depende del precio de la estrategia:
+
+- **Mensual o anual, desde $29 al mes o $290 al año:** no necesitas un plan. Pagas el precio del creador y puedes operarla en hasta 2 cuentas reales de Tradovate o NinjaTrader, más una cuenta paper
+- **Mensual o anual, por debajo de eso:** cualquier plan
+- **Gratis o de un solo pago:** Pro o Elite
+
+Consulta [Operar una estrategia sin un plan](./marketplace#without-a-plan).
+
+### ¿Puedo obtener un reembolso de una estrategia del marketplace? {#can-i-get-a-refund-on-a-marketplace-strategy}
+
+Lo decide el creador de la estrategia, que es quien la vende y paga cualquier reembolso. La garantía de devolución de 7 días de Atomik cubre los planes de Atomik, no las estrategias. Consulta [Cancelaciones y reembolsos](./marketplace#cancelling-and-refunds).
 
 ### ¿De dónde salen los números del marketplace? {#where-do-the-marketplace-numbers-come-from}
 
@@ -166,7 +182,7 @@ El 20% de cada venta, igual para todos los creadores. Te quedas con el 80%. Whop
 
 ### ¿Cómo subo o bajo de plan? {#how-do-i-upgrade-or-downgrade-my-plan}
 
-Ve a **Configuración > Facturación > Administrar suscripción**. Las mejoras de plan se aplican de inmediato (con prorrateo). Los cambios a un plan menor se aplican en la siguiente fecha de facturación.
+Ve a **Configuración > Facturación > Administrar suscripción**. Tu nuevo plan empieza en cuanto lo pagas, a su precio completo. El tiempo que te quede en el plan anterior no se reembolsa ni se acredita. Consulta [Mejorar o bajar de plan](./subscription-pricing#upgrade-or-downgrade).
 
 ### ¿Qué pasa si falla mi pago? {#what-happens-if-my-payment-fails}
 
@@ -179,6 +195,8 @@ Sí. Todos los planes tienen una **garantía de devolución de 7 días** sobre t
 ### ¿Puedo obtener un reembolso? {#can-i-get-a-refund}
 
 Todos los planes tienen una **garantía de devolución de 7 días** sobre tu primer pago: dentro de los 7 días posteriores, solicita el reembolso desde **Configuración → Facturación**, o escribe a [support@atomiktrading.io](mailto:support@atomiktrading.io). Para problemas de facturación fuera de ese plazo (cargos duplicados, errores), contacta a soporte y lo resolveremos.
+
+Las estrategias que compras en el marketplace no están cubiertas: consulta [¿Puedo obtener un reembolso de una estrategia del marketplace?](#can-i-get-a-refund-on-a-marketplace-strategy)
 
 ### ¿Los planes anuales se renuevan automáticamente? {#do-yearly-plans-auto-renew}
 

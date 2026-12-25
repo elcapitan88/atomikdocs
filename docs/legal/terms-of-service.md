@@ -4,7 +4,9 @@ sidebar_position: 2
 
 # Terms of Service
 
-*Last updated: November 13, 2026*
+*Last updated: December 24, 2026*
+
+*What changed: Sections 5.1, 5.2, 5.7, 6.2 and 6.3 were updated, and Sections 6.5 and 6.6 are new. They cover buying a Creator's strategy, with or without an Atomik plan. For accounts created on or after December 24, 2026, these changes apply now. For accounts created before that date, they take effect on January 23, 2027.*
 
 ## 1. Agreement to Terms
 
@@ -78,11 +80,11 @@ We currently support integration with select brokers, exchanges, and prop tradin
 
 ### 5.1 Subscription Plans
 
-The Service is offered through paid subscription plans. Every plan includes a paper (simulated) trading account. The free plan, which was limited to paper trading, closed on October 31, 2026, at 11:59 PM ET. Current plan details, features, and pricing are available on our [Pricing page](https://atomiktrading.io/pricing). Prices are listed in US dollars and are subject to change with notice.
+The Service is offered through paid subscription plans. Some strategies on the Strategy Marketplace can also be bought and used without a plan, as described in Section 6.6. Every plan includes a paper (simulated) trading account. The free plan, which was limited to paper trading, closed on October 31, 2026, at 11:59 PM ET. Current plan details, features, and pricing are available on our [Pricing page](https://atomiktrading.io/pricing). Prices are listed in US dollars and are subject to change with notice.
 
 ### 5.2 Free Trial
 
-Atomik Trading does **not currently offer a free trial** of its paid plans, or a free plan. The free paper-trading plan closed on October 31, 2026, at 11:59 PM ET; every paid plan includes a paper (simulated) trading account instead. Paid subscriptions are billed from day one and covered by the 7-day money-back guarantee in Section 5.7. If we offer a promotional free trial in the future, the following terms will apply. The free trial is granted **once per user account**, applies only to your initial subscription, and is not granted again when you upgrade, downgrade, or otherwise change subscription tiers. Switching plans after the trial begins does not restart the trial period or extend it. At the end of the trial, your account will convert to a paid subscription unless you cancel before the trial expires. Trial terms and duration are specified at the time of registration.
+Atomik Trading does **not currently offer a free trial** of its paid plans, or a free plan. The free paper-trading plan closed on October 31, 2026, at 11:59 PM ET; every paid plan includes a paper (simulated) trading account instead. Paid plans are billed from day one and covered by the 7-day money-back guarantee in Section 5.7. If we offer a promotional free trial in the future, the following terms will apply. The free trial is granted **once per user account**, applies only to your initial subscription, and is not granted again when you upgrade, downgrade, or otherwise change subscription tiers. Switching plans after the trial begins does not restart the trial period or extend it. At the end of the trial, your account will convert to a paid subscription unless you cancel before the trial expires. Trial terms and duration are specified at the time of registration.
 
 ### 5.3 Billing and Renewal
 
@@ -119,7 +121,9 @@ You may cancel your subscription at any time through your account settings. Upon
 
 ### 5.7 Refunds
 
-**7-day money-back guarantee.** If you are not satisfied with your first paid subscription, you may cancel it and receive a full refund of your first payment within 7 days of that payment. You can do this yourself in your account settings (Settings → Billing) or by emailing support@atomiktrading.io. The guarantee applies once per account, to its first paid subscription.
+**7-day money-back guarantee.** If you are not satisfied with your first paid Atomik plan, you may cancel it and receive a full refund of your first payment within 7 days of that payment. You can do this yourself in your account settings (Settings → Billing) or by emailing support@atomiktrading.io. The guarantee applies once per account, to its first paid Atomik plan.
+
+**Strategies are not covered.** The 7-day money-back guarantee does not apply to strategies bought from a Creator on the Strategy Marketplace. Refunds for those purchases are covered in Section 6.5.
 
 Outside the guarantee, refund requests are evaluated on a case-by-case basis. To request a refund, contact us at support@atomiktrading.io. We reserve the right to approve or deny refund requests at our sole discretion. Refunds, if approved, will be processed through the original payment method.
 
@@ -139,7 +143,9 @@ The Strategy Marketplace allows strategy creators ("Creators") to share automate
 
 If you participate as a Creator in the Marketplace:
 - **Intellectual Property:** You retain ownership of the trading strategies and content you create. By publishing a strategy on the Marketplace, you grant Atomik Trading a non-exclusive, worldwide, royalty-free license to display, distribute, promote, and operate your strategy within the platform for as long as it remains published, and for a reasonable period thereafter to fulfill existing subscriber commitments.
-- **Revenue Share:** Creators receive 80% of net subscription revenue generated from their strategies. Atomik Trading retains 20%. Payouts are processed according to the schedule and method specified in the Creator dashboard.
+- **Revenue Share:** Atomik Trading's fee is 20% of the price of each sale. The remaining 80% is the Creator's, less the payment fees charged by Whop, our payment processor. Payouts are processed according to the schedule and method specified in the Creator dashboard.
+- **Payment Account:** To charge for a strategy, you must connect your own Whop account. Whop's terms apply to that account.
+- **Refunds:** You decide whether to refund a buyer, except where the law requires a refund. Refunds are paid from your Whop balance.
 - **Accuracy:** You must not make false or misleading claims about your strategy's performance, expected returns, or risk profile. Any performance data you share must be accurate and verifiable.
 - **No Guarantees:** You may not guarantee or imply guaranteed profits or trading outcomes to subscribers.
 - **Compliance:** You are responsible for ensuring your strategy descriptions and communications comply with applicable laws and regulations.
@@ -150,11 +156,27 @@ If you subscribe to a Creator's strategy:
 - **Your Responsibility:** Subscribing to and executing a strategy is entirely your decision. You are solely responsible for evaluating whether a strategy is appropriate for your financial situation, risk tolerance, and trading objectives.
 - **No Endorsement:** Atomik Trading does not review, endorse, verify, or guarantee any strategy listed on the Marketplace. The presence of a strategy on the Marketplace does not constitute a recommendation.
 - **Shared Information:** When you subscribe to a strategy, the Creator may see your name and email address.
-- **Marketplace Fees:** Marketplace subscription fees are separate from your platform subscription and are billed according to the terms displayed at the time of subscription.
+- **Marketplace Fees:** The price of a paid strategy is separate from any Atomik plan and is billed according to the terms displayed when you buy it. Section 6.5 covers renewals, cancellation and refunds.
 
 ### 6.4 Removal of Strategies
 
 Atomik Trading reserves the right to remove any strategy from the Marketplace at any time, without prior notice, for any reason, including but not limited to violation of these Terms, misleading claims, or user complaints.
+
+### 6.5 Buying a Paid Strategy
+
+- **Who You Buy From:** A paid strategy is sold by its Creator. Whop processes the payment on the Creator's Whop account. Atomik Trading provides the platform the strategy runs on and receives a fee from the sale.
+- **Renewal:** Monthly and yearly prices renew automatically at the end of each billing period until you cancel.
+- **Cancellation:** You may cancel at any time in your account settings (Settings → Billing). You keep access to the strategy until the end of the period you have paid for.
+- **Refunds:** The Creator decides whether to give a refund and pays it. The 7-day money-back guarantee in Section 5.7 does not apply. Nothing in this Section limits any right to a refund you have under applicable law.
+- **When Access Ends:** Your access to a paid strategy ends, and the strategy is switched off, when a period you have paid for ends without renewal, when a failed payment is not made good, or when your payment is refunded in full or reversed.
+- **Open Trades:** Switching off a strategy does not close trades that are already open. You are responsible for closing them, through the Service or with your broker.
+
+### 6.6 Using a Strategy Without an Atomik Plan
+
+- **What It Covers:** If you buy an eligible strategy without an Atomik plan, you may use the parts of the Service needed to run the strategies you have bought. It is not an Atomik plan and does not include the other features of our plans.
+- **Limits:** Minimum prices, account limits and supported brokers are listed in our [Strategy Marketplace guide](/guides/marketplace#without-a-plan). We may change them as described in Section 14.2.
+- **How Long It Lasts:** This access lasts for as long as you are paying for at least one eligible strategy.
+- **These Terms Apply:** All other Sections of these Terms apply to you, including Section 9 (Trading Risks and Disclaimers) and Section 11 (Limitation of Liability).
 
 ## 7. Acceptable Use
 
