@@ -11,6 +11,8 @@ Atomik Trading has three plans: **Builder**, **Pro** and **Elite**. Every plan i
 
 **Builder automates your own signals. Pro adds strategies with a live record you can check.**
 
+**Only want one creator's strategy?** If it has a monthly or yearly price, from $29 a month, you can buy it [without a plan](./marketplace#without-a-plan) and pay only the creator's price.
+
 ## Plan comparison
 
 | | Builder | Pro | Elite |
@@ -28,7 +30,8 @@ Atomik Trading has three plans: **Builder**, **Pro** and **Elite**. Every plan i
 | **AI model** | Standard | Premium | Premium |
 | **Pine Script indicators** | 3 (1 with alerts) | 10 (6 with alerts) | 25 (15 with alerts) |
 | **Copy trading** | 1 leader to 2 followers | 3 groups, 10 followers | Unlimited groups |
-| **Marketplace strategies** | No | Yes | Yes |
+| **Free and one-time priced marketplace strategies** | No | Yes | Yes |
+| **Monthly and yearly priced marketplace strategies** (you pay the creator's price) | Yes | Yes | Yes |
 | **Sell on the marketplace** | [If approved](https://atomiktrading.io/sell) | Yes | Yes |
 | **ARIA Research** | No | Yes | Yes |
 | **Interactive Brokers** | No | Yes | Yes |
@@ -51,7 +54,7 @@ ceiling so a single busy day can't consume the whole month.
 
 **Builder: automate your own signals.** Build strategies with the AI Strategy Builder, backtest them, and run them on paper. Then run up to 3 of your own strategies live on Atomik's engine, or send your own signals from TradingView alerts (or anywhere else) to up to 3 webhook strategies, across up to 3 live broker accounts. Copy trading is included inside the plan: one leader account copying to two followers. Manual trading from the chart works on every account.
 
-Builder doesn't include marketplace strategies (subscribing to or buying anyone else's strategy), ARIA Research, or Interactive Brokers. You can sell your own strategies if you [apply](https://atomiktrading.io/sell) and we approve you.
+Builder doesn't include free marketplace strategies, ARIA Research, or Interactive Brokers. You can buy a creator's strategy that has a monthly or yearly price and run it on your Builder accounts. You can sell your own strategies if you [apply](https://atomiktrading.io/sell) and we approve you.
 
 **Pro: add strategies with a live record you can check.** Everything in Builder, plus marketplace strategies: each one has a record of every trade from its own live signals, and Atomik's engine runs it in your account. Pro also adds up to 10 live accounts, 10 webhook strategies, 15 strategies running at once, copy trading with 3 groups and 10 followers, ARIA Research, Interactive Brokers, selling on the marketplace, and the premium AI model for longer, more intricate strategies.
 
@@ -64,6 +67,8 @@ There is no free plan and no trial. The money-back guarantee is how you try Atom
 - Full access to all features of your plan from the moment you subscribe
 - If Atomik isn't for you, refund your first payment within 7 days of it from **Settings → Billing**, or email [support@atomiktrading.io](mailto:support@atomiktrading.io)
 - Cancel anytime: you keep access through the end of the billing period you've paid for
+
+The guarantee covers Atomik plans. A strategy you buy on the marketplace is sold by its creator, who decides on refunds: see [Cancelling and refunds](./marketplace#cancelling-and-refunds).
 
 ## How to subscribe
 
@@ -81,10 +86,14 @@ Elite yearly ($3,490) has no online checkout: email [support@atomiktrading.io](m
 You can change your plan at any time:
 
 1. Go to **Settings > Billing** in your dashboard
-2. Click **Manage Subscription**
+2. Click **Change plan**
 3. Select your new plan
 
-Upgrades take effect immediately. Downgrades take effect at the end of your current billing period.
+**Moving up** starts as soon as you pay. You pay the new plan's full price, a new billing period starts that day, and your old plan stops renewing. Time left on your old plan isn't refunded or credited.
+
+**Moving down** starts when the time you've already paid for ends. You keep your current plan until then, nothing is charged today, and the smaller plan's price is charged on the day it starts. Until that day you can undo the change in **Settings > Billing**.
+
+A smaller plan keeps the billing period you have now, monthly or yearly. To go from a yearly plan to a smaller monthly one, [cancel](#cancel) your plan, keep it until the year ends, then start the new one.
 
 ### Cancel
 
@@ -130,17 +139,20 @@ You can switch between monthly and yearly billing at any time through the billin
 **Is there a free plan or a free trial?**
 No. Every plan is paid, and every plan includes a paper account. Your first payment has a 7-day money-back guarantee: if Atomik isn't for you, refund it within 7 days.
 
+**Do I need a plan to run a creator's strategy?**
+Not if it has a monthly or yearly price of at least $29 a month or $290 a year. You pay the creator's price and can run it on up to 2 live Tradovate or NinjaTrader accounts, plus a paper account. Free and one-time priced strategies need Pro or Elite. See [Running a strategy without a plan](./marketplace#without-a-plan).
+
 **What's the difference between Builder and Pro?**
 Builder automates your own signals: strategies you build in the Strategy Builder and signals you send from TradingView or anywhere else. Pro adds marketplace strategies with a live record you can check, plus more accounts, ARIA Research and Interactive Brokers.
 
 **Can I switch plans mid-cycle?**
-Yes. Upgrades are prorated and take effect immediately. Downgrades apply at the next billing date.
+Yes. A bigger plan starts as soon as you pay for it, at its full price, and time left on your old plan isn't refunded or credited. A smaller plan starts when the time you've already paid for ends: see [Upgrade or downgrade](#upgrade-or-downgrade).
 
 **What happens to my strategies if I downgrade?**
-If your new plan has lower limits, excess strategies and webhooks will be deactivated. You choose which ones to keep. Moving from Pro to Builder also stops any marketplace strategies you run.
+If your new plan has lower limits, excess strategies and webhooks will be deactivated. You choose which ones to keep. Moving from Pro to Builder also stops the marketplace strategies you run, except the ones you pay a monthly or yearly price for.
 
 **Is there a refund policy?**
-Yes. Your first payment has a 7-day money-back guarantee: refund it from **Settings → Billing** within 7 days, or contact [support@atomiktrading.io](mailto:support@atomiktrading.io). After that, refunds are evaluated case by case.
+Yes. Your first payment has a 7-day money-back guarantee: refund it from **Settings → Billing** within 7 days, or contact [support@atomiktrading.io](mailto:support@atomiktrading.io). After that, refunds are evaluated case by case. For a strategy you bought on the marketplace, its creator [decides](./marketplace#cancelling-and-refunds).
 
 **Do yearly plans auto-renew?**
 Yes. You can cancel anytime before renewal through the billing portal.
@@ -149,4 +161,4 @@ Yes. You can cancel anytime before renewal through the billing portal.
 
 - [Your First Automated Trade](./first-trade): get started with your new plan
 - [Broker Connection](./broker-connection): connect your broker account
-- [Marketplace](./marketplace): run strategies with a live record (Pro and Elite)
+- [Marketplace](./marketplace): run strategies with a live record

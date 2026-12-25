@@ -19,20 +19,20 @@ La cuenta paper no es un simulador de gráficos de juguete añadido a un lado. L
 - **Verificar tu automatización de principio a fin**: alerta de TradingView → webhook → ejecución, antes de involucrar cualquier cuenta real
 - **Hacer forward testing de una estrategia** que salió bien en el backtest, con datos en vivo que nunca ha visto
 - **Operar manualmente** desde el gráfico con el panel de BUY/SELL, para aprender la plataforma
-- **Probar una estrategia del marketplace** antes de usarla con dinero real (las estrategias del marketplace vienen con Pro y Elite)
+- **Probar una estrategia del marketplace** antes de usarla con dinero real
 
 ## Crear una {#setting-one-up}
 
 1. **Panel → Cuentas → + Conectar cuenta**
 2. Elige **Atomik Paper**
 
-La cuenta aparece al instante como `ATMK-…` con una etiqueta `PAPER` y un saldo de $100,000. Las cuentas paper tienen su propio cupo, separado de las cuentas reales: 3 en todos los planes. Tener más de una es útil para correr dos estrategias lado a lado.
+La cuenta aparece al instante como `ATMK-…` con una etiqueta `PAPER` y un saldo de $100,000. Las cuentas paper tienen su propio cupo, separado de las cuentas reales: 5 en Builder, 15 en Pro y 30 en Elite, o 1 sin un plan. Tener más de una es útil para correr estrategias lado a lado, cada una con su propio P&L.
 
 ## Cómo usarla {#using-it}
 
 Una cuenta paper se comporta como cualquier cuenta conectada:
 
-- **Activa estrategias en ella**: funcionan las estrategias de webhook, de motor y del marketplace; las del marketplace requieren Pro o Elite ([cómo](./trading-strategies))
+- **Activa estrategias en ella**: funcionan las estrategias de webhook, de motor y del marketplace ([cómo](./trading-strategies))
 - **Opérala manualmente**: define su cantidad, actívala y usa los botones BUY/SELL del gráfico
 - **Dale seguimiento**: las posiciones, el P&L abierto y el P&L del día se actualizan en vivo en la tarjeta de la cuenta y en la pestaña Posiciones
 

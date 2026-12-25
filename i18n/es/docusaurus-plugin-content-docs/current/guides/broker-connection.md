@@ -23,7 +23,7 @@ Todas las conexiones empiezan en el mismo lugar: **Panel → Cuentas → + Conec
 | **TopstepX** | Cuentas de futuros fondeadas | API key | Disponible |
 | **Interactive Brokers** | Futuros | Usuario y contraseña de IB | Disponible |
 
-No hay cargos por cuenta: el límite de cuentas de tu plan es la única restricción. Interactive Brokers viene con los planes Pro y Elite; Tradovate, TopstepX y la cuenta paper funcionan en todos los planes.
+No hay cargos por cuenta: el límite de cuentas de tu plan es la única restricción. Interactive Brokers viene con los planes Pro y Elite; Tradovate, TopstepX y la cuenta paper funcionan en todos los planes. Si compraste la estrategia de un creador sin un plan, puedes conectar Tradovate o NinjaTrader (hasta 2 cuentas reales) y 1 cuenta paper.
 
 ## Conectar Tradovate (recomendado) {#connecting-tradovate-recommended}
 

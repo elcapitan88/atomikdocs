@@ -20,7 +20,7 @@ You pick a strategy from the marketplace by its record, build your own with AI, 
 - **Backtesting** — Test strategies against up to two years of real futures data before risking money
 - **Paper Trading** — A simulated account ($100k virtual) on every plan, running the same execution pipeline as live
 - **Copy Trading** — Run one strategy across several of your accounts at once
-- **Strategy Marketplace** — Browse strategies, subscribe to one (Pro and Elite), or [sell your own](https://atomiktrading.io/sell). Each has one record, with every trade from its live signals
+- **Strategy Marketplace** — Browse strategies, subscribe to one, or [sell your own](https://atomiktrading.io/sell). Each has one record, with every trade from its live signals
 - **AI Assistant & MCP** — ARIA in the dashboard, plus an [MCP connector](./guides/mcp-connector) so Claude can build and backtest strategies on your account
 - **Real-Time Dashboard** — Chart, positions, P&L, and execution status live
 
@@ -90,7 +90,7 @@ Builder automates your own signals. Pro adds strategies with a live record you c
 **Run a strategy from the marketplace:**
 
 1. Open the [marketplace](https://atomiktrading.io/marketplace) and read a strategy's record
-2. Pick a Pro or Elite plan (7-day money-back guarantee); marketplace strategies come with Pro and Elite
+2. Click **Subscribe** if it has a monthly or yearly price: from $29 a month, you [don't need a plan](./guides/marketplace#without-a-plan). Free and one-time priced strategies need a Pro or Elite plan (7-day money-back guarantee)
 3. Run the strategy on your paper account first, then [connect your broker](./guides/broker-connection) when you're ready
 
 **Send your own TradingView signals:**
