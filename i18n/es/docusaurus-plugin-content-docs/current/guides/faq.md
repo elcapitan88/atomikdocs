@@ -153,8 +153,8 @@ De las propias señales en vivo de cada estrategia, registradas cuando se dispar
 
 Con Pro y Elite puedes vender en el marketplace. Con Builder, o sin plan, [solicita vender](https://atomiktrading.io/es/sell): la cuenta de creador aprobada no tiene costo. Después:
 1. Ve a **Configuración > Creador > Estrategias** y agrega tu estrategia
-2. Córrela en paper para construir su historial
-3. Publícala gratis, o configura tus pagos y cobra un precio
+2. Publícala gratis, o configura tus pagos y cobra un precio
+3. Desde ese momento, su historial se construye con sus señales en vivo
 
 Consulta la [Guía del marketplace](./marketplace) para ver todos los detalles.
 
