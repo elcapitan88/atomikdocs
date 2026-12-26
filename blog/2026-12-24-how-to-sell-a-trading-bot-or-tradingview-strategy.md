@@ -32,9 +32,9 @@ Go to **Settings > Creator > Strategies** and choose **Add a strategy**. There a
 - **Pine Script:** paste the code and Atomik runs it.
 - **Python:** upload the code and Atomik runs it.
 
-### 3. Build its record
+### 3. Know how its record builds
 
-Choose **Run on paper**. From then on, each trade goes on the strategy's record when its signal fires, losing trades included. You can't upload past results or remove a bad week, and that's why buyers can trust it. [How the record is kept](https://docs.atomiktrading.io/guides/marketplace#how-the-record-is-kept) has the full rules.
+Once the strategy is listed (step 5), each trade goes on its record when its signal fires, losing trades included. You can't upload past results or remove a bad week, and that's why buyers can trust it. [How the record is kept](https://docs.atomiktrading.io/guides/marketplace#how-the-record-is-kept) has the full rules.
 
 ### 4. Set up payouts
 
@@ -112,7 +112,7 @@ If it trades futures, [apply to sell it on Atomik](https://atomiktrading.io/sell
 
 ### How do I sell a TradingView strategy?
 
-Connect the strategy's alerts to Atomik, run it on paper to build a record, then set a price and list it. Buyers get the trades, and your script stays private in TradingView.
+Connect the strategy's alerts to Atomik, then set a price and list it. Its record builds from the live alerts. Buyers get the trades, and your script stays private in TradingView.
 
 ### Can I sell a TradingView indicator?
 

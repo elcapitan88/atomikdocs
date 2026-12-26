@@ -62,16 +62,16 @@ To sell strategies on the marketplace, you need:
 1. **A Pro or Elite plan, or creator approval.** No plan, or on Builder? [Apply to sell](https://atomiktrading.io/sell). Once we approve you, a creator account is free.
 2. **Payouts, if you charge.** You connect your own Whop payout account in **Settings > Creator > Earnings & payouts**. Whop checks your identity, which can take from minutes to a few days. Free listings don't need it.
 
-A free creator account covers your own strategies on paper accounts, with up to 3 TradingView webhooks and 3 strategies running at once. Trading a real account, ARIA and backtests need a plan.
+A free creator account is for selling: up to 3 TradingView webhooks and 3 listed Python or Pine strategies. It doesn't run strategies on your own accounts, paper or real. That, ARIA and backtests need a plan. On a free creator account, alerts to a strategy that isn't listed don't trade or go on a record.
 
 **Publishing:**
 
 1. Open **Settings > Creator > Strategies** and choose **Add a strategy**: TradingView alerts, Python, or Pine Script
-2. Choose **Run on paper** to start building its record
-3. Open the strategy's menu and list it on the marketplace:
+2. For TradingView alerts, copy the webhook URL and message into your alert. On a free creator account, **Last alert** on the card shows when one arrives
+3. Choose **List it** and fill in:
    - **Name and description** — what the strategy does, what it trades, and the risk
    - **Price** — free, monthly, yearly, or one-time (from $9.99)
-4. Choose **List it** — your strategy appears in the [marketplace](https://atomiktrading.io/marketplace), and its record builds from its live signals
+4. Confirm — your strategy appears in the [marketplace](https://atomiktrading.io/marketplace), and its record builds from its live signals
 
 **Your record comes from your strategy's live signals.** Each trade is recorded when the signal fires, at the signal price. You can't upload results, and losing trades stay on the record. A free strategy with a steady record is the best sales page a paid one can have. The rules are in [How the record is kept](#how-the-record-is-kept).
 

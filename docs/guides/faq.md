@@ -153,8 +153,8 @@ From each strategy's own live signals, recorded when the signal fires, at the si
 
 Pro and Elite members can sell on the marketplace. On Builder, or without a plan, [apply to sell](https://atomiktrading.io/sell): an approved creator account is free. Then:
 1. Go to **Settings > Creator > Strategies** and add your strategy
-2. Run it on paper to build its record
-3. List it for free, or set up payouts and charge a price
+2. List it for free, or set up payouts and charge a price
+3. Its record builds from its live signals from then on
 
 See the [Marketplace Guide](./marketplace) for full details.
 
