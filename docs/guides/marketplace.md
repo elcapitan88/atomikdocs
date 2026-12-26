@@ -45,6 +45,15 @@ View and manage your marketplace subscriptions in **Strategies**:
 - **Change broker account**: Switch which account executes the strategy
 - **Unsubscribe**: Stop receiving signals entirely
 
+### Reviewing a Strategy
+
+Once a strategy has closed at least one trade on your account, you can review it with 1 to 5 stars and an optional comment. Paper, demo, and live accounts all count, and you can still review it after you unsubscribe.
+
+1. Open the strategy in the [Marketplace](https://atomiktrading.io/marketplace), or click **Leave a review** next to it in the dashboard's **Strategies** panel
+2. Scroll to **Reviews**, pick your stars, and click **Post review**
+
+Everyone can see your username, your review, and how you ran the strategy: live, demo, or paper, with the number of trades and days. You can edit or delete your review at any time.
+
 ### Tier Requirements
 
 | Action | Required Tier |
@@ -91,6 +100,12 @@ In **Settings > Creator**, you can:
 - Update pricing and descriptions
 - Enable/disable listings
 - Track payout history
+
+### Reviews of Your Strategies
+
+Only members who have run your strategy can review it, and you can't review your own. Reviews show on the strategy's marketplace page and in the **Reviews** tab of your creator page.
+
+Open your strategy in the marketplace to **Reply** to a review or **Report** one that is abusive or false. We check every report. We don't remove a review only because it's negative.
 
 ## How the Record Is Kept
 

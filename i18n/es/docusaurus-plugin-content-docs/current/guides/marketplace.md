@@ -45,6 +45,15 @@ Consulta y gestiona tus suscripciones del marketplace en **Estrategias**:
 - **Cambiar cuenta de bróker**: cambia qué cuenta ejecuta la estrategia
 - **Cancelar suscripción**: deja de recibir señales por completo
 
+### Reseñar una estrategia {#reviewing-a-strategy}
+
+Cuando una estrategia ha cerrado al menos una operación en tu cuenta, puedes reseñarla con 1 a 5 estrellas y un comentario opcional. Cuentan las cuentas paper, demo y reales, y puedes reseñarla aunque ya hayas cancelado la suscripción.
+
+1. Abre la estrategia en el [Marketplace](https://atomiktrading.io/marketplace), o haz clic en **Deja una reseña** junto a ella en el panel **Estrategias** del panel principal
+2. Baja hasta **Reseñas**, elige tus estrellas y haz clic en **Publicar reseña**
+
+Todos pueden ver tu nombre de usuario, tu reseña y cómo usaste la estrategia: en real, demo o paper, con el número de operaciones y de días. Puedes editar o eliminar tu reseña cuando quieras.
+
 ### Requisitos por plan {#tier-requirements}
 
 | Acción | Plan requerido |
@@ -91,6 +100,12 @@ En **Configuración > Creador**, puedes:
 - Actualizar precios y descripciones
 - Activar/desactivar publicaciones
 - Seguir tu historial de pagos
+
+### Reseñas de tus estrategias {#reviews-of-your-strategies}
+
+Solo los miembros que han usado tu estrategia pueden reseñarla, y no puedes reseñar las tuyas. Las reseñas aparecen en la página de la estrategia en el marketplace y en la pestaña **Reseñas** de tu página de creador.
+
+Abre tu estrategia en el marketplace para **Responder** a una reseña o **Reportar** una que sea abusiva o falsa. Revisamos todos los reportes. No quitamos una reseña solo porque sea negativa.
 
 ## Cómo se lleva el historial {#how-the-record-is-kept}
 
