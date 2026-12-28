@@ -37,6 +37,12 @@ Every plan includes a paper account, with simulated money and real market prices
 
 Once it's linked and switched on, the strategy you chose trades that account on its own. You don't need to watch it.
 
+### Setting It Up with ARIA
+
+Once you're subscribed and have a plan with ARIA, open the strategy's record and click **Set up with ARIA**. She reads the record and shows you its worst day and worst stretch at 1, 2 and 3 contracts. You tell her how many contracts, which market if it trades several, and any limits you want.
+
+ARIA then fills in a card with your choices. Tick the accounts and click **Activate**: nothing is switched on until you do, and a real account asks you to confirm once more. ARIA doesn't pick the size for you. If you'd rather do it yourself, use the **Strategies** panel as above.
+
 ### Managing Subscriptions
 
 View and manage your marketplace subscriptions in **Strategies**:

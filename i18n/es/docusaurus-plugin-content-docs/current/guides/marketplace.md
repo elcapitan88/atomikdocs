@@ -37,6 +37,12 @@ Todos los planes incluyen una cuenta paper, con dinero simulado y precios reales
 
 Una vez vinculada y activada, la estrategia que elegiste opera esa cuenta por sí sola. No necesitas vigilarla.
 
+### Configurarla con ARIA {#setting-it-up-with-aria}
+
+Cuando ya estés suscrito y tengas un plan con ARIA, abre el historial de la estrategia y haz clic en **Configurar con ARIA**. Ella lee el historial y te muestra su peor día y su peor racha a 1, 2 y 3 contratos. Tú le dices cuántos contratos, qué mercado si opera varios y los límites que quieras.
+
+Después ARIA llena una tarjeta con lo que elegiste. Marca las cuentas y haz clic en **Activar**: nada se enciende hasta que lo hagas, y una cuenta real te pide confirmar una vez más. ARIA no elige el tamaño por ti. Si prefieres hacerlo tú, usa el panel de **Estrategias** como se explica arriba.
+
 ### Gestionar tus suscripciones {#managing-subscriptions}
 
 Consulta y gestiona tus suscripciones del marketplace en **Estrategias**:
