@@ -47,6 +47,17 @@ El trabajo de IA se cobra en créditos, con un precio según lo que realmente cu
 Los créditos se reinician al inicio de cada mes de facturación. Cada plan también tiene un tope
 diario para que un solo día con mucha actividad no consuma todo el mes.
 
+### Mensajes de ARIA {#aria-messages}
+
+Hablar con ARIA no cuesta créditos. Los mensajes tienen un límite diario: 30 en Builder, 60 en Pro, 100 en Elite y 30 en las membresías de por vida.
+
+Las conversaciones largas también pueden llegar a un límite mensual de IA, porque cada mensaje usa una cantidad distinta de IA. Ocurre en dos pasos, y Atomik te avisa antes de cada uno:
+
+1. ARIA pasa de nuestro modelo más potente al modelo estándar.
+2. Si sigues hasta el límite, ARIA y la creación de estrategias quedan en pausa hasta el día 1 del mes (UTC).
+
+Tus estrategias en marcha y tus órdenes nunca se ven afectadas, y puedes seguir haciendo backtests desde la pestaña de resultados.
+
 ## ¿Qué plan es el adecuado para ti? {#which-plan-is-right-for-you}
 
 **Builder: automatiza tus propias señales.** Crea estrategias con el AI Strategy Builder, hazles backtest y pruébalas en paper. Después opera en real hasta 3 de tus propias estrategias en el motor de Atomik, o envía tus propias señales desde alertas de TradingView (o desde cualquier otro lugar) a hasta 3 estrategias de webhook, en hasta 3 cuentas de bróker reales. El copy trading está incluido en el plan: una cuenta líder que se copia a dos seguidoras. El trading manual desde el gráfico funciona en todas las cuentas.

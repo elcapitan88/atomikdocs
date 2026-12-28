@@ -98,7 +98,7 @@ El trabajo de IA se cobra en créditos, con un precio según lo que realmente cu
 | Pro | 300 | 200 |
 | Elite | 600 | 500 |
 
-Los créditos se reinician al comienzo de cada mes de facturación, con un tope diario para que un solo día de mucho uso no consuma todo el mes. Builder usa el modelo de IA estándar; en Pro y Elite puedes activar el modelo **Premium** (debajo del cuadro de mensaje de ARIA) para estrategias más largas y complejas, con 2 créditos extra por cada creación o cambio. Tus créditos restantes también se muestran ahí.
+Los créditos se reinician al comienzo de cada mes de facturación, con un tope diario para que un solo día de mucho uso no consuma todo el mes. Builder usa el modelo de IA estándar; en Pro y Elite puedes activar el modelo **Premium** (debajo del cuadro de mensaje de ARIA) para estrategias más largas y complejas, con 2 créditos extra por cada creación o cambio. Tus créditos restantes también se muestran ahí. Conversar mucho también puede llegar a un [límite mensual de IA](./subscription-pricing#aria-messages); ARIA te avisa antes.
 
 ## Símbolos y datos {#symbols-and-data}
 

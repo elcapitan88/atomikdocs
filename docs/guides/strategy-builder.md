@@ -98,7 +98,7 @@ AI work is billed in credits, priced by what each action actually costs:
 | Pro | 300 | 200 |
 | Elite | 600 | 500 |
 
-Credits reset at the start of each billing month, with a daily ceiling so one busy day can't consume the whole month. Builder uses the Standard AI model; on Pro and Elite you can switch on the **Premium** model (under ARIA's message box) for longer, more intricate strategies, at 2 extra credits per build or change. Your remaining credits are always shown there too.
+Credits reset at the start of each billing month, with a daily ceiling so one busy day can't consume the whole month. Builder uses the Standard AI model; on Pro and Elite you can switch on the **Premium** model (under ARIA's message box) for longer, more intricate strategies, at 2 extra credits per build or change. Your remaining credits are always shown there too. Heavy chatting can also reach a [monthly AI limit](./subscription-pricing#aria-messages); ARIA warns you first.
 
 ## Symbols and data
 
