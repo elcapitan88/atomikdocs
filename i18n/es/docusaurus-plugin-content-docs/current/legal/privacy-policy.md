@@ -8,7 +8,7 @@ sidebar_position: 1
 Esta traducción al español se ofrece solo por conveniencia. Si hay alguna diferencia entre esta traducción y la [versión en inglés](https://docs.atomiktrading.io/legal/privacy-policy), prevalece la versión en inglés.
 :::
 
-*Última actualización: 6 de noviembre de 2026*
+*Última actualización: 27 de diciembre de 2026*
 
 ## 1. Introducción {#1-introduction}
 
@@ -21,7 +21,7 @@ Al crear una cuenta o usar el Servicio, reconoces que has leído y comprendido e
 ### 2.1 Información que tú proporcionas {#21-information-you-provide}
 
 - **Información de la cuenta:** nombre, dirección de correo, nombre de usuario y contraseña cuando creas una cuenta. Las contraseñas se almacenan como hashes criptográficos; no almacenamos tu contraseña real en texto plano.
-- **Información de pago:** datos de facturación procesados a través de Stripe, nuestro procesador de pagos externo. No almacenamos en nuestros servidores el número completo de tu tarjeta de crédito, el CVV ni los datos completos de tu tarjeta de pago. Stripe maneja todos los datos de pago de acuerdo con los estándares PCI-DSS.
+- **Información de pago:** los datos de facturación los procesa Whop, nuestro procesador de pagos externo, en las páginas de pago del propio Whop. Algunas suscripciones antiguas se cobran a través de PayPal. No almacenamos en nuestros servidores el número completo de tu tarjeta de crédito, el CVV ni los datos completos de tu tarjeta de pago. Whop y PayPal manejan tus datos de pago según sus propias políticas de privacidad y nos informan el estado de tu suscripción y tus pagos.
 - **Datos de conexión con brókers:** claves de API y credenciales de autenticación que proporcionas para conectar tus cuentas de bróker o de exchange (por ejemplo, Tradovate, NinjaTrader, Binance, Apex). Estas credenciales se cifran en reposo con cifrado AES-256.
 - **Configuración de trading:** URLs de webhook, configuraciones de alertas, ajustes de estrategias y reglas de automatización que creas en la plataforma.
 - **Información del perfil en el marketplace:** si participas como creador en nuestro Strategy Marketplace, la información adicional de perfil que decidas proporcionar, como una biografía o una descripción de tu trading.
@@ -64,7 +64,8 @@ Compartimos información con proveedores de servicios externos que nos ayudan a 
 
 | Proveedor | Finalidad | Datos compartidos |
 |----------|---------|-------------|
-| **Stripe** | Procesamiento de pagos | Nombre de facturación, correo, datos del método de pago |
+| **Whop** | Procesamiento de pagos | Nombre de facturación, correo, datos del método de pago |
+| **PayPal** | Procesamiento de pagos de algunas suscripciones antiguas | Nombre de facturación, correo, datos del método de pago |
 | **Railway** | Alojamiento de la aplicación y base de datos (PostgreSQL) | Todos los datos de la plataforma (cifrados en tránsito y en reposo) |
 | **DigitalOcean** | Alojamiento de infraestructura | Datos operativos limitados |
 | **Google Analytics** | Analítica del sitio web | Datos de uso anonimizados, dirección IP (anonimizada), páginas vistas |

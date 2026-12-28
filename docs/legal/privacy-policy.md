@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Privacy Policy
 
-*Last updated: November 6, 2026*
+*Last updated: December 27, 2026*
 
 ## 1. Introduction
 
@@ -17,7 +17,7 @@ By creating an account or using the Service, you acknowledge that you have read 
 ### 2.1 Information You Provide
 
 - **Account Information:** Name, email address, username, and password when you register for an account. Passwords are stored as cryptographic hashes — we do not store your actual password in plain text.
-- **Payment Information:** Billing details processed through Stripe, our third-party payment processor. We do not store your full credit card number, CVV, or complete payment card details on our servers. Stripe handles all payment data in accordance with PCI-DSS standards.
+- **Payment Information:** Billing details are processed by Whop, our third-party payment processor, on Whop's own checkout pages. Some older subscriptions are billed through PayPal. We do not store your full credit card number, CVV, or complete payment card details on our servers. Whop and PayPal handle your payment data under their own privacy policies, and tell us the status of your subscription and payments.
 - **Broker Connection Data:** API keys and authentication credentials you provide to connect your brokerage or exchange accounts (e.g., Tradovate, NinjaTrader, Binance, Apex). These credentials are encrypted at rest using AES-256 encryption.
 - **Trading Configuration:** Webhook URLs, alert configurations, strategy settings, and automation rules you create on the platform.
 - **Marketplace Profile Information:** If you participate as a creator in our Strategy Marketplace, additional profile information you choose to provide, such as a bio or trading description.
@@ -60,7 +60,8 @@ We share information with third-party service providers who assist us in operati
 
 | Provider | Purpose | Data Shared |
 |----------|---------|-------------|
-| **Stripe** | Payment processing | Billing name, email, payment method details |
+| **Whop** | Payment processing | Billing name, email, payment method details |
+| **PayPal** | Payment processing for some older subscriptions | Billing name, email, payment method details |
 | **Railway** | Application hosting and database (PostgreSQL) | All platform data (encrypted in transit and at rest) |
 | **DigitalOcean** | Infrastructure hosting | Limited operational data |
 | **Google Analytics** | Website analytics | Anonymized usage data, IP address (anonymized), page views |

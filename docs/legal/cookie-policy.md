@@ -4,7 +4,7 @@ sidebar_position: 3
 
 # Cookie Policy
 
-*Last updated: September 13, 2026*
+*Last updated: December 27, 2026*
 
 ## 1. Introduction
 
@@ -57,7 +57,7 @@ Referral tracking for our [affiliate program](/legal/affiliate-terms) does not u
 Some cookies are placed by third-party services that appear on our pages. We do not control how these third parties use their cookies. For more information, refer to their respective privacy policies:
 
 - **Google** (Analytics, Tag Manager, Firebase): [Google Privacy Policy](https://policies.google.com/privacy)
-- **Stripe** (Payment processing): [Stripe Privacy Policy](https://stripe.com/privacy)
+- **Whop** (Payment processing, on Whop's own checkout pages): [Whop Privacy Policy](https://whop.com/privacy/)
 - **ConfigCat** (Feature flags): [ConfigCat Privacy Policy](https://configcat.com/privacy)
 
 ## 5. Local Storage
