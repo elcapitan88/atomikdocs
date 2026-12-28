@@ -8,7 +8,7 @@ sidebar_position: 3
 Esta traducción al español se ofrece solo por conveniencia. Si hay alguna diferencia entre esta traducción y la [versión en inglés](https://docs.atomiktrading.io/legal/cookie-policy), prevalece la versión en inglés.
 :::
 
-*Última actualización: 13 de septiembre de 2026*
+*Última actualización: 27 de diciembre de 2026*
 
 ## 1. Introducción {#1-introduction}
 
@@ -61,7 +61,7 @@ El seguimiento de referidos de nuestro [programa de afiliados](/legal/affiliate-
 Algunas cookies las colocan servicios de terceros que aparecen en nuestras páginas. No controlamos cómo usan sus cookies estos terceros. Para más información, consulta sus respectivas políticas de privacidad:
 
 - **Google** (Analytics, Tag Manager, Firebase): [Política de privacidad de Google](https://policies.google.com/privacy)
-- **Stripe** (procesamiento de pagos): [Política de privacidad de Stripe](https://stripe.com/privacy)
+- **Whop** (procesamiento de pagos, en las páginas de pago del propio Whop): [Política de privacidad de Whop](https://whop.com/privacy/)
 - **ConfigCat** (feature flags): [Política de privacidad de ConfigCat](https://configcat.com/privacy)
 
 ## 5. Almacenamiento local {#5-local-storage}
