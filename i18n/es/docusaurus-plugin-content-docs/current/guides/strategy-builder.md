@@ -24,6 +24,17 @@ Describe la idea → ARIA escribe Python → se valida en el sandbox del motor �
 4. **Ajusta**: pide cambios ("agrega un filtro de volumen", "mueve el stop a 30 ticks") y vuelve a probar. Hacer *preguntas* sobre tu estrategia no cuesta créditos.
 5. **Activa**: cuando estés conforme, haz clic en **Activar**, elige las cuentas (paper viene marcada primero), si quieres pon **límites de riesgo** en dólares (por operación, pérdida diaria, ganancia diaria, pérdida total máxima) y confirma. ¿Aún no tienes una cuenta conectada? La tarjeta te lleva a conectar una. Corre en el motor de Atomik contra datos de mercado en vivo; empieza en [paper](./paper-trading). Después, las ejecuciones paper y reales aparecen en el gráfico junto a lo que esperaba el backtest.
 
+## Pregunta por tu cuenta y por Atomik {#ask-about-your-account-and-atomik}
+
+ARIA también puede consultar datos por ti. Las preguntas no gastan créditos.
+
+- **Tus operaciones**: "Muéstrame las operaciones perdedoras de ayer", "¿Qué estrategia abrió ese corto en MNQ?". ARIA muestra cada operación con su entrada, salida, resultado, cuenta y estrategia, y te dice cuáles son en paper y cuáles en vivo. Las horas son de Nueva York.
+- **Tu plan**: "¿Cuántos créditos me quedan?", "¿Cuántas cuentas puedo conectar?"
+- **El marketplace**: "¿Qué estrategias de oro hay?", "¿Cuál fue el peor día de Shogun?". ARIA te lee la publicación y su historial. No te dice cuál elegir.
+- **Cómo funciona Atomik**: "¿Cómo conecto Tradovate?". ARIA busca en estas páginas de ayuda y te da el enlace.
+
+ARIA no reconstruye ni copia la estrategia de otro creador del [marketplace](./marketplace). Puede explicarte su historial, ayudarte a decidir cómo configurarla o construir tu propia idea con tus propias reglas.
+
 ## Mira las reglas como diagrama {#see-the-rules-as-a-diagram}
 
 Abre la pestaña **Reglas** debajo del gráfico (o **Abrir diagrama** en la tarjeta de reglas de ARIA) para ver la estrategia dibujada como un flujo: preparación → entrada → stop y objetivo → salidas. Después de un backtest, cada tarjeta muestra lo que hizo esa regla ("se activó 18× · +360 pts").

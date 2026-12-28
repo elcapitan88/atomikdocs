@@ -101,6 +101,10 @@ En **Configuración > Creador**, puedes:
 - Activar/desactivar publicaciones
 - Seguir tu historial de pagos
 
+### ARIA no copia tu estrategia {#aria-doesnt-copy-your-strategy}
+
+Si un miembro le pide a ARIA que reconstruya o copie tu estrategia publicada, ella dice que no. Sí puede leerle la publicación y el historial públicos, y ayudarle a configurarla en su propia cuenta. Tú puedes seguir pidiéndole a ARIA cambios en tus propias estrategias.
+
 ### Reseñas de tus estrategias {#reviews-of-your-strategies}
 
 Solo los miembros que han usado tu estrategia pueden reseñarla, y no puedes reseñar las tuyas. Las reseñas aparecen en la página de la estrategia en el marketplace y en la pestaña **Reseñas** de tu página de creador.

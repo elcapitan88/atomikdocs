@@ -101,6 +101,10 @@ In **Settings > Creator**, you can:
 - Enable/disable listings
 - Track payout history
 
+### ARIA Doesn't Copy Your Strategy
+
+If a member asks ARIA to rebuild or copy your listed strategy, she says no. She can read them the public listing and record, and help them set it up on their own account. You can still ask ARIA to change your own strategies.
+
 ### Reviews of Your Strategies
 
 Only members who have run your strategy can review it, and you can't review your own. Reviews show on the strategy's marketplace page and in the **Reviews** tab of your creator page.
