@@ -24,6 +24,17 @@ Describe la idea → ARIA escribe Python → se valida en el sandbox del motor �
 4. **Ajusta**: pide cambios ("agrega un filtro de volumen", "mueve el stop a 30 ticks") y vuelve a probar. Hacer *preguntas* sobre tu estrategia no cuesta créditos.
 5. **Activa**: cuando estés conforme, haz clic en **Activar**, elige las cuentas (paper viene marcada primero), si quieres pon **límites de riesgo** en dólares (por operación, pérdida diaria, ganancia diaria, pérdida total máxima) y confirma. ¿Aún no tienes una cuenta conectada? La tarjeta te lleva a conectar una. Corre en el motor de Atomik contra datos de mercado en vivo; empieza en [paper](./paper-trading). Después, las ejecuciones paper y reales aparecen en el gráfico junto a lo que esperaba el backtest.
 
+## Pregunta por tu cuenta y por Atomik {#ask-about-your-account-and-atomik}
+
+ARIA también puede consultar datos por ti. Las preguntas no gastan créditos.
+
+- **Tus operaciones**: "Muéstrame las operaciones perdedoras de ayer", "¿Qué estrategia abrió ese corto en MNQ?". ARIA muestra cada operación con su entrada, salida, resultado, cuenta y estrategia, y te dice cuáles son en paper y cuáles en vivo. Las horas son de Nueva York.
+- **Tu plan**: "¿Cuántos créditos me quedan?", "¿Cuántas cuentas puedo conectar?"
+- **El marketplace**: "¿Qué estrategias de oro hay?", "¿Cuál fue el peor día de Shogun?". ARIA te lee la publicación y su historial. No te dice cuál elegir.
+- **Cómo funciona Atomik**: "¿Cómo conecto Tradovate?". ARIA busca en estas páginas de ayuda y te da el enlace.
+
+ARIA no reconstruye ni copia la estrategia de otro creador del [marketplace](./marketplace). Puede explicarte su historial, ayudarte a decidir cómo configurarla o construir tu propia idea con tus propias reglas.
+
 ## Mira las reglas como diagrama {#see-the-rules-as-a-diagram}
 
 Abre la pestaña **Reglas** debajo del gráfico (o **Abrir diagrama** en la tarjeta de reglas de ARIA) para ver la estrategia dibujada como un flujo: preparación → entrada → stop y objetivo → salidas. Después de un backtest, cada tarjeta muestra lo que hizo esa regla ("se activó 18× · +360 pts").
@@ -47,6 +58,17 @@ Pega una estrategia en Pine Script en ARIA y envíala. ARIA la importa tal como 
 ## Pega tu propio Python {#paste-your-own-python}
 
 ¿Ya tienes una estrategia escrita para el motor de Atomik? Pega el Python en ARIA y envíalo. ARIA lo reconoce, lo revisa con el mismo validador que usa el motor y lo guarda **tal como está escrito**: sin reescritura con IA y sin créditos. Después hazle un backtest y actívala como cualquier otra estrategia.
+
+## Trae una estrategia de ChatGPT, Claude u otra IA {#bring-a-strategy-from-chatgpt-claude-or-another-ai}
+
+Un chat de IA puede escribir una estrategia, pero no puede decirte si funciona. Tráela aquí para probarla:
+
+- **Pine Script o Python escrito para Atomik:** pégalo en ARIA. Se importa tal como está escrito y no usa créditos.
+- **Código para otra cosa** (pandas, Backtrader, NinjaScript, EasyLanguage): no puede correr directamente en Atomik. Pégalo de todos modos: ARIA lee lo que hace, te muestra las reglas para que las confirmes y la escribe como una estrategia de Atomik (3 créditos). Hasta 16,000 caracteres.
+- **Sin código, solo reglas:** pega las reglas.
+- **Sin copiar y pegar:** conecta Claude u otro asistente con el [conector MCP](./mcp-connector). Así escribe con las reglas reales de Atomik, revisa el código, le hace backtest y la guarda en tu cuenta.
+
+Revisa las reglas antes de probar: un chat suele agregar algún detalle que nunca pediste. Después lee [lo que dice el resultado](./backtesting#read-your-result).
 
 ## ARIA Research {#aria-research}
 

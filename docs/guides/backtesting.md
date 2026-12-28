@@ -38,6 +38,17 @@ What the simulator does **not** model: your order's own market impact, queue pos
 - **That an over-tuned strategy is good.** If you adjusted parameters until the equity curve looked nice, you fit the noise. Test the tuned version on a date range it never saw.
 - **Anything about commissions unless you account for them.** A strategy netting a fraction of a point per trade can be profitable gross and losing after costs — check average win/loss size against your round-trip cost per contract.
 
+## Read your result
+
+Under each result, Atomik says what the numbers mean. These notes are plain arithmetic on your run, so they cost nothing:
+
+- **Why it lost:** for example, it wins 30% of its trades but needs 44% to break even with its average win and loss, or the short trades lost what the long trades made.
+- **What a good result rests on:** one trade that made most of the points, or a last third that lost money.
+- **Too few trades** to tell skill from chance.
+- **Versions on the same dates:** from the fourth version of a strategy on the same dates, Atomik tells you how many you've tried. The more versions you try, the more of a good result is luck.
+
+**Test on new dates** then runs the same code on dates none of your versions has seen. It's the fairest check you can make before paper trading, and it uses one backtest. **Ask ARIA what to change** has her explain the result and suggest one change; asking is free.
+
 ## The pipeline that keeps you honest
 
 ```

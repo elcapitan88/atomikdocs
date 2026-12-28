@@ -24,6 +24,17 @@ Describe the idea → ARIA writes Python → validated in the engine's sandbox �
 4. **Refine** — ask for changes ("add a volume filter", "move the stop to 30 ticks") and re-test. Asking *questions* about your strategy costs no credits.
 5. **Activate** — when you're happy, click **Activate**, pick the accounts (paper is ticked first), optionally set dollar **risk limits** (per trade, daily loss, daily profit, max total loss), and confirm. No account connected yet? The card links you to connect one. It runs on Atomik's engine against live market data — start on [paper](./paper-trading). Paper and real fills then show on the chart next to what the backtest expected.
 
+## Ask about your account and Atomik
+
+ARIA can also look things up for you. Questions cost no credits.
+
+- **Your trades**: "Show me yesterday's losing trades", "Which strategy took that MNQ short?" ARIA lists each trade with its entry, exit, result, account and strategy, and says which ones are paper and which are live. Times are New York time.
+- **Your plan**: "How many credits do I have left?", "How many accounts can I connect?"
+- **The marketplace**: "What gold strategies are there?", "What was Shogun's worst day?" ARIA reads you the listing and its record. She doesn't tell you which one to pick.
+- **How Atomik works**: "How do I connect Tradovate?" ARIA searches these help pages and gives you the link.
+
+ARIA doesn't rebuild another creator's [marketplace](./marketplace) strategy, or make a copy of one. She can explain its record, help you decide how to set it up, or build your own idea from your own rules.
+
 ## See the rules as a diagram
 
 Open the **Rules** tab under the chart (or **Open diagram** on ARIA's rules card) to see the strategy drawn as a flow: setup → entry → stop and target → exits. After a backtest, each card shows what that rule did ("hit 18× · +360 pts").
@@ -47,6 +58,17 @@ Is it a Pine *indicator* (it only sends alerts)? ARIA's import card offers **Tra
 ## Paste your own Python
 
 Already have a strategy written for Atomik's engine? Paste the Python into ARIA and send it. ARIA spots it, checks it with the same validator the engine uses and saves it **as written**: no AI rewrite, no credits. Then backtest and activate it like any other strategy.
+
+## Bring a strategy from ChatGPT, Claude or another AI
+
+An AI chat can write a strategy, but it can't tell you whether it works. Bring it here to test it:
+
+- **Pine Script or Python written for Atomik:** paste it into ARIA. It's imported as written, with no credits.
+- **Code for something else** (pandas, Backtrader, NinjaScript, EasyLanguage): it can't run on Atomik directly. Paste it anyway: ARIA reads what it does, shows you the rules to confirm, and writes it as an Atomik strategy (3 credits). Up to 16,000 characters.
+- **No code, only rules:** paste the rules.
+- **Skip the copying:** connect Claude or another assistant with the [MCP connector](./mcp-connector). It then writes for Atomik's real rules, checks the code, backtests it and saves it to your account.
+
+Check the rules before you test: a chat often adds a detail you never asked for. Then read [what the result says](./backtesting#read-your-result).
 
 ## ARIA Research
 
