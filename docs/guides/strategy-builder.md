@@ -59,6 +59,17 @@ Is it a Pine *indicator* (it only sends alerts)? ARIA's import card offers **Tra
 
 Already have a strategy written for Atomik's engine? Paste the Python into ARIA and send it. ARIA spots it, checks it with the same validator the engine uses and saves it **as written**: no AI rewrite, no credits. Then backtest and activate it like any other strategy.
 
+## Bring a strategy from ChatGPT, Claude or another AI
+
+An AI chat can write a strategy, but it can't tell you whether it works. Bring it here to test it:
+
+- **Pine Script or Python written for Atomik:** paste it into ARIA. It's imported as written, with no credits.
+- **Code for something else** (pandas, Backtrader, NinjaScript, EasyLanguage): it can't run on Atomik directly. Paste it anyway: ARIA reads what it does, shows you the rules to confirm, and writes it as an Atomik strategy (3 credits). Up to 16,000 characters.
+- **No code, only rules:** paste the rules.
+- **Skip the copying:** connect Claude or another assistant with the [MCP connector](./mcp-connector). It then writes for Atomik's real rules, checks the code, backtests it and saves it to your account.
+
+Check the rules before you test: a chat often adds a detail you never asked for. Then read [what the result says](./backtesting#read-your-result).
+
 ## ARIA Research
 
 Ask ARIA to research an idea ("find a better stop for this", "what works on gold in the first hour?"). ARIA drafts a research plan for free; nothing runs and no research credits are spent until **you** click **Approve** on the plan card. Runs, reports and ideas live in the **Research** view (the flask button at the top of ARIA), and a free **Health Check** looks at the strategy you have open.

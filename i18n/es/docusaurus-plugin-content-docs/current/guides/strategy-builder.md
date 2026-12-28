@@ -59,6 +59,17 @@ Pega una estrategia en Pine Script en ARIA y envíala. ARIA la importa tal como 
 
 ¿Ya tienes una estrategia escrita para el motor de Atomik? Pega el Python en ARIA y envíalo. ARIA lo reconoce, lo revisa con el mismo validador que usa el motor y lo guarda **tal como está escrito**: sin reescritura con IA y sin créditos. Después hazle un backtest y actívala como cualquier otra estrategia.
 
+## Trae una estrategia de ChatGPT, Claude u otra IA {#bring-a-strategy-from-chatgpt-claude-or-another-ai}
+
+Un chat de IA puede escribir una estrategia, pero no puede decirte si funciona. Tráela aquí para probarla:
+
+- **Pine Script o Python escrito para Atomik:** pégalo en ARIA. Se importa tal como está escrito y no usa créditos.
+- **Código para otra cosa** (pandas, Backtrader, NinjaScript, EasyLanguage): no puede correr directamente en Atomik. Pégalo de todos modos: ARIA lee lo que hace, te muestra las reglas para que las confirmes y la escribe como una estrategia de Atomik (3 créditos). Hasta 16,000 caracteres.
+- **Sin código, solo reglas:** pega las reglas.
+- **Sin copiar y pegar:** conecta Claude u otro asistente con el [conector MCP](./mcp-connector). Así escribe con las reglas reales de Atomik, revisa el código, le hace backtest y la guarda en tu cuenta.
+
+Revisa las reglas antes de probar: un chat suele agregar algún detalle que nunca pediste. Después lee [lo que dice el resultado](./backtesting#read-your-result).
+
 ## ARIA Research {#aria-research}
 
 Pídele a ARIA que investigue una idea ("encuentra un mejor stop para esto", "¿qué funciona en oro en la primera hora?"). ARIA redacta un plan de investigación gratis; no corre nada ni se gastan créditos de investigación hasta que **tú** haces clic en **Aprobar** en la tarjeta del plan. Las ejecuciones, los reportes y las ideas viven en la vista **Research** (el botón del matraz en la parte superior de ARIA), y un **Health Check** gratuito revisa la estrategia que tienes abierta.

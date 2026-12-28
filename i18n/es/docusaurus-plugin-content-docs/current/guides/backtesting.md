@@ -38,6 +38,17 @@ Lo que el simulador **no** modela: el impacto de tu propia orden en el mercado, 
 - **Que una estrategia sobreajustada es buena.** Si ajustaste los parámetros hasta que la curva de capital se viera bonita, ajustaste el ruido. Prueba la versión ajustada en un rango de fechas que nunca vio.
 - **Nada sobre las comisiones, a menos que las tomes en cuenta.** Una estrategia que gana una fracción de punto por operación puede ser rentable en bruto y perdedora después de costos: compara el tamaño promedio de las ganancias y las pérdidas con tu costo de ida y vuelta por contrato.
 
+## Lee tu resultado {#read-your-result}
+
+Debajo de cada resultado, Atomik te dice qué significan los números. Estas notas son aritmética simple sobre tu backtest, así que no cuestan nada:
+
+- **Por qué perdió:** por ejemplo, gana el 30% de sus operaciones pero necesita el 44% para quedar en cero con su ganancia y pérdida promedio, o los cortos perdieron lo que ganaron los largos.
+- **En qué se apoya un buen resultado:** una sola operación que ganó la mayoría de los puntos, o un último tercio que perdió dinero.
+- **Muy pocas operaciones** para distinguir habilidad de suerte.
+- **Versiones en las mismas fechas:** desde la cuarta versión de una estrategia en las mismas fechas, Atomik te dice cuántas has probado. Cuantas más pruebas, más de un buen resultado es suerte.
+
+**Probar en fechas nuevas** corre el mismo código en fechas que ninguna de tus versiones ha visto. Es la revisión más justa que puedes hacer antes del paper trading, y usa un backtest. **Pregúntale a ARIA qué cambiar** hace que te explique el resultado y te sugiera un cambio; preguntar es gratis.
+
 ## El proceso que te mantiene honesto {#the-pipeline-that-keeps-you-honest}
 
 ```
