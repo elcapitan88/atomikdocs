@@ -47,6 +47,17 @@ AI work is billed in credits, priced by what each action actually costs:
 Credits reset at the start of each billing month. Each plan also has a daily
 ceiling so a single busy day can't consume the whole month.
 
+### ARIA messages
+
+Chatting with ARIA costs no credits. Messages have a daily limit: 30 on Builder, 60 on Pro, 100 on Elite, 30 on lifetime memberships.
+
+Long chats can also reach a monthly AI limit, because each message uses a different amount of AI. It happens in two steps, and Atomik warns you before each one:
+
+1. ARIA moves from our strongest model to the Standard model.
+2. If you keep going to the limit, ARIA and strategy builds pause until the 1st of the month (UTC).
+
+Your running strategies and orders are never affected, and you can still run backtests from the results tab.
+
 ## Which plan is right for you?
 
 **Builder: automate your own signals.** Build strategies with the AI Strategy Builder, backtest them, and run them on paper. Then run up to 3 of your own strategies live on Atomik's engine, or send your own signals from TradingView alerts (or anywhere else) to up to 3 webhook strategies, across up to 3 live broker accounts. Copy trading is included inside the plan: one leader account copying to two followers. Manual trading from the chart works on every account.
