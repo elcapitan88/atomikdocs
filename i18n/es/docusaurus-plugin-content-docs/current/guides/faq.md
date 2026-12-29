@@ -147,7 +147,7 @@ Las estrategias del marketplace, gratuitas o de pago, vienen con los planes Pro 
 
 ### ¿De dónde salen los números del marketplace? {#where-do-the-marketplace-numbers-come-from}
 
-De las propias señales en vivo de cada estrategia, registradas cuando se dispara la señal, al precio de la señal. No de un backtest, ni de las ejecuciones de los suscriptores en sus brókers. Cada historial sigue un mercado fijo, con 1 contrato y antes de comisiones y slippage, y las operaciones perdedoras y las semanas perdedoras se quedan en él. Más detalles en [Cómo se lleva el historial](./marketplace#how-the-record-is-kept).
+De las propias señales en vivo de cada estrategia, registradas cuando se dispara la señal, al precio de la señal. No de un backtest, ni de las ejecuciones de los suscriptores en sus brókers. Cada historial sigue un mercado fijo, al tamaño que se muestra y antes de comisiones y slippage, y las operaciones perdedoras y las semanas perdedoras se quedan en él. Más detalles en [Cómo se lleva el historial](./marketplace#how-the-record-is-kept).
 
 ### ¿Cómo vendo mi estrategia? {#how-do-i-sell-my-strategy}
 

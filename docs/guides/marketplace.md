@@ -86,6 +86,7 @@ A free creator account is for selling: up to 3 TradingView webhooks and 3 listed
 3. Choose **List it** and fill in:
    - **Name and description** — what the strategy does, what it trades, and the risk
    - **Price** — free, monthly, yearly, or one-time (from $9.99)
+   - **Default size** — how many contracts your strategy trades on its record. If it takes profit in parts, set a size big enough to split. Changing it recalculates the whole record at the new size
 4. Confirm — your strategy appears in the [marketplace](https://atomiktrading.io/marketplace), and its record builds from its live signals
 
 **Your record comes from your strategy's live signals.** Each trade is recorded when the signal fires, at the signal price. You can't upload results, and losing trades stay on the record. A free strategy with a steady record is the best sales page a paid one can have. The rules are in [How the record is kept](#how-the-record-is-kept).
@@ -123,10 +124,11 @@ Every strategy on the marketplace has one record, kept the same way for all of t
 
 - **From the strategy's own live signals.** Each trade is recorded when the strategy signals, at the signal price. It is not a backtest, and it is not built from subscribers' broker fills.
 - **One market per strategy.** The record follows one fixed market: the one the strategy has traded most. It is picked once and never switched to whichever market looks best. A creator can declare a market instead; it counts from the declaration forward, and nothing from before is added in.
-- **At 1 contract, before fees and slippage.** Real fills can differ from the record.
+- **At the size shown, before fees and slippage.** The size is the default size the creator set, or 1 contract if they haven't set one. The whole record uses that one size. It says how the record is counted, not how much you should trade. Real fills can differ from the record.
+- **Another size can give a different result.** Some strategies close a trade in parts. With fewer contracts there may not be enough to split, so the result isn't always the same amount per contract.
 - **Rows that can't be real trades are left out:** a row marked as a backfill, a fixed stop-loss that closed in profit, or a hold that couldn't have happened.
 - **Losing trades and losing weeks stay.** Weeks up come first, the net result in dollars sits underneath, and the worst stretch is always shown.
-- **Ranking takes time.** A strategy is ranked (**Steadiest**) only once it has 8 weeks and 20 trades on the record and is up overall. Newer strategies still show their numbers, tagged **Building a record**.
+- **Ranking takes time.** A strategy is ranked (**Steadiest**) only once it has 8 weeks and 20 trades on the record and is up overall. Ranked strategies are ordered by net result compared with their worst stretch, so trading a bigger size doesn't move a strategy up by itself. Newer strategies still show their numbers, tagged **Building a record**.
 
 Past results don't guarantee future results. Any strategy can lose money, sometimes for weeks.
 

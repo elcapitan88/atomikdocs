@@ -147,7 +147,7 @@ Marketplace strategies, free or paid, come with the Pro and Elite plans. Builder
 
 ### Where do the marketplace numbers come from?
 
-From each strategy's own live signals, recorded when the signal fires, at the signal price. Not from a backtest, and not from subscribers' broker fills. Each record follows one fixed market, at 1 contract and before fees and slippage, and losing trades and losing weeks stay on it. Details in [How the record is kept](./marketplace#how-the-record-is-kept).
+From each strategy's own live signals, recorded when the signal fires, at the signal price. Not from a backtest, and not from subscribers' broker fills. Each record follows one fixed market, at the size shown with it and before fees and slippage, and losing trades and losing weeks stay on it. Details in [How the record is kept](./marketplace#how-the-record-is-kept).
 
 ### How do I sell my strategy?
 
