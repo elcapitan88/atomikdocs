@@ -86,6 +86,7 @@ La cuenta de creador sin costo es para vender: hasta 3 webhooks de TradingView y
 3. Elige **Publicar** y completa:
    - **Nombre y descripción**: qué hace la estrategia, qué opera y su riesgo
    - **Precio**: gratis, mensual, anual o un solo pago (desde $9.99)
+   - **Tamaño predeterminado**: cuántos contratos opera tu estrategia en su historial. Si toma ganancias por partes, pon un tamaño que alcance para dividirse. Si lo cambias, todo el historial se recalcula con el tamaño nuevo
 4. Confirma: tu estrategia aparece en el [marketplace](https://atomiktrading.io/marketplace) y su historial se construye a partir de sus señales en vivo
 
 **Tu historial sale de las señales en vivo de tu estrategia.** Cada operación se registra cuando se dispara la señal, al precio de la señal. No puedes subir resultados, y las operaciones perdedoras se quedan en el historial. Una estrategia gratuita con un historial estable es la mejor página de ventas que puede tener una de pago. Las reglas están en [Cómo se lleva el historial](#how-the-record-is-kept).
@@ -123,10 +124,11 @@ Cada estrategia del marketplace tiene un solo historial, llevado de la misma for
 
 - **A partir de las propias señales en vivo de la estrategia.** Cada operación se registra cuando la estrategia da la señal, al precio de la señal. No es un backtest, y no se construye a partir de las ejecuciones en los brókers de los suscriptores.
 - **Un mercado por estrategia.** El historial sigue un mercado fijo: el que la estrategia más ha operado. Se elige una sola vez y nunca se cambia al mercado que se vea mejor. Un creador puede declarar un mercado en su lugar; cuenta desde la declaración en adelante, y no se agrega nada de antes.
-- **A 1 contrato, antes de comisiones y slippage.** Las ejecuciones reales pueden ser distintas del historial.
+- **Al tamaño que se muestra, antes de comisiones y slippage.** Es el tamaño predeterminado que definió el creador, o 1 contrato si no ha definido uno. Todo el historial usa ese mismo tamaño. Indica cómo se calcula el historial, no cuánto deberías operar. Las ejecuciones reales pueden ser distintas del historial.
+- **Con otro tamaño, el resultado puede ser distinto.** Algunas estrategias cierran la operación por partes. Con menos contratos puede que no alcance para dividirla, así que el resultado por contrato no siempre es el mismo.
 - **Se excluyen las filas que no pueden ser operaciones reales:** una fila marcada como relleno histórico (backfill), un stop loss fijo que cerró en ganancia, o una duración de posición que no pudo haber ocurrido.
 - **Las operaciones y semanas perdedoras se quedan.** Primero van las semanas en ganancia, debajo está el resultado neto en dólares, y la peor racha siempre se muestra.
-- **El ranking toma tiempo.** Una estrategia entra al ranking (**Las más estables**) solo cuando tiene 8 semanas y 20 operaciones en su historial y va en ganancia en total. Las estrategias más nuevas igual muestran sus números, con la etiqueta **Construyendo historial**.
+- **El ranking toma tiempo.** Una estrategia entra al ranking (**Las más estables**) solo cuando tiene 8 semanas y 20 operaciones en su historial y va en ganancia en total. Las estrategias del ranking se ordenan por su resultado neto comparado con su peor racha, así que operar un tamaño mayor no hace subir a una estrategia por sí solo. Las estrategias más nuevas igual muestran sus números, con la etiqueta **Construyendo historial**.
 
 Los resultados pasados no garantizan resultados futuros. Cualquier estrategia puede perder dinero, a veces durante semanas.
 
