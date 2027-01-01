@@ -58,6 +58,13 @@ Las conversaciones largas también pueden llegar a un límite mensual de IA, por
 
 Tus estrategias en marcha y tus órdenes nunca se ven afectadas, y puedes seguir haciendo backtests desde la pestaña de resultados.
 
+Debajo del cuadro de mensaje eliges cuánto piensa ARIA:
+
+- **Medio** (el predeterminado) responde más rápido y va bien para la mayoría de las preguntas.
+- **Alto** piensa más, para preguntas difíciles. Es más lento y gasta más rápido tu IA del mes. Sigue contando como un solo mensaje y no cuesta créditos.
+
+Alto no está disponible mientras ARIA usa el modelo estándar.
+
 ## ¿Qué plan es el adecuado para ti? {#which-plan-is-right-for-you}
 
 **Builder: automatiza tus propias señales.** Crea estrategias con el AI Strategy Builder, hazles backtest y pruébalas en paper. Después opera en real hasta 3 de tus propias estrategias en el motor de Atomik, o envía tus propias señales desde alertas de TradingView (o desde cualquier otro lugar) a hasta 3 estrategias de webhook, en hasta 3 cuentas de bróker reales. El copy trading está incluido en el plan: una cuenta líder que se copia a dos seguidoras. El trading manual desde el gráfico funciona en todas las cuentas.
