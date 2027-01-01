@@ -58,6 +58,13 @@ Long chats can also reach a monthly AI limit, because each message uses a differ
 
 Your running strategies and orders are never affected, and you can still run backtests from the results tab.
 
+Under the message box you choose how hard ARIA thinks:
+
+- **Medium** (the default) answers faster and suits most questions.
+- **High** thinks longer, for hard questions. It is slower and uses up your monthly AI faster. It still counts as one message and costs no credits.
+
+High is off while ARIA is on the Standard model.
+
 ## Which plan is right for you?
 
 **Builder: automate your own signals.** Build strategies with the AI Strategy Builder, backtest them, and run them on paper. Then run up to 3 of your own strategies live on Atomik's engine, or send your own signals from TradingView alerts (or anywhere else) to up to 3 webhook strategies, across up to 3 live broker accounts. Copy trading is included inside the plan: one leader account copying to two followers. Manual trading from the chart works on every account.
